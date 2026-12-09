@@ -1,0 +1,117 @@
+county,office,district,seats,party,candidate,votes,early_voting,election_day,absentee
+Newton,Public Question #1,,1,,Yes,2238,,1865,373
+Newton,Public Question #1,,1,,No,1269,,1051,218
+Newton,Public Question #2,,1,,Yes,2271,,1915,356
+Newton,Public Question #2,,1,,No,1236,,1006,230
+Newton,Straight Party,,1,REP,Republican Party,1172,,975,197
+Newton,Straight Party,,1,DEM,Democratic Party,425,,302,123
+Newton,Straight Party,,1,LBT,Libertarian Party,7,,7,0
+Newton,Straight Party,,1,LIN,Lincoln Party,1,,1,0
+Newton,Straight Party,,1,SOC,Socialist Party Of Indiana,0,,0,0
+Newton,Secretary of State,,1,REP,Max Engling,2551,,2182,369
+Newton,Secretary of State,,1,DEM,Beau Bayh,1182,,900,282
+Newton,Secretary of State,,1,LBT,Lauri A. Shillings,126,,120,6
+Newton,Secretary of State,,1,LIN,Greg Ballard,79,,66,13
+Newton,Auditor of State,,1,REP,Elise Nieshalla,2594,,2218,376
+Newton,Auditor of State,,1,DEM,Jessica Bailey,1149,,876,273
+Newton,Auditor of State,,1,LBT,John Schick,163,,145,18
+Newton,Treasurer of State,,1,REP,Daniel Elliott,2822,,2418,404
+Newton,Treasurer of State,,1,DEM,Coumba Kebe,1060,,801,259
+Newton,U.S. House,4,1,REP,Jim Baird,2767,,2370,397
+Newton,U.S. House,4,1,DEM,Drew Cox,1142,,872,270
+Newton,U.S. House,4,1,,Write-In,6,,6,0
+Newton,State Senate,6,1,REP,James (JAY) Starkey,2771,,2370,401
+Newton,State Senate,6,1,DEM,Kate-Lynn Holley,1171,,897,274
+Newton,State House,11,1,REP,Michael J. Aylesworth,2119,,1860,259
+Newton,State House,11,1,DEM,Tyler Thomas Bridges,908,,723,185
+Newton,State House,13,1,REP,Matt Commons,618,,473,145
+Newton,State House,13,1,DEM,Brenna Geswein,286,,201,85
+Newton,State House,13,1,SOC,Ben Davis,13,,11,2
+Newton,Prosecuting Attorney 79th Judicial Circuit,,1,REP,Rebecca G. Goddard,3181,,2696,485
+Newton,County Auditor,,1,REP,Stacey Mcqueen,3028,,2574,454
+Newton,County Sheriff,,1,REP,Shannon L Cothran,3222,,2720,502
+Newton,County Assessor,,1,REP,Kristen L Hoskins,3062,,2595,467
+Newton,County Recorder,,1,REP,Daisy Cicero,3092,,2613,479
+Newton,County Commissioner District 2,,1,REP,Abbey H Rossiter,3024,,2562,462
+Newton,County Council Member District 1,,1,REP,Thomas B Vanvleet,837,,639,198
+Newton,County Council Member District 2,,1,REP,Scott Carlson,807,,684,123
+Newton,County Council Member District 3,,1,REP,Matt Walsh,832,,732,100
+Newton,County Council Member District 4,,1,REP,David Atkinson,647,,587,60
+Newton,Township Trustee Beaver,,1,REP,Stephanie Brown,369,,306,63
+Newton,Township Trustee Colfax,,1,REP,Kathy Haas,34,,34,0
+Newton,Township Trustee Grant,,1,REP,Jennifer Marie Miller,258,,232,26
+Newton,Township Trustee Iroquois,,1,REP,Jane Ann Risley,279,,237,42
+Newton,Township Trustee Jackson,,1,REP,June Miller,128,,114,14
+Newton,Township Trustee Jefferson,,1,REP,Jacob Shufflebarger,530,,355,175
+Newton,Township Trustee Lake,,1,REP,Nikki K. Hanger,623,,543,80
+Newton,Township Trustee Lincoln,,1,REP,"Steve Holder, Ii",882,,786,96
+Newton,Township Trustee Mcclellan,,1,REP,Mary M Jarvis,45,,40,5
+Newton,Township Trustee Washington,,1,REP,Kim Wright,104,,78,26
+Newton,Town Clerk-Treasurer Brook,,1,IND,Nichole J Massey,188,,162,26
+Newton,Town Clerk-Treasurer Goodland,,1,IND,Tina M Ward,224,,204,20
+Newton,Town Council Member Goodland,,1,IND,Linda Deno,124,,110,14
+Newton,Town Council Member Goodland,,1,IND,Evan Kindig,118,,107,11
+Newton,Town Clerk-Treasurer Kentland,,1,IND,Jessica D Firkins,267,,166,101
+Newton,Town Clerk-Treasurer Kentland,,1,IND,Judy M King,217,,156,61
+Newton,"Town Council Member, District 1 Kentland",,1,IND,Kevin Dowden,359,,237,122
+Newton,"Town Council Member, District 2 Kentland",,1,IND,Julian R Elson,388,,259,129
+Newton,"Town Council Member, District 3 Kentland",,1,IND,Michael A Davis,361,,241,120
+Newton,Town Clerk-Treasurer Morocco,,1,REP,Sherri L Rainford,237,,193,44
+Newton,Town Clerk-Treasurer Mount Ayr,,1,IND,Karen Warne,30,,27,3
+Newton,Township Board Member Beaver,,3,IND,Jorden Gann,203,,166,37
+Newton,Township Board Member Beaver,,3,IND,David J Jeglum,138,,102,36
+Newton,Township Board Member Beaver,,3,IND,Stephanie Kowalisyn,166,,129,37
+Newton,Township Board Member Colfax,,3,REP,Heidi J Conley,26,,25,1
+Newton,Township Board Member Colfax,,3,REP,Marcia J Corns,27,,26,1
+Newton,Township Board Member Colfax,,3,REP,Patricia Patti Lindahl,26,,25,1
+Newton,Township Board Member Grant,,3,REP,Gregory A Babcock,180,,160,20
+Newton,Township Board Member Grant,,3,REP,Jeffrey Welsh,190,,169,21
+Newton,Township Board Member Grant,,3,REP,Chris Yana,193,,170,23
+Newton,Township Board Member Iroquois,,3,REP,Teresa G Beever,210,,185,25
+Newton,Township Board Member Iroquois,,3,REP,Sally Conn,201,,176,25
+Newton,Township Board Member Iroquois,,3,REP,Audra Wilson,185,,164,21
+Newton,Township Board Member Jackson,,3,REP,Pamela J Chamberlain,84,,77,7
+Newton,Township Board Member Jackson,,3,REP,Ronald Summers,92,,84,8
+Newton,Township Board Member Jefferson,,3,REP,Tj Firkins,363,,238,125
+Newton,Township Board Member Jefferson,,3,REP,Greggory Hamilton,353,,225,128
+Newton,Township Board Member Jefferson,,3,REP,Robert Slavens,319,,200,119
+Newton,Township Board Member Lake,,3,REP,Kailey Belt,359,,321,38
+Newton,Township Board Member Lake,,3,REP,Jerome Koutny,301,,267,34
+Newton,Township Board Member Lake,,3,REP,Markie Sheehy,403,,347,56
+Newton,Township Board Member Lincoln,,3,REP,Laura Chambers,581,,523,58
+Newton,Township Board Member Lincoln,,3,REP,Teresa A Deyoung,589,,530,59
+Newton,Township Board Member Lincoln,,3,REP,Debra Rossiter,503,,459,44
+Newton,Township Board Member Lincoln,,3,DEM,Sara Deyoung,434,,373,61
+Newton,Township Board Member Mcclellan,,3,REP,Connie S Davis,30,,25,5
+Newton,Township Board Member Mcclellan,,3,REP,Joanie Mirth,29,,26,3
+Newton,Township Board Member Mcclellan,,3,REP,Judith A Styck,33,,28,5
+Newton,Township Board Member Washington,,3,REP,Jerry Farmer,70,,51,19
+Newton,Township Board Member Washington,,3,REP,Sarah Osowski,73,,53,20
+Newton,Township Board Member Washington,,3,REP,Wesley Taylor,78,,55,23
+Newton,Town Council Member Brook,,3,IND,Matthew Beasley,146,,124,22
+Newton,Town Council Member Brook,,3,IND,Rex L. Chapman,88,,72,16
+Newton,Town Council Member Brook,,3,IND,David Honn,44,,38,6
+Newton,Town Council Member Brook,,3,IND,Jeffrey Laffoon,110,,90,20
+Newton,Town Council Member Brook,,3,IND,Jeff Snodgrass,118,,103,15
+Newton,Town Council Member Brook,,3,IND,Nick Snodgrass,88,,79,9
+Newton,Town Council Member Morocco,,3,IND,Jason Cornell,151,,114,37
+Newton,Town Council Member Morocco,,3,REP,Nicole J Kimbrell,129,,101,28
+Newton,Town Council Member Morocco,,3,REP,Kathy D Whaley,135,,106,29
+Newton,Town Council Member Mount Ayr,,3,IND,Joddi Dumas,16,,13,3
+Newton,Town Council Member Mount Ayr,,3,IND,Richard Dumas,13,,11,2
+Newton,Town Council Member Mount Ayr,,3,IND,Rich Warne,31,,28,3
+Newton,Town Council Member Mount Ayr,,3,IND,Bradley Watts,19,,17,2
+Newton,Town Council Member Mount Ayr,,3,IND,Rick Wienrank,22,,18,4
+Newton,North Newton School Board Colfax Township,,1,REP,John J. Haas,1560,,1370,190
+Newton,North Newton School Board Jackson Township,,1,REP,Tyson L Bridgeman,1542,,1364,178
+Newton,North Newton School Board Lincoln Township,,1,REP,Melissa K Dyer,1556,,1374,182
+Newton,South Newton School Board District 1,,1,,Amanda Berenda,1048,,812,236
+Newton,South Newton School Board District 2,,1,,Ryan L. Kindig,1063,,821,242
+Newton,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,2216,,1838,378
+Newton,Court Of Appeals Judicial Retention - Fourth District,,1,,No,792,,653,139
+Newton,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,2137,,1779,358
+Newton,Court Of Appeals Judicial Retention - Fifth District,,1,,No,824,,675,149
+Newton,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,2176,,1807,369
+Newton,Retention Of Judge Of The Indiana Tax Court,,1,,No,796,,655,141
+Newton,Registered Voters,,,,,10309,,,
+Newton,Ballots Cast,,,,,4018,,,

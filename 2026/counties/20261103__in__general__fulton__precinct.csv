@@ -1,0 +1,921 @@
+county,precinct,office,district,seats,party,candidate,votes,early_voting,election_day,absentee
+Fulton,AUBBEENAUBBEE 9,Registered Voters,,,,,865,,,
+Fulton,HENRY 1,Registered Voters,,,,,471,,,
+Fulton,HENRY 2,Registered Voters,,,,,716,,,
+Fulton,HENRY 3,Registered Voters,,,,,538,,,
+Fulton,LIBERTY,Registered Voters,,,,,1211,,,
+Fulton,NEWCASTLE 14,Registered Voters,,,,,788,,,
+Fulton,RICHLAND 15 EAST,Registered Voters,,,,,410,,,
+Fulton,RICHLAND 15 WEST,Registered Voters,,,,,252,,,
+Fulton,ROCHESTER 1,Registered Voters,,,,,778,,,
+Fulton,ROCHESTER 2,Registered Voters,,,,,691,,,
+Fulton,ROCHESTER 3,Registered Voters,,,,,943,,,
+Fulton,ROCHESTER 4,Registered Voters,,,,,694,,,
+Fulton,ROCHESTER 5,Registered Voters,,,,,916,,,
+Fulton,ROCHESTER 6,Registered Voters,,,,,794,,,
+Fulton,ROCHESTER 7,Registered Voters,,,,,911,,,
+Fulton,ROCHESTER 8,Registered Voters,,,,,1101,,,
+Fulton,UNION 16,Registered Voters,,,,,862,,,
+Fulton,WAYNE 17,Registered Voters,,,,,393,,,
+Fulton,AUBBEENAUBBEE 9,Ballots Cast,,,,,276,,,
+Fulton,FED02,Ballots Cast,,,,,4,,,
+Fulton,HENRY 1,Ballots Cast,,,,,184,,,
+Fulton,HENRY 2,Ballots Cast,,,,,259,,,
+Fulton,HENRY 3,Ballots Cast,,,,,195,,,
+Fulton,LIBERTY,Ballots Cast,,,,,538,,,
+Fulton,NEWCASTLE 14,Ballots Cast,,,,,283,,,
+Fulton,RICHLAND 15 EAST,Ballots Cast,,,,,203,,,
+Fulton,RICHLAND 15 WEST,Ballots Cast,,,,,99,,,
+Fulton,ROCHESTER 1,Ballots Cast,,,,,192,,,
+Fulton,ROCHESTER 2,Ballots Cast,,,,,242,,,
+Fulton,ROCHESTER 3,Ballots Cast,,,,,272,,,
+Fulton,ROCHESTER 4,Ballots Cast,,,,,352,,,
+Fulton,ROCHESTER 5,Ballots Cast,,,,,510,,,
+Fulton,ROCHESTER 6,Ballots Cast,,,,,269,,,
+Fulton,ROCHESTER 7,Ballots Cast,,,,,416,,,
+Fulton,ROCHESTER 8,Ballots Cast,,,,,469,,,
+Fulton,UNION 16,Ballots Cast,,,,,390,,,
+Fulton,WAYNE 17,Ballots Cast,,,,,197,,,
+Fulton,AUBBEENAUBBEE 9,Public Question #1,,1,,Yes,169,,55,114
+Fulton,AUBBEENAUBBEE 9,Public Question #1,,1,,No,88,,26,62
+Fulton,AUBBEENAUBBEE 9,Public Question #2,,1,,Yes,164,,58,106
+Fulton,AUBBEENAUBBEE 9,Public Question #2,,1,,No,89,,24,65
+Fulton,AUBBEENAUBBEE 9,Public Question #3,,1,,Yes,147,,40,107
+Fulton,AUBBEENAUBBEE 9,Public Question #3,,1,,No,112,,46,66
+Fulton,AUBBEENAUBBEE 9,Straight Party,,1,REP,Republican Party,108,,51,57
+Fulton,AUBBEENAUBBEE 9,Straight Party,,1,DEM,Democratic Party,61,,14,47
+Fulton,AUBBEENAUBBEE 9,Straight Party,,1,LBT,Libertarian Party,2,,1,1
+Fulton,AUBBEENAUBBEE 9,Straight Party,,1,LIN,Lincoln Party,0,,0,0
+Fulton,AUBBEENAUBBEE 9,Secretary of State,,1,REP,Max Engling,145,,64,81
+Fulton,AUBBEENAUBBEE 9,Secretary of State,,1,DEM,Beau Bayh,111,,21,90
+Fulton,AUBBEENAUBBEE 9,Secretary of State,,1,LBT,Lauri A. Shillings,13,,4,9
+Fulton,AUBBEENAUBBEE 9,Secretary of State,,1,LIN,Greg Ballard,6,,3,3
+Fulton,AUBBEENAUBBEE 9,Secretary of State,,1,,Write-In,0,,0,0
+Fulton,AUBBEENAUBBEE 9,Auditor of State,,1,REP,Elise Nieshalla,155,,64,91
+Fulton,AUBBEENAUBBEE 9,Auditor of State,,1,DEM,Jessica Bailey,104,,22,82
+Fulton,AUBBEENAUBBEE 9,Auditor of State,,1,LBT,John Schick,12,,6,6
+Fulton,AUBBEENAUBBEE 9,Treasurer of State,,1,REP,Daniel Elliott,178,,71,107
+Fulton,AUBBEENAUBBEE 9,Treasurer of State,,1,DEM,Coumba Kebe,95,,20,75
+Fulton,AUBBEENAUBBEE 9,U.S. House,2,1,REP,Rudy Yakym,157,,65,92
+Fulton,AUBBEENAUBBEE 9,U.S. House,2,1,DEM,Jamee Decio,106,,22,84
+Fulton,AUBBEENAUBBEE 9,U.S. House,2,1,LBT,William Eric Henry,11,,6,5
+Fulton,AUBBEENAUBBEE 9,State House,17,1,REP,Jack Jordan,170,,68,102
+Fulton,AUBBEENAUBBEE 9,State House,17,1,DEM,Mary E. Gibson,103,,24,79
+Fulton,AUBBEENAUBBEE 9,Judge Of The Fulton County Circuit Court 41st Judicial Circuit,,1,DEM,A. Christopher Lee,170,,44,126
+Fulton,AUBBEENAUBBEE 9,Prosecuting Attorney 41st Judicial Circuit,,1,REP,Michael Thomas Marrs,200,,76,124
+Fulton,AUBBEENAUBBEE 9,County Circuit Court Clerk,,1,REP,Dawn Ziemek,204,,76,128
+Fulton,AUBBEENAUBBEE 9,County Recorder,,1,REP,Debra Bock,205,,75,130
+Fulton,AUBBEENAUBBEE 9,County Sheriff,,1,REP,Travis Heishman,207,,76,131
+Fulton,AUBBEENAUBBEE 9,County Surveyor,,1,REP,Seth White,208,,77,131
+Fulton,AUBBEENAUBBEE 9,County Assessor,,1,REP,Kasey A Lee,204,,77,127
+Fulton,AUBBEENAUBBEE 9,County Commissioner District 2,,1,REP,Bryan W Lewis,199,,74,125
+Fulton,AUBBEENAUBBEE 9,County Council Member District 1,,1,REP,Matthew Finke,166,,68,98
+Fulton,AUBBEENAUBBEE 9,County Council Member District 1,,1,DEM,Chuck Smith,106,,24,82
+Fulton,AUBBEENAUBBEE 9,"Township Trustee, Aubbeenaubbee",,1,REP,Bonnie Pyle,196,,78,118
+Fulton,AUBBEENAUBBEE 9,"Township Board Member, Aubbeenaubbe",,3,REP,Nancy L Reinholt,147,,60,87
+Fulton,AUBBEENAUBBEE 9,"Township Board Member, Aubbeenaubbe",,3,REP,Nicole Wentzel,129,,37,92
+Fulton,AUBBEENAUBBEE 9,"Township Board Member, Aubbeenaubbe",,3,DEM,Sandy Dunfee,143,,30,113
+Fulton,AUBBEENAUBBEE 9,"Culver Community School Board, At Large",,1,,Amy M. Pugh,179,,54,125
+Fulton,AUBBEENAUBBEE 9,"Culver Community School Board, District 3",,1,,Kevin Falk,167,,48,119
+Fulton,AUBBEENAUBBEE 9,"Culver Community School Board, District 4",,1,REP,Megan Carter,192,,68,124
+Fulton,AUBBEENAUBBEE 9,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,163,,52,111
+Fulton,AUBBEENAUBBEE 9,Court Of Appeals Judicial Retention - Fourth District,,1,,No,56,,23,33
+Fulton,AUBBEENAUBBEE 9,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,146,,46,100
+Fulton,AUBBEENAUBBEE 9,Court Of Appeals Judicial Retention - Fifth District,,1,,No,60,,26,34
+Fulton,AUBBEENAUBBEE 9,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,147,,45,102
+Fulton,AUBBEENAUBBEE 9,Retention Of Judge Of The Indiana Tax Court,,1,,No,61,,27,34
+Fulton,HENRY 1,Public Question #1,,1,,Yes,118,,74,44
+Fulton,HENRY 1,Public Question #1,,1,,No,51,,39,12
+Fulton,HENRY 1,Public Question #2,,1,,Yes,108,,68,40
+Fulton,HENRY 1,Public Question #2,,1,,No,58,,41,17
+Fulton,HENRY 1,Straight Party,,1,REP,Republican Party,75,,50,25
+Fulton,HENRY 1,Straight Party,,1,DEM,Democratic Party,15,,5,10
+Fulton,HENRY 1,Straight Party,,1,LBT,Libertarian Party,0,,0,0
+Fulton,HENRY 1,Straight Party,,1,LIN,Lincoln Party,0,,0,0
+Fulton,HENRY 1,Secretary of State,,1,REP,Max Engling,124,,82,42
+Fulton,HENRY 1,Secretary of State,,1,DEM,Beau Bayh,44,,22,22
+Fulton,HENRY 1,Secretary of State,,1,LBT,Lauri A. Shillings,5,,4,1
+Fulton,HENRY 1,Secretary of State,,1,LIN,Greg Ballard,9,,8,1
+Fulton,HENRY 1,Secretary of State,,1,,Write-In,0,,0,0
+Fulton,HENRY 1,Auditor of State,,1,REP,Elise Nieshalla,130,,85,45
+Fulton,HENRY 1,Auditor of State,,1,DEM,Jessica Bailey,42,,22,20
+Fulton,HENRY 1,Auditor of State,,1,LBT,John Schick,9,,8,1
+Fulton,HENRY 1,Treasurer of State,,1,REP,Daniel Elliott,142,,95,47
+Fulton,HENRY 1,Treasurer of State,,1,DEM,Coumba Kebe,39,,20,19
+Fulton,HENRY 1,U.S. House,2,1,REP,Rudy Yakym,122,,79,43
+Fulton,HENRY 1,U.S. House,2,1,DEM,Jamee Decio,43,,22,21
+Fulton,HENRY 1,U.S. House,2,1,LBT,William Eric Henry,16,,14,2
+Fulton,HENRY 1,State House,17,1,REP,Jack Jordan,139,,94,45
+Fulton,HENRY 1,State House,17,1,DEM,Mary E. Gibson,42,,21,21
+Fulton,HENRY 1,Judge Of The Fulton County Circuit Court 41st Judicial Circuit,,1,DEM,A. Christopher Lee,100,,62,38
+Fulton,HENRY 1,Prosecuting Attorney 41st Judicial Circuit,,1,REP,Michael Thomas Marrs,148,,99,49
+Fulton,HENRY 1,County Circuit Court Clerk,,1,REP,Dawn Ziemek,156,,104,52
+Fulton,HENRY 1,County Recorder,,1,REP,Debra Bock,153,,103,50
+Fulton,HENRY 1,County Sheriff,,1,REP,Travis Heishman,152,,100,52
+Fulton,HENRY 1,County Surveyor,,1,REP,Seth White,144,,96,48
+Fulton,HENRY 1,County Assessor,,1,REP,Kasey A Lee,153,,100,53
+Fulton,HENRY 1,County Commissioner District 2,,1,REP,Bryan W Lewis,153,,103,50
+Fulton,HENRY 1,County Council Member District 2,,1,REP,Ron Dittman,148,,98,50
+Fulton,HENRY 1,County Council Member District 2,,1,AMS,Chad Corbett,20,,14,6
+Fulton,HENRY 1,"Township Trustee, Henry",,1,REP,Lisa Paxton,150,,107,43
+Fulton,HENRY 1,"Township Board Member, Henry",,3,REP,Aaron Bolinger,98,,63,35
+Fulton,HENRY 1,"Township Board Member, Henry",,3,REP,Greg L Groninger,108,,75,33
+Fulton,HENRY 1,"Township Board Member, Henry",,3,REP,Nyle Miller,86,,53,33
+Fulton,HENRY 1,"Township Board Member, Henry",,3,DEM,Barbara Lutterbein,43,,23,20
+Fulton,HENRY 1,Kosciusko Tippecanoe Valley School Board District 3,,1,,Shelly E. Engle,91,,69,22
+Fulton,HENRY 1,Kosciusko Tippecanoe Valley School Board District 3,,1,,Jamie Murphy,30,,20,10
+Fulton,HENRY 1,Kosciusko Tippecanoe Valley School Board District 3,,1,,Joe Leon Secrist,31,,17,14
+Fulton,HENRY 1,Kosciusko Tippecanoe Valley School Board District 4,,1,REP,Tom Bauters,149,,97,52
+Fulton,HENRY 1,Kosciusko Tippecanoe Valley School Board District 5,,1,,Write-In,2,,2,0
+Fulton,HENRY 1,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,96,,60,36
+Fulton,HENRY 1,Court Of Appeals Judicial Retention - Fourth District,,1,,No,45,,32,13
+Fulton,HENRY 1,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,93,,58,35
+Fulton,HENRY 1,Court Of Appeals Judicial Retention - Fifth District,,1,,No,46,,33,13
+Fulton,HENRY 1,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,90,,57,33
+Fulton,HENRY 1,Retention Of Judge Of The Indiana Tax Court,,1,,No,45,,34,11
+Fulton,HENRY 2,Public Question #1,,1,,Yes,162,,119,43
+Fulton,HENRY 2,Public Question #1,,1,,No,84,,62,22
+Fulton,HENRY 2,Public Question #2,,1,,Yes,162,,121,41
+Fulton,HENRY 2,Public Question #2,,1,,No,86,,61,25
+Fulton,HENRY 2,Straight Party,,1,REP,Republican Party,97,,70,27
+Fulton,HENRY 2,Straight Party,,1,DEM,Democratic Party,39,,23,16
+Fulton,HENRY 2,Straight Party,,1,LBT,Libertarian Party,1,,0,1
+Fulton,HENRY 2,Straight Party,,1,LIN,Lincoln Party,0,,0,0
+Fulton,HENRY 2,Secretary of State,,1,REP,Max Engling,157,,117,40
+Fulton,HENRY 2,Secretary of State,,1,DEM,Beau Bayh,81,,54,27
+Fulton,HENRY 2,Secretary of State,,1,LBT,Lauri A. Shillings,8,,6,2
+Fulton,HENRY 2,Secretary of State,,1,LIN,Greg Ballard,10,,7,3
+Fulton,HENRY 2,Secretary of State,,1,,Write-In,0,,0,0
+Fulton,HENRY 2,Auditor of State,,1,REP,Elise Nieshalla,159,,117,42
+Fulton,HENRY 2,Auditor of State,,1,DEM,Jessica Bailey,75,,48,27
+Fulton,HENRY 2,Auditor of State,,1,LBT,John Schick,21,,18,3
+Fulton,HENRY 2,Treasurer of State,,1,REP,Daniel Elliott,181,,137,44
+Fulton,HENRY 2,Treasurer of State,,1,DEM,Coumba Kebe,75,,48,27
+Fulton,HENRY 2,U.S. House,2,1,REP,Rudy Yakym,168,,125,43
+Fulton,HENRY 2,U.S. House,2,1,DEM,Jamee Decio,71,,46,25
+Fulton,HENRY 2,U.S. House,2,1,LBT,William Eric Henry,17,,14,3
+Fulton,HENRY 2,State House,17,1,REP,Jack Jordan,182,,138,44
+Fulton,HENRY 2,State House,17,1,DEM,Mary E. Gibson,74,,48,26
+Fulton,HENRY 2,Judge Of The Fulton County Circuit Court 41st Judicial Circuit,,1,DEM,A. Christopher Lee,152,,111,41
+Fulton,HENRY 2,Prosecuting Attorney 41st Judicial Circuit,,1,REP,Michael Thomas Marrs,195,,145,50
+Fulton,HENRY 2,County Circuit Court Clerk,,1,REP,Dawn Ziemek,197,,147,50
+Fulton,HENRY 2,County Recorder,,1,REP,Debra Bock,191,,143,48
+Fulton,HENRY 2,County Sheriff,,1,REP,Travis Heishman,200,,153,47
+Fulton,HENRY 2,County Surveyor,,1,REP,Seth White,182,,139,43
+Fulton,HENRY 2,County Assessor,,1,REP,Kasey A Lee,197,,147,50
+Fulton,HENRY 2,County Commissioner District 2,,1,REP,Bryan W Lewis,192,,145,47
+Fulton,HENRY 2,County Council Member District 2,,1,REP,Ron Dittman,189,,141,48
+Fulton,HENRY 2,County Council Member District 2,,1,AMS,Chad Corbett,32,,25,7
+Fulton,HENRY 2,"Township Trustee, Henry",,1,REP,Lisa Paxton,200,,153,47
+Fulton,HENRY 2,"Township Board Member, Henry",,3,REP,Aaron Bolinger,153,,112,41
+Fulton,HENRY 2,"Township Board Member, Henry",,3,REP,Greg L Groninger,140,,110,30
+Fulton,HENRY 2,"Township Board Member, Henry",,3,REP,Nyle Miller,127,,95,32
+Fulton,HENRY 2,"Township Board Member, Henry",,3,DEM,Barbara Lutterbein,74,,49,25
+Fulton,HENRY 2,Kosciusko Tippecanoe Valley School Board District 3,,1,,Shelly E. Engle,140,,110,30
+Fulton,HENRY 2,Kosciusko Tippecanoe Valley School Board District 3,,1,,Jamie Murphy,44,,28,16
+Fulton,HENRY 2,Kosciusko Tippecanoe Valley School Board District 3,,1,,Joe Leon Secrist,40,,28,12
+Fulton,HENRY 2,Kosciusko Tippecanoe Valley School Board District 4,,1,REP,Tom Bauters,175,,139,36
+Fulton,HENRY 2,Kosciusko Tippecanoe Valley School Board District 5,,1,,Write-In,0,,0,0
+Fulton,HENRY 2,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,131,,98,33
+Fulton,HENRY 2,Court Of Appeals Judicial Retention - Fourth District,,1,,No,64,,49,15
+Fulton,HENRY 2,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,132,,99,33
+Fulton,HENRY 2,Court Of Appeals Judicial Retention - Fifth District,,1,,No,64,,48,16
+Fulton,HENRY 2,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,131,,101,30
+Fulton,HENRY 2,Retention Of Judge Of The Indiana Tax Court,,1,,No,61,,46,15
+Fulton,HENRY 3,Public Question #1,,1,,Yes,123,,98,25
+Fulton,HENRY 3,Public Question #1,,1,,No,63,,48,15
+Fulton,HENRY 3,Public Question #2,,1,,Yes,118,,98,20
+Fulton,HENRY 3,Public Question #2,,1,,No,66,,46,20
+Fulton,HENRY 3,Straight Party,,1,REP,Republican Party,67,,50,17
+Fulton,HENRY 3,Straight Party,,1,DEM,Democratic Party,42,,35,7
+Fulton,HENRY 3,Straight Party,,1,LBT,Libertarian Party,1,,1,0
+Fulton,HENRY 3,Straight Party,,1,LIN,Lincoln Party,0,,0,0
+Fulton,HENRY 3,Secretary of State,,1,REP,Max Engling,104,,78,26
+Fulton,HENRY 3,Secretary of State,,1,DEM,Beau Bayh,82,,67,15
+Fulton,HENRY 3,Secretary of State,,1,LBT,Lauri A. Shillings,3,,3,0
+Fulton,HENRY 3,Secretary of State,,1,LIN,Greg Ballard,4,,3,1
+Fulton,HENRY 3,Secretary of State,,1,,Write-In,0,,0,0
+Fulton,HENRY 3,Auditor of State,,1,REP,Elise Nieshalla,115,,88,27
+Fulton,HENRY 3,Auditor of State,,1,DEM,Jessica Bailey,72,,57,15
+Fulton,HENRY 3,Auditor of State,,1,LBT,John Schick,7,,7,0
+Fulton,HENRY 3,Treasurer of State,,1,REP,Daniel Elliott,122,,95,27
+Fulton,HENRY 3,Treasurer of State,,1,DEM,Coumba Kebe,71,,56,15
+Fulton,HENRY 3,U.S. House,2,1,REP,Rudy Yakym,113,,87,26
+Fulton,HENRY 3,U.S. House,2,1,DEM,Jamee Decio,74,,59,15
+Fulton,HENRY 3,U.S. House,2,1,LBT,William Eric Henry,8,,7,1
+Fulton,HENRY 3,State House,17,1,REP,Jack Jordan,123,,97,26
+Fulton,HENRY 3,State House,17,1,DEM,Mary E. Gibson,70,,54,16
+Fulton,HENRY 3,Judge Of The Fulton County Circuit Court 41st Judicial Circuit,,1,DEM,A. Christopher Lee,124,,102,22
+Fulton,HENRY 3,Prosecuting Attorney 41st Judicial Circuit,,1,REP,Michael Thomas Marrs,143,,111,32
+Fulton,HENRY 3,County Circuit Court Clerk,,1,REP,Dawn Ziemek,147,,114,33
+Fulton,HENRY 3,County Recorder,,1,REP,Debra Bock,145,,113,32
+Fulton,HENRY 3,County Sheriff,,1,REP,Travis Heishman,152,,118,34
+Fulton,HENRY 3,County Surveyor,,1,REP,Seth White,144,,113,31
+Fulton,HENRY 3,County Assessor,,1,REP,Kasey A Lee,149,,114,35
+Fulton,HENRY 3,County Commissioner District 2,,1,REP,Bryan W Lewis,144,,111,33
+Fulton,HENRY 3,County Council Member District 2,,1,REP,Ron Dittman,130,,100,30
+Fulton,HENRY 3,County Council Member District 2,,1,AMS,Chad Corbett,35,,27,8
+Fulton,HENRY 3,"Township Trustee, Henry",,1,REP,Lisa Paxton,146,,114,32
+Fulton,HENRY 3,Akron Town Clerk-Treasurer,,1,REP,Rebecca Hartzler,167,,132,35
+Fulton,HENRY 3,"Township Board Member, Henry",,3,REP,Aaron Bolinger,110,,84,26
+Fulton,HENRY 3,"Township Board Member, Henry",,3,REP,Greg L Groninger,109,,80,29
+Fulton,HENRY 3,"Township Board Member, Henry",,3,REP,Nyle Miller,89,,63,26
+Fulton,HENRY 3,"Township Board Member, Henry",,3,DEM,Barbara Lutterbein,75,,62,13
+Fulton,HENRY 3,Akron Town Council Member,,3,REP,Antonio (TONY) Rameriz,139,,106,33
+Fulton,HENRY 3,Akron Town Council Member,,3,REP,James R Saner,125,,93,32
+Fulton,HENRY 3,Akron Town Council Member,,3,REP,Richard Solano,102,,76,26
+Fulton,HENRY 3,Kosciusko Tippecanoe Valley School Board District 3,,1,,Shelly E. Engle,123,,101,22
+Fulton,HENRY 3,Kosciusko Tippecanoe Valley School Board District 3,,1,,Jamie Murphy,33,,23,10
+Fulton,HENRY 3,Kosciusko Tippecanoe Valley School Board District 3,,1,,Joe Leon Secrist,20,,14,6
+Fulton,HENRY 3,Kosciusko Tippecanoe Valley School Board District 4,,1,REP,Tom Bauters,151,,116,35
+Fulton,HENRY 3,Kosciusko Tippecanoe Valley School Board District 5,,1,,Write-In,5,,5,0
+Fulton,HENRY 3,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,124,,94,30
+Fulton,HENRY 3,Court Of Appeals Judicial Retention - Fourth District,,1,,No,40,,34,6
+Fulton,HENRY 3,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,119,,89,30
+Fulton,HENRY 3,Court Of Appeals Judicial Retention - Fifth District,,1,,No,41,,35,6
+Fulton,HENRY 3,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,123,,94,29
+Fulton,HENRY 3,Retention Of Judge Of The Indiana Tax Court,,1,,No,38,,30,8
+Fulton,LIBERTY,Public Question #1,,1,,Yes,342,,222,120
+Fulton,LIBERTY,Public Question #1,,1,,No,167,,119,48
+Fulton,LIBERTY,Public Question #2,,1,,Yes,344,,219,125
+Fulton,LIBERTY,Public Question #2,,1,,No,165,,120,45
+Fulton,LIBERTY,Straight Party,,1,REP,Republican Party,249,,176,73
+Fulton,LIBERTY,Straight Party,,1,DEM,Democratic Party,92,,32,60
+Fulton,LIBERTY,Straight Party,,1,LBT,Libertarian Party,0,,0,0
+Fulton,LIBERTY,Straight Party,,1,LIN,Lincoln Party,0,,0,0
+Fulton,LIBERTY,Secretary of State,,1,REP,Max Engling,357,,271,86
+Fulton,LIBERTY,Secretary of State,,1,DEM,Beau Bayh,160,,76,84
+Fulton,LIBERTY,Secretary of State,,1,LBT,Lauri A. Shillings,7,,3,4
+Fulton,LIBERTY,Secretary of State,,1,LIN,Greg Ballard,12,,11,1
+Fulton,LIBERTY,Secretary of State,,1,,Write-In,0,,0,0
+Fulton,LIBERTY,Auditor of State,,1,REP,Elise Nieshalla,372,,277,95
+Fulton,LIBERTY,Auditor of State,,1,DEM,Jessica Bailey,142,,65,77
+Fulton,LIBERTY,Auditor of State,,1,LBT,John Schick,19,,16,3
+Fulton,LIBERTY,Treasurer of State,,1,REP,Daniel Elliott,392,,292,100
+Fulton,LIBERTY,Treasurer of State,,1,DEM,Coumba Kebe,140,,64,76
+Fulton,LIBERTY,U.S. House,2,1,REP,Rudy Yakym,384,,288,96
+Fulton,LIBERTY,U.S. House,2,1,DEM,Jamee Decio,138,,60,78
+Fulton,LIBERTY,U.S. House,2,1,LBT,William Eric Henry,12,,10,2
+Fulton,LIBERTY,State House,17,1,REP,Jack Jordan,396,,298,98
+Fulton,LIBERTY,State House,17,1,DEM,Mary E. Gibson,137,,59,78
+Fulton,LIBERTY,Judge Of The Fulton County Circuit Court 41st Judicial Circuit,,1,DEM,A. Christopher Lee,280,,169,111
+Fulton,LIBERTY,Prosecuting Attorney 41st Judicial Circuit,,1,REP,Michael Thomas Marrs,407,,300,107
+Fulton,LIBERTY,County Circuit Court Clerk,,1,REP,Dawn Ziemek,408,,301,107
+Fulton,LIBERTY,County Recorder,,1,REP,Debra Bock,407,,303,104
+Fulton,LIBERTY,County Sheriff,,1,REP,Travis Heishman,412,,305,107
+Fulton,LIBERTY,County Surveyor,,1,REP,Seth White,414,,307,107
+Fulton,LIBERTY,County Assessor,,1,REP,Kasey A Lee,408,,305,103
+Fulton,LIBERTY,County Commissioner District 2,,1,REP,Bryan W Lewis,411,,305,106
+Fulton,LIBERTY,County Council Member District 1,,1,REP,Matthew Finke,398,,303,95
+Fulton,LIBERTY,County Council Member District 1,,1,DEM,Chuck Smith,132,,55,77
+Fulton,LIBERTY,Township Trustee Liberty,,1,REP,Barb Kieninger,407,,301,106
+Fulton,LIBERTY,Fulton Town Clerk-Treasurer,,1,REP,Valerie Gray,71,,56,15
+Fulton,LIBERTY,Township Board Member Liberty,,3,REP,Phillip M Frye,320,,236,84
+Fulton,LIBERTY,Township Board Member Liberty,,3,REP,Donna Oberg,257,,190,67
+Fulton,LIBERTY,Township Board Member Liberty,,3,REP,Linda Spangler Wade,317,,240,77
+Fulton,LIBERTY,Fulton Town Council Member,,3,REP,David Johnson,57,,46,11
+Fulton,LIBERTY,Fulton Town Council Member,,3,REP,Nona Miller,50,,36,14
+Fulton,LIBERTY,Fulton Town Council Member,,3,REP,Timothy A (TIM) Strasser,56,,44,12
+Fulton,LIBERTY,"Caston School Board, District 5 At Large",,1,,Beth Howard,339,,250,89
+Fulton,LIBERTY,"Caston School Board District 1, Wayne Township",,1,,Blain A Hizer,318,,236,82
+Fulton,LIBERTY,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,266,,179,87
+Fulton,LIBERTY,Court Of Appeals Judicial Retention - Fourth District,,1,,No,155,,108,47
+Fulton,LIBERTY,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,257,,171,86
+Fulton,LIBERTY,Court Of Appeals Judicial Retention - Fifth District,,1,,No,155,,108,47
+Fulton,LIBERTY,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,262,,175,87
+Fulton,LIBERTY,Retention Of Judge Of The Indiana Tax Court,,1,,No,154,,109,45
+Fulton,NEWCASTLE 14,Public Question #1,,1,,Yes,175,,99,76
+Fulton,NEWCASTLE 14,Public Question #1,,1,,No,85,,45,40
+Fulton,NEWCASTLE 14,Public Question #2,,1,,Yes,179,,98,81
+Fulton,NEWCASTLE 14,Public Question #2,,1,,No,81,,47,34
+Fulton,NEWCASTLE 14,Straight Party,,1,REP,Republican Party,128,,79,49
+Fulton,NEWCASTLE 14,Straight Party,,1,DEM,Democratic Party,38,,11,27
+Fulton,NEWCASTLE 14,Straight Party,,1,LBT,Libertarian Party,0,,0,0
+Fulton,NEWCASTLE 14,Straight Party,,1,LIN,Lincoln Party,0,,0,0
+Fulton,NEWCASTLE 14,Secretary of State,,1,REP,Max Engling,189,,121,68
+Fulton,NEWCASTLE 14,Secretary of State,,1,DEM,Beau Bayh,72,,25,47
+Fulton,NEWCASTLE 14,Secretary of State,,1,LBT,Lauri A. Shillings,5,,3,2
+Fulton,NEWCASTLE 14,Secretary of State,,1,LIN,Greg Ballard,15,,10,5
+Fulton,NEWCASTLE 14,Secretary of State,,1,,Write-In,0,,0,0
+Fulton,NEWCASTLE 14,Auditor of State,,1,REP,Elise Nieshalla,202,,128,74
+Fulton,NEWCASTLE 14,Auditor of State,,1,DEM,Jessica Bailey,67,,23,44
+Fulton,NEWCASTLE 14,Auditor of State,,1,LBT,John Schick,11,,7,4
+Fulton,NEWCASTLE 14,Treasurer of State,,1,REP,Daniel Elliott,213,,135,78
+Fulton,NEWCASTLE 14,Treasurer of State,,1,DEM,Coumba Kebe,66,,24,42
+Fulton,NEWCASTLE 14,U.S. House,2,1,REP,Rudy Yakym,206,,130,76
+Fulton,NEWCASTLE 14,U.S. House,2,1,DEM,Jamee Decio,65,,22,43
+Fulton,NEWCASTLE 14,U.S. House,2,1,LBT,William Eric Henry,11,,7,4
+Fulton,NEWCASTLE 14,State House,17,1,REP,Jack Jordan,210,,134,76
+Fulton,NEWCASTLE 14,State House,17,1,DEM,Mary E. Gibson,71,,25,46
+Fulton,NEWCASTLE 14,Judge Of The Fulton County Circuit Court 41st Judicial Circuit,,1,DEM,A. Christopher Lee,155,,74,81
+Fulton,NEWCASTLE 14,Prosecuting Attorney 41st Judicial Circuit,,1,REP,Michael Thomas Marrs,223,,140,83
+Fulton,NEWCASTLE 14,County Circuit Court Clerk,,1,REP,Dawn Ziemek,225,,143,82
+Fulton,NEWCASTLE 14,County Recorder,,1,REP,Debra Bock,223,,139,84
+Fulton,NEWCASTLE 14,County Sheriff,,1,REP,Travis Heishman,224,,140,84
+Fulton,NEWCASTLE 14,County Surveyor,,1,REP,Seth White,215,,134,81
+Fulton,NEWCASTLE 14,County Assessor,,1,REP,Kasey A Lee,218,,136,82
+Fulton,NEWCASTLE 14,County Commissioner District 2,,1,REP,Bryan W Lewis,213,,129,84
+Fulton,NEWCASTLE 14,County Council Member District 2,,1,REP,Ron Dittman,205,,127,78
+Fulton,NEWCASTLE 14,County Council Member District 2,,1,AMS,Chad Corbett,39,,21,18
+Fulton,NEWCASTLE 14,"Township Trustee, Newcastle",,1,REP,Megihann K Leininger,224,,138,86
+Fulton,NEWCASTLE 14,"Township Board Member, Newcastle",,3,REP,Meredith Adams,159,,95,64
+Fulton,NEWCASTLE 14,"Township Board Member, Newcastle",,3,REP,Elisabeth E Thompson,125,,72,53
+Fulton,NEWCASTLE 14,"Township Board Member, Newcastle",,3,REP,Denise Williams,138,,76,62
+Fulton,NEWCASTLE 14,Kosciusko Tippecanoe Valley School Board District 3,,1,,Shelly E. Engle,110,,63,47
+Fulton,NEWCASTLE 14,Kosciusko Tippecanoe Valley School Board District 3,,1,,Jamie Murphy,42,,21,21
+Fulton,NEWCASTLE 14,Kosciusko Tippecanoe Valley School Board District 3,,1,,Joe Leon Secrist,49,,32,17
+Fulton,NEWCASTLE 14,Kosciusko Tippecanoe Valley School Board District 4,,1,REP,Tom Bauters,197,,122,75
+Fulton,NEWCASTLE 14,Kosciusko Tippecanoe Valley School Board District 5,,1,,Write-In,3,,2,1
+Fulton,NEWCASTLE 14,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,150,,92,58
+Fulton,NEWCASTLE 14,Court Of Appeals Judicial Retention - Fourth District,,1,,No,53,,27,26
+Fulton,NEWCASTLE 14,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,139,,89,50
+Fulton,NEWCASTLE 14,Court Of Appeals Judicial Retention - Fifth District,,1,,No,58,,28,30
+Fulton,NEWCASTLE 14,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,149,,91,58
+Fulton,NEWCASTLE 14,Retention Of Judge Of The Indiana Tax Court,,1,,No,49,,26,23
+Fulton,RICHLAND 15 EAST,Public Question #1,,1,,Yes,129,,80,49
+Fulton,RICHLAND 15 EAST,Public Question #1,,1,,No,63,,36,27
+Fulton,RICHLAND 15 EAST,Public Question #2,,1,,Yes,126,,75,51
+Fulton,RICHLAND 15 EAST,Public Question #2,,1,,No,60,,39,21
+Fulton,RICHLAND 15 EAST,Straight Party,,1,REP,Republican Party,86,,63,23
+Fulton,RICHLAND 15 EAST,Straight Party,,1,DEM,Democratic Party,32,,9,23
+Fulton,RICHLAND 15 EAST,Straight Party,,1,LBT,Libertarian Party,0,,0,0
+Fulton,RICHLAND 15 EAST,Straight Party,,1,LIN,Lincoln Party,0,,0,0
+Fulton,RICHLAND 15 EAST,Secretary of State,,1,REP,Max Engling,126,,89,37
+Fulton,RICHLAND 15 EAST,Secretary of State,,1,DEM,Beau Bayh,65,,22,43
+Fulton,RICHLAND 15 EAST,Secretary of State,,1,LBT,Lauri A. Shillings,5,,5,0
+Fulton,RICHLAND 15 EAST,Secretary of State,,1,LIN,Greg Ballard,4,,4,0
+Fulton,RICHLAND 15 EAST,Secretary of State,,1,,Write-In,0,,0,0
+Fulton,RICHLAND 15 EAST,Auditor of State,,1,REP,Elise Nieshalla,139,,98,41
+Fulton,RICHLAND 15 EAST,Auditor of State,,1,DEM,Jessica Bailey,57,,18,39
+Fulton,RICHLAND 15 EAST,Auditor of State,,1,LBT,John Schick,4,,3,1
+Fulton,RICHLAND 15 EAST,Treasurer of State,,1,REP,Daniel Elliott,144,,102,42
+Fulton,RICHLAND 15 EAST,Treasurer of State,,1,DEM,Coumba Kebe,56,,18,38
+Fulton,RICHLAND 15 EAST,U.S. House,2,1,REP,Rudy Yakym,139,,99,40
+Fulton,RICHLAND 15 EAST,U.S. House,2,1,DEM,Jamee Decio,57,,18,39
+Fulton,RICHLAND 15 EAST,U.S. House,2,1,LBT,William Eric Henry,3,,2,1
+Fulton,RICHLAND 15 EAST,State House,17,1,REP,Jack Jordan,141,,100,41
+Fulton,RICHLAND 15 EAST,State House,17,1,DEM,Mary E. Gibson,57,,19,38
+Fulton,RICHLAND 15 EAST,Judge Of The Fulton County Circuit Court 41st Judicial Circuit,,1,DEM,A. Christopher Lee,125,,68,57
+Fulton,RICHLAND 15 EAST,Prosecuting Attorney 41st Judicial Circuit,,1,REP,Michael Thomas Marrs,151,,103,48
+Fulton,RICHLAND 15 EAST,County Circuit Court Clerk,,1,REP,Dawn Ziemek,153,,105,48
+Fulton,RICHLAND 15 EAST,County Recorder,,1,REP,Debra Bock,153,,105,48
+Fulton,RICHLAND 15 EAST,County Sheriff,,1,REP,Travis Heishman,157,,107,50
+Fulton,RICHLAND 15 EAST,County Surveyor,,1,REP,Seth White,151,,106,45
+Fulton,RICHLAND 15 EAST,County Assessor,,1,REP,Kasey A Lee,149,,103,46
+Fulton,RICHLAND 15 EAST,County Commissioner District 2,,1,REP,Bryan W Lewis,156,,105,51
+Fulton,RICHLAND 15 EAST,County Council Member District 2,,1,REP,Ron Dittman,136,,94,42
+Fulton,RICHLAND 15 EAST,County Council Member District 2,,1,AMS,Chad Corbett,27,,17,10
+Fulton,RICHLAND 15 EAST,"Township Trustee, Richland",,1,REP,Melinda L Clinger,140,,98,42
+Fulton,RICHLAND 15 EAST,"Township Trustee, Richland",,1,DEM,Sandra J Rose,59,,21,38
+Fulton,RICHLAND 15 EAST,"Township Board Member, Richland",,3,REP,David R Burkett,114,,83,31
+Fulton,RICHLAND 15 EAST,"Township Board Member, Richland",,3,REP,Steven P Hines,88,,59,29
+Fulton,RICHLAND 15 EAST,"Township Board Member, Richland",,3,REP,Dale Overmyer,105,,72,33
+Fulton,RICHLAND 15 EAST,Fulton Rochester School Board District 1,,1,,Kalyn Ranstead,129,,86,43
+Fulton,RICHLAND 15 EAST,Fulton Rochester School Board District 2,,3,REP,Michael A Doran,101,,76,25
+Fulton,RICHLAND 15 EAST,Fulton Rochester School Board District 2,,3,,Tim Durkes,88,,60,28
+Fulton,RICHLAND 15 EAST,Fulton Rochester School Board District 2,,3,,Jennifer Roberts Smith,55,,36,19
+Fulton,RICHLAND 15 EAST,Fulton Rochester School Board District 2,,3,,Ethan L Trottier,47,,29,18
+Fulton,RICHLAND 15 EAST,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,98,,58,40
+Fulton,RICHLAND 15 EAST,Court Of Appeals Judicial Retention - Fourth District,,1,,No,66,,44,22
+Fulton,RICHLAND 15 EAST,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,96,,58,38
+Fulton,RICHLAND 15 EAST,Court Of Appeals Judicial Retention - Fifth District,,1,,No,66,,44,22
+Fulton,RICHLAND 15 EAST,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,90,,57,33
+Fulton,RICHLAND 15 EAST,Retention Of Judge Of The Indiana Tax Court,,1,,No,67,,45,22
+Fulton,RICHLAND 15 WEST,Public Question #1,,1,,Yes,68,,51,17
+Fulton,RICHLAND 15 WEST,Public Question #1,,1,,No,26,,16,10
+Fulton,RICHLAND 15 WEST,Public Question #2,,1,,Yes,67,,50,17
+Fulton,RICHLAND 15 WEST,Public Question #2,,1,,No,27,,18,9
+Fulton,RICHLAND 15 WEST,Straight Party,,1,REP,Republican Party,42,,37,5
+Fulton,RICHLAND 15 WEST,Straight Party,,1,DEM,Democratic Party,10,,4,6
+Fulton,RICHLAND 15 WEST,Straight Party,,1,LBT,Libertarian Party,0,,0,0
+Fulton,RICHLAND 15 WEST,Straight Party,,1,LIN,Lincoln Party,0,,0,0
+Fulton,RICHLAND 15 WEST,Secretary of State,,1,REP,Max Engling,69,,52,17
+Fulton,RICHLAND 15 WEST,Secretary of State,,1,DEM,Beau Bayh,21,,10,11
+Fulton,RICHLAND 15 WEST,Secretary of State,,1,LBT,Lauri A. Shillings,4,,4,0
+Fulton,RICHLAND 15 WEST,Secretary of State,,1,LIN,Greg Ballard,1,,1,0
+Fulton,RICHLAND 15 WEST,Secretary of State,,1,,Write-In,0,,0,0
+Fulton,RICHLAND 15 WEST,Auditor of State,,1,REP,Elise Nieshalla,74,,58,16
+Fulton,RICHLAND 15 WEST,Auditor of State,,1,DEM,Jessica Bailey,20,,9,11
+Fulton,RICHLAND 15 WEST,Auditor of State,,1,LBT,John Schick,3,,1,2
+Fulton,RICHLAND 15 WEST,Treasurer of State,,1,REP,Daniel Elliott,79,,61,18
+Fulton,RICHLAND 15 WEST,Treasurer of State,,1,DEM,Coumba Kebe,17,,6,11
+Fulton,RICHLAND 15 WEST,U.S. House,2,1,REP,Rudy Yakym,77,,60,17
+Fulton,RICHLAND 15 WEST,U.S. House,2,1,DEM,Jamee Decio,17,,5,12
+Fulton,RICHLAND 15 WEST,U.S. House,2,1,LBT,William Eric Henry,3,,3,0
+Fulton,RICHLAND 15 WEST,State House,17,1,REP,Jack Jordan,77,,59,18
+Fulton,RICHLAND 15 WEST,State House,17,1,DEM,Mary E. Gibson,19,,8,11
+Fulton,RICHLAND 15 WEST,Judge Of The Fulton County Circuit Court 41st Judicial Circuit,,1,DEM,A. Christopher Lee,53,,32,21
+Fulton,RICHLAND 15 WEST,Prosecuting Attorney 41st Judicial Circuit,,1,REP,Michael Thomas Marrs,79,,59,20
+Fulton,RICHLAND 15 WEST,County Circuit Court Clerk,,1,REP,Dawn Ziemek,83,,61,22
+Fulton,RICHLAND 15 WEST,County Recorder,,1,REP,Debra Bock,83,,63,20
+Fulton,RICHLAND 15 WEST,County Sheriff,,1,REP,Travis Heishman,85,,63,22
+Fulton,RICHLAND 15 WEST,County Surveyor,,1,REP,Seth White,83,,61,22
+Fulton,RICHLAND 15 WEST,County Assessor,,1,REP,Kasey A Lee,80,,59,21
+Fulton,RICHLAND 15 WEST,County Commissioner District 2,,1,REP,Bryan W Lewis,78,,56,22
+Fulton,RICHLAND 15 WEST,County Council Member District 1,,1,REP,Matthew Finke,74,,58,16
+Fulton,RICHLAND 15 WEST,County Council Member District 1,,1,DEM,Chuck Smith,22,,9,13
+Fulton,RICHLAND 15 WEST,"Township Trustee, Richland",,1,REP,Melinda L Clinger,79,,62,17
+Fulton,RICHLAND 15 WEST,"Township Trustee, Richland",,1,DEM,Sandra J Rose,17,,5,12
+Fulton,RICHLAND 15 WEST,"Township Board Member, Richland",,3,REP,David R Burkett,57,,42,15
+Fulton,RICHLAND 15 WEST,"Township Board Member, Richland",,3,REP,Steven P Hines,43,,27,16
+Fulton,RICHLAND 15 WEST,"Township Board Member, Richland",,3,REP,Dale Overmyer,65,,50,15
+Fulton,RICHLAND 15 WEST,Fulton Rochester School Board District 1,,1,,Kalyn Ranstead,65,,49,16
+Fulton,RICHLAND 15 WEST,Fulton Rochester School Board District 2,,3,REP,Michael A Doran,56,,42,14
+Fulton,RICHLAND 15 WEST,Fulton Rochester School Board District 2,,3,,Tim Durkes,47,,35,12
+Fulton,RICHLAND 15 WEST,Fulton Rochester School Board District 2,,3,,Jennifer Roberts Smith,23,,13,10
+Fulton,RICHLAND 15 WEST,Fulton Rochester School Board District 2,,3,,Ethan L Trottier,26,,20,6
+Fulton,RICHLAND 15 WEST,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,40,,27,13
+Fulton,RICHLAND 15 WEST,Court Of Appeals Judicial Retention - Fourth District,,1,,No,30,,23,7
+Fulton,RICHLAND 15 WEST,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,40,,29,11
+Fulton,RICHLAND 15 WEST,Court Of Appeals Judicial Retention - Fifth District,,1,,No,30,,21,9
+Fulton,RICHLAND 15 WEST,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,44,,30,14
+Fulton,RICHLAND 15 WEST,Retention Of Judge Of The Indiana Tax Court,,1,,No,27,,21,6
+Fulton,ROCHESTER 1,Public Question #1,,1,,Yes,132,,84,48
+Fulton,ROCHESTER 1,Public Question #1,,1,,No,50,,25,25
+Fulton,ROCHESTER 1,Public Question #2,,1,,Yes,121,,80,41
+Fulton,ROCHESTER 1,Public Question #2,,1,,No,59,,29,30
+Fulton,ROCHESTER 1,Straight Party,,1,REP,Republican Party,82,,52,30
+Fulton,ROCHESTER 1,Straight Party,,1,DEM,Democratic Party,40,,19,21
+Fulton,ROCHESTER 1,Straight Party,,1,LBT,Libertarian Party,1,,0,1
+Fulton,ROCHESTER 1,Straight Party,,1,LIN,Lincoln Party,1,,1,0
+Fulton,ROCHESTER 1,Secretary of State,,1,REP,Max Engling,102,,62,40
+Fulton,ROCHESTER 1,Secretary of State,,1,DEM,Beau Bayh,81,,45,36
+Fulton,ROCHESTER 1,Secretary of State,,1,LBT,Lauri A. Shillings,5,,3,2
+Fulton,ROCHESTER 1,Secretary of State,,1,LIN,Greg Ballard,4,,2,2
+Fulton,ROCHESTER 1,Secretary of State,,1,,Write-In,0,,0,0
+Fulton,ROCHESTER 1,Auditor of State,,1,REP,Elise Nieshalla,113,,71,42
+Fulton,ROCHESTER 1,Auditor of State,,1,DEM,Jessica Bailey,69,,35,34
+Fulton,ROCHESTER 1,Auditor of State,,1,LBT,John Schick,9,,5,4
+Fulton,ROCHESTER 1,Treasurer of State,,1,REP,Daniel Elliott,123,,76,47
+Fulton,ROCHESTER 1,Treasurer of State,,1,DEM,Coumba Kebe,69,,36,33
+Fulton,ROCHESTER 1,U.S. House,2,1,REP,Rudy Yakym,108,,68,40
+Fulton,ROCHESTER 1,U.S. House,2,1,DEM,Jamee Decio,75,,39,36
+Fulton,ROCHESTER 1,U.S. House,2,1,LBT,William Eric Henry,8,,4,4
+Fulton,ROCHESTER 1,State House,17,1,REP,Jack Jordan,115,,72,43
+Fulton,ROCHESTER 1,State House,17,1,DEM,Mary E. Gibson,75,,40,35
+Fulton,ROCHESTER 1,Judge Of The Fulton County Circuit Court 41st Judicial Circuit,,1,DEM,A. Christopher Lee,120,,63,57
+Fulton,ROCHESTER 1,Prosecuting Attorney 41st Judicial Circuit,,1,REP,Michael Thomas Marrs,142,,88,54
+Fulton,ROCHESTER 1,County Circuit Court Clerk,,1,REP,Dawn Ziemek,145,,92,53
+Fulton,ROCHESTER 1,County Recorder,,1,REP,Debra Bock,144,,92,52
+Fulton,ROCHESTER 1,County Sheriff,,1,REP,Travis Heishman,145,,90,55
+Fulton,ROCHESTER 1,County Surveyor,,1,REP,Seth White,146,,91,55
+Fulton,ROCHESTER 1,County Assessor,,1,REP,Kasey A Lee,147,,94,53
+Fulton,ROCHESTER 1,County Commissioner District 2,,1,REP,Bryan W Lewis,141,,89,52
+Fulton,ROCHESTER 1,County Council Member District 3,,1,REP,Chayse A Thompson,138,,89,49
+Fulton,ROCHESTER 1,"Township Trustee, Rochester",,1,DEM,Jayne A Tyler,108,,59,49
+Fulton,ROCHESTER 1,"Township Board Member, Rochester",,3,DEM,Stephen R Coleman,70,,38,32
+Fulton,ROCHESTER 1,"Township Board Member, Rochester",,3,DEM,Dixie L Good,75,,42,33
+Fulton,ROCHESTER 1,"Township Board Member, Rochester",,3,DEM,Maria Kelsay,70,,39,31
+Fulton,ROCHESTER 1,Fulton Rochester School Board District 1,,1,,Kalyn Ranstead,104,,64,40
+Fulton,ROCHESTER 1,Fulton Rochester School Board District 2,,3,REP,Michael A Doran,101,,60,41
+Fulton,ROCHESTER 1,Fulton Rochester School Board District 2,,3,,Tim Durkes,72,,36,36
+Fulton,ROCHESTER 1,Fulton Rochester School Board District 2,,3,,Jennifer Roberts Smith,53,,32,21
+Fulton,ROCHESTER 1,Fulton Rochester School Board District 2,,3,,Ethan L Trottier,46,,26,20
+Fulton,ROCHESTER 1,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,100,,59,41
+Fulton,ROCHESTER 1,Court Of Appeals Judicial Retention - Fourth District,,1,,No,58,,32,26
+Fulton,ROCHESTER 1,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,102,,59,43
+Fulton,ROCHESTER 1,Court Of Appeals Judicial Retention - Fifth District,,1,,No,51,,29,22
+Fulton,ROCHESTER 1,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,102,,58,44
+Fulton,ROCHESTER 1,Retention Of Judge Of The Indiana Tax Court,,1,,No,51,,31,20
+Fulton,ROCHESTER 2,Public Question #1,,1,,Yes,141,,78,63
+Fulton,ROCHESTER 2,Public Question #1,,1,,No,91,,50,41
+Fulton,ROCHESTER 2,Public Question #2,,1,,Yes,133,,77,56
+Fulton,ROCHESTER 2,Public Question #2,,1,,No,98,,53,45
+Fulton,ROCHESTER 2,Straight Party,,1,REP,Republican Party,85,,42,43
+Fulton,ROCHESTER 2,Straight Party,,1,DEM,Democratic Party,54,,33,21
+Fulton,ROCHESTER 2,Straight Party,,1,LBT,Libertarian Party,2,,2,0
+Fulton,ROCHESTER 2,Straight Party,,1,LIN,Lincoln Party,1,,1,0
+Fulton,ROCHESTER 2,Secretary of State,,1,REP,Max Engling,117,,65,52
+Fulton,ROCHESTER 2,Secretary of State,,1,DEM,Beau Bayh,114,,60,54
+Fulton,ROCHESTER 2,Secretary of State,,1,LBT,Lauri A. Shillings,8,,7,1
+Fulton,ROCHESTER 2,Secretary of State,,1,LIN,Greg Ballard,2,,2,0
+Fulton,ROCHESTER 2,Secretary of State,,1,,Write-In,0,,0,0
+Fulton,ROCHESTER 2,Auditor of State,,1,REP,Elise Nieshalla,128,,71,57
+Fulton,ROCHESTER 2,Auditor of State,,1,DEM,Jessica Bailey,102,,55,47
+Fulton,ROCHESTER 2,Auditor of State,,1,LBT,John Schick,10,,8,2
+Fulton,ROCHESTER 2,Treasurer of State,,1,REP,Daniel Elliott,144,,84,60
+Fulton,ROCHESTER 2,Treasurer of State,,1,DEM,Coumba Kebe,96,,50,46
+Fulton,ROCHESTER 2,U.S. House,2,1,REP,Rudy Yakym,127,,67,60
+Fulton,ROCHESTER 2,U.S. House,2,1,DEM,Jamee Decio,106,,60,46
+Fulton,ROCHESTER 2,U.S. House,2,1,LBT,William Eric Henry,9,,8,1
+Fulton,ROCHESTER 2,State House,17,1,REP,Jack Jordan,137,,75,62
+Fulton,ROCHESTER 2,State House,17,1,DEM,Mary E. Gibson,103,,59,44
+Fulton,ROCHESTER 2,Judge Of The Fulton County Circuit Court 41st Judicial Circuit,,1,DEM,A. Christopher Lee,173,,103,70
+Fulton,ROCHESTER 2,Prosecuting Attorney 41st Judicial Circuit,,1,REP,Michael Thomas Marrs,173,,96,77
+Fulton,ROCHESTER 2,County Circuit Court Clerk,,1,REP,Dawn Ziemek,173,,97,76
+Fulton,ROCHESTER 2,County Recorder,,1,REP,Debra Bock,172,,96,76
+Fulton,ROCHESTER 2,County Sheriff,,1,REP,Travis Heishman,175,,99,76
+Fulton,ROCHESTER 2,County Surveyor,,1,REP,Seth White,172,,97,75
+Fulton,ROCHESTER 2,County Assessor,,1,REP,Kasey A Lee,169,,97,72
+Fulton,ROCHESTER 2,County Commissioner District 2,,1,REP,Bryan W Lewis,160,,88,72
+Fulton,ROCHESTER 2,County Council Member District 3,,1,REP,Chayse A Thompson,164,,93,71
+Fulton,ROCHESTER 2,"Township Trustee, Rochester",,1,DEM,Jayne A Tyler,146,,86,60
+Fulton,ROCHESTER 2,"Township Board Member, Rochester",,3,DEM,Stephen R Coleman,91,,48,43
+Fulton,ROCHESTER 2,"Township Board Member, Rochester",,3,DEM,Dixie L Good,107,,60,47
+Fulton,ROCHESTER 2,"Township Board Member, Rochester",,3,DEM,Maria Kelsay,101,,53,48
+Fulton,ROCHESTER 2,Fulton Rochester School Board District 1,,1,,Kalyn Ranstead,144,,85,59
+Fulton,ROCHESTER 2,Fulton Rochester School Board District 2,,3,REP,Michael A Doran,115,,64,51
+Fulton,ROCHESTER 2,Fulton Rochester School Board District 2,,3,,Tim Durkes,106,,65,41
+Fulton,ROCHESTER 2,Fulton Rochester School Board District 2,,3,,Jennifer Roberts Smith,83,,41,42
+Fulton,ROCHESTER 2,Fulton Rochester School Board District 2,,3,,Ethan L Trottier,78,,45,33
+Fulton,ROCHESTER 2,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,126,,68,58
+Fulton,ROCHESTER 2,Court Of Appeals Judicial Retention - Fourth District,,1,,No,68,,37,31
+Fulton,ROCHESTER 2,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,117,,66,51
+Fulton,ROCHESTER 2,Court Of Appeals Judicial Retention - Fifth District,,1,,No,74,,37,37
+Fulton,ROCHESTER 2,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,111,,59,52
+Fulton,ROCHESTER 2,Retention Of Judge Of The Indiana Tax Court,,1,,No,76,,40,36
+Fulton,ROCHESTER 3,Public Question #1,,1,,Yes,157,,94,63
+Fulton,ROCHESTER 3,Public Question #1,,1,,No,98,,57,41
+Fulton,ROCHESTER 3,Public Question #2,,1,,Yes,171,,100,71
+Fulton,ROCHESTER 3,Public Question #2,,1,,No,85,,50,35
+Fulton,ROCHESTER 3,Straight Party,,1,REP,Republican Party,117,,77,40
+Fulton,ROCHESTER 3,Straight Party,,1,DEM,Democratic Party,58,,21,37
+Fulton,ROCHESTER 3,Straight Party,,1,LBT,Libertarian Party,3,,3,0
+Fulton,ROCHESTER 3,Straight Party,,1,LIN,Lincoln Party,0,,0,0
+Fulton,ROCHESTER 3,Secretary of State,,1,REP,Max Engling,155,,100,55
+Fulton,ROCHESTER 3,Secretary of State,,1,DEM,Beau Bayh,100,,45,55
+Fulton,ROCHESTER 3,Secretary of State,,1,LBT,Lauri A. Shillings,8,,7,1
+Fulton,ROCHESTER 3,Secretary of State,,1,LIN,Greg Ballard,6,,4,2
+Fulton,ROCHESTER 3,Secretary of State,,1,,Write-In,0,,0,0
+Fulton,ROCHESTER 3,Auditor of State,,1,REP,Elise Nieshalla,158,,102,56
+Fulton,ROCHESTER 3,Auditor of State,,1,DEM,Jessica Bailey,102,,46,56
+Fulton,ROCHESTER 3,Auditor of State,,1,LBT,John Schick,9,,8,1
+Fulton,ROCHESTER 3,Treasurer of State,,1,REP,Daniel Elliott,167,,107,60
+Fulton,ROCHESTER 3,Treasurer of State,,1,DEM,Coumba Kebe,103,,49,54
+Fulton,ROCHESTER 3,U.S. House,2,1,REP,Rudy Yakym,160,,100,60
+Fulton,ROCHESTER 3,U.S. House,2,1,DEM,Jamee Decio,99,,46,53
+Fulton,ROCHESTER 3,U.S. House,2,1,LBT,William Eric Henry,11,,10,1
+Fulton,ROCHESTER 3,State House,17,1,REP,Jack Jordan,169,,109,60
+Fulton,ROCHESTER 3,State House,17,1,DEM,Mary E. Gibson,100,,46,54
+Fulton,ROCHESTER 3,Judge Of The Fulton County Circuit Court 41st Judicial Circuit,,1,DEM,A. Christopher Lee,180,,99,81
+Fulton,ROCHESTER 3,Prosecuting Attorney 41st Judicial Circuit,,1,REP,Michael Thomas Marrs,209,,130,79
+Fulton,ROCHESTER 3,County Circuit Court Clerk,,1,REP,Dawn Ziemek,209,,131,78
+Fulton,ROCHESTER 3,County Recorder,,1,REP,Debra Bock,204,,128,76
+Fulton,ROCHESTER 3,County Sheriff,,1,REP,Travis Heishman,209,,132,77
+Fulton,ROCHESTER 3,County Surveyor,,1,REP,Seth White,204,,130,74
+Fulton,ROCHESTER 3,County Assessor,,1,REP,Kasey A Lee,206,,133,73
+Fulton,ROCHESTER 3,County Commissioner District 2,,1,REP,Bryan W Lewis,203,,128,75
+Fulton,ROCHESTER 3,County Council Member District 3,,1,REP,Chayse A Thompson,204,,132,72
+Fulton,ROCHESTER 3,"Township Trustee, Rochester",,1,DEM,Jayne A Tyler,144,,77,67
+Fulton,ROCHESTER 3,"Township Board Member, Rochester",,3,DEM,Stephen R Coleman,95,,53,42
+Fulton,ROCHESTER 3,"Township Board Member, Rochester",,3,DEM,Dixie L Good,107,,58,49
+Fulton,ROCHESTER 3,"Township Board Member, Rochester",,3,DEM,Maria Kelsay,103,,56,47
+Fulton,ROCHESTER 3,Fulton Rochester School Board District 1,,1,,Kalyn Ranstead,160,,91,69
+Fulton,ROCHESTER 3,Fulton Rochester School Board District 2,,3,REP,Michael A Doran,118,,74,44
+Fulton,ROCHESTER 3,Fulton Rochester School Board District 2,,3,,Tim Durkes,121,,75,46
+Fulton,ROCHESTER 3,Fulton Rochester School Board District 2,,3,,Jennifer Roberts Smith,85,,38,47
+Fulton,ROCHESTER 3,Fulton Rochester School Board District 2,,3,,Ethan L Trottier,79,,43,36
+Fulton,ROCHESTER 3,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,140,,79,61
+Fulton,ROCHESTER 3,Court Of Appeals Judicial Retention - Fourth District,,1,,No,76,,45,31
+Fulton,ROCHESTER 3,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,130,,76,54
+Fulton,ROCHESTER 3,Court Of Appeals Judicial Retention - Fifth District,,1,,No,80,,45,35
+Fulton,ROCHESTER 3,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,127,,72,55
+Fulton,ROCHESTER 3,Retention Of Judge Of The Indiana Tax Court,,1,,No,84,,50,34
+Fulton,ROCHESTER 4,Public Question #1,,1,,Yes,199,,86,113
+Fulton,ROCHESTER 4,Public Question #1,,1,,No,121,,51,70
+Fulton,ROCHESTER 4,Public Question #2,,1,,Yes,206,,92,114
+Fulton,ROCHESTER 4,Public Question #2,,1,,No,114,,47,67
+Fulton,ROCHESTER 4,Straight Party,,1,REP,Republican Party,119,,48,71
+Fulton,ROCHESTER 4,Straight Party,,1,DEM,Democratic Party,45,,17,28
+Fulton,ROCHESTER 4,Straight Party,,1,LBT,Libertarian Party,3,,1,2
+Fulton,ROCHESTER 4,Straight Party,,1,LIN,Lincoln Party,0,,0,0
+Fulton,ROCHESTER 4,Secretary of State,,1,REP,Max Engling,186,,89,97
+Fulton,ROCHESTER 4,Secretary of State,,1,DEM,Beau Bayh,139,,43,96
+Fulton,ROCHESTER 4,Secretary of State,,1,LBT,Lauri A. Shillings,8,,5,3
+Fulton,ROCHESTER 4,Secretary of State,,1,LIN,Greg Ballard,14,,8,6
+Fulton,ROCHESTER 4,Secretary of State,,1,,Write-In,0,,0,0
+Fulton,ROCHESTER 4,Auditor of State,,1,REP,Elise Nieshalla,213,,102,111
+Fulton,ROCHESTER 4,Auditor of State,,1,DEM,Jessica Bailey,126,,38,88
+Fulton,ROCHESTER 4,Auditor of State,,1,LBT,John Schick,7,,4,3
+Fulton,ROCHESTER 4,Treasurer of State,,1,REP,Daniel Elliott,229,,110,119
+Fulton,ROCHESTER 4,Treasurer of State,,1,DEM,Coumba Kebe,118,,34,84
+Fulton,ROCHESTER 4,U.S. House,2,1,REP,Rudy Yakym,219,,105,114
+Fulton,ROCHESTER 4,U.S. House,2,1,DEM,Jamee Decio,118,,32,86
+Fulton,ROCHESTER 4,U.S. House,2,1,LBT,William Eric Henry,9,,5,4
+Fulton,ROCHESTER 4,State House,17,1,REP,Jack Jordan,223,,106,117
+Fulton,ROCHESTER 4,State House,17,1,DEM,Mary E. Gibson,119,,36,83
+Fulton,ROCHESTER 4,Judge Of The Fulton County Circuit Court 41st Judicial Circuit,,1,DEM,A. Christopher Lee,243,,102,141
+Fulton,ROCHESTER 4,Prosecuting Attorney 41st Judicial Circuit,,1,REP,Michael Thomas Marrs,274,,118,156
+Fulton,ROCHESTER 4,County Circuit Court Clerk,,1,REP,Dawn Ziemek,264,,118,146
+Fulton,ROCHESTER 4,County Recorder,,1,REP,Debra Bock,264,,117,147
+Fulton,ROCHESTER 4,County Sheriff,,1,REP,Travis Heishman,284,,125,159
+Fulton,ROCHESTER 4,County Surveyor,,1,REP,Seth White,270,,119,151
+Fulton,ROCHESTER 4,County Assessor,,1,REP,Kasey A Lee,265,,118,147
+Fulton,ROCHESTER 4,County Commissioner District 2,,1,REP,Bryan W Lewis,258,,113,145
+Fulton,ROCHESTER 4,County Council Member District 3,,1,REP,Chayse A Thompson,264,,120,144
+Fulton,ROCHESTER 4,"Township Trustee, Rochester",,1,DEM,Jayne A Tyler,192,,74,118
+Fulton,ROCHESTER 4,"Township Board Member, Rochester",,3,DEM,Stephen R Coleman,134,,50,84
+Fulton,ROCHESTER 4,"Township Board Member, Rochester",,3,DEM,Dixie L Good,147,,55,92
+Fulton,ROCHESTER 4,"Township Board Member, Rochester",,3,DEM,Maria Kelsay,127,,42,85
+Fulton,ROCHESTER 4,Fulton Rochester School Board District 1,,1,,Kalyn Ranstead,197,,91,106
+Fulton,ROCHESTER 4,Fulton Rochester School Board District 2,,3,REP,Michael A Doran,193,,94,99
+Fulton,ROCHESTER 4,Fulton Rochester School Board District 2,,3,,Tim Durkes,175,,77,98
+Fulton,ROCHESTER 4,Fulton Rochester School Board District 2,,3,,Jennifer Roberts Smith,121,,39,82
+Fulton,ROCHESTER 4,Fulton Rochester School Board District 2,,3,,Ethan L Trottier,103,,46,57
+Fulton,ROCHESTER 4,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,167,,75,92
+Fulton,ROCHESTER 4,Court Of Appeals Judicial Retention - Fourth District,,1,,No,97,,34,63
+Fulton,ROCHESTER 4,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,160,,76,84
+Fulton,ROCHESTER 4,Court Of Appeals Judicial Retention - Fifth District,,1,,No,96,,31,65
+Fulton,ROCHESTER 4,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,167,,78,89
+Fulton,ROCHESTER 4,Retention Of Judge Of The Indiana Tax Court,,1,,No,91,,29,62
+Fulton,ROCHESTER 5,Public Question #1,,1,,Yes,330,,103,227
+Fulton,ROCHESTER 5,Public Question #1,,1,,No,146,,56,90
+Fulton,ROCHESTER 5,Public Question #2,,1,,Yes,312,,108,204
+Fulton,ROCHESTER 5,Public Question #2,,1,,No,166,,49,117
+Fulton,ROCHESTER 5,Straight Party,,1,REP,Republican Party,188,,78,110
+Fulton,ROCHESTER 5,Straight Party,,1,DEM,Democratic Party,66,,12,54
+Fulton,ROCHESTER 5,Straight Party,,1,LBT,Libertarian Party,3,,2,1
+Fulton,ROCHESTER 5,Straight Party,,1,LIN,Lincoln Party,0,,0,0
+Fulton,ROCHESTER 5,Secretary of State,,1,REP,Max Engling,283,,116,167
+Fulton,ROCHESTER 5,Secretary of State,,1,DEM,Beau Bayh,192,,46,146
+Fulton,ROCHESTER 5,Secretary of State,,1,LBT,Lauri A. Shillings,7,,4,3
+Fulton,ROCHESTER 5,Secretary of State,,1,LIN,Greg Ballard,23,,6,17
+Fulton,ROCHESTER 5,Secretary of State,,1,,Write-In,0,,0,0
+Fulton,ROCHESTER 5,Auditor of State,,1,REP,Elise Nieshalla,330,,130,200
+Fulton,ROCHESTER 5,Auditor of State,,1,DEM,Jessica Bailey,163,,36,127
+Fulton,ROCHESTER 5,Auditor of State,,1,LBT,John Schick,13,,6,7
+Fulton,ROCHESTER 5,Treasurer of State,,1,REP,Daniel Elliott,354,,136,218
+Fulton,ROCHESTER 5,Treasurer of State,,1,DEM,Coumba Kebe,148,,35,113
+Fulton,ROCHESTER 5,U.S. House,2,1,REP,Rudy Yakym,338,,130,208
+Fulton,ROCHESTER 5,U.S. House,2,1,DEM,Jamee Decio,159,,36,123
+Fulton,ROCHESTER 5,U.S. House,2,1,LBT,William Eric Henry,12,,7,5
+Fulton,ROCHESTER 5,State House,17,1,REP,Jack Jordan,339,,135,204
+Fulton,ROCHESTER 5,State House,17,1,DEM,Mary E. Gibson,164,,36,128
+Fulton,ROCHESTER 5,Judge Of The Fulton County Circuit Court 41st Judicial Circuit,,1,DEM,A. Christopher Lee,328,,103,225
+Fulton,ROCHESTER 5,Prosecuting Attorney 41st Judicial Circuit,,1,REP,Michael Thomas Marrs,408,,152,256
+Fulton,ROCHESTER 5,County Circuit Court Clerk,,1,REP,Dawn Ziemek,404,,152,252
+Fulton,ROCHESTER 5,County Recorder,,1,REP,Debra Bock,403,,151,252
+Fulton,ROCHESTER 5,County Sheriff,,1,REP,Travis Heishman,417,,153,264
+Fulton,ROCHESTER 5,County Surveyor,,1,REP,Seth White,406,,155,251
+Fulton,ROCHESTER 5,County Assessor,,1,REP,Kasey A Lee,411,,152,259
+Fulton,ROCHESTER 5,County Commissioner District 2,,1,REP,Bryan W Lewis,389,,143,246
+Fulton,ROCHESTER 5,County Council Member District 4,,1,REP,Randy J Gundrum,299,,116,183
+Fulton,ROCHESTER 5,County Council Member District 4,,1,DEM,Josh Zehner,199,,56,143
+Fulton,ROCHESTER 5,"Township Trustee, Rochester",,1,DEM,Jayne A Tyler,261,,83,178
+Fulton,ROCHESTER 5,"Township Board Member, Rochester",,3,DEM,Stephen R Coleman,194,,62,132
+Fulton,ROCHESTER 5,"Township Board Member, Rochester",,3,DEM,Dixie L Good,185,,49,136
+Fulton,ROCHESTER 5,"Township Board Member, Rochester",,3,DEM,Maria Kelsay,173,,44,129
+Fulton,ROCHESTER 5,Fulton Rochester School Board District 1,,1,,Kalyn Ranstead,284,,94,190
+Fulton,ROCHESTER 5,Fulton Rochester School Board District 2,,3,REP,Michael A Doran,294,,106,188
+Fulton,ROCHESTER 5,Fulton Rochester School Board District 2,,3,,Tim Durkes,256,,73,183
+Fulton,ROCHESTER 5,Fulton Rochester School Board District 2,,3,,Jennifer Roberts Smith,170,,44,126
+Fulton,ROCHESTER 5,Fulton Rochester School Board District 2,,3,,Ethan L Trottier,133,,34,99
+Fulton,ROCHESTER 5,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,289,,101,188
+Fulton,ROCHESTER 5,Court Of Appeals Judicial Retention - Fourth District,,1,,No,82,,21,61
+Fulton,ROCHESTER 5,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,273,,96,177
+Fulton,ROCHESTER 5,Court Of Appeals Judicial Retention - Fifth District,,1,,No,85,,23,62
+Fulton,ROCHESTER 5,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,273,,95,178
+Fulton,ROCHESTER 5,Retention Of Judge Of The Indiana Tax Court,,1,,No,81,,21,60
+Fulton,ROCHESTER 6,Public Question #1,,1,,Yes,170,,90,80
+Fulton,ROCHESTER 6,Public Question #1,,1,,No,85,,49,36
+Fulton,ROCHESTER 6,Public Question #2,,1,,Yes,160,,87,73
+Fulton,ROCHESTER 6,Public Question #2,,1,,No,89,,50,39
+Fulton,ROCHESTER 6,Straight Party,,1,REP,Republican Party,103,,52,51
+Fulton,ROCHESTER 6,Straight Party,,1,DEM,Democratic Party,48,,20,28
+Fulton,ROCHESTER 6,Straight Party,,1,LBT,Libertarian Party,0,,0,0
+Fulton,ROCHESTER 6,Straight Party,,1,LIN,Lincoln Party,1,,1,0
+Fulton,ROCHESTER 6,Secretary of State,,1,REP,Max Engling,146,,83,63
+Fulton,ROCHESTER 6,Secretary of State,,1,DEM,Beau Bayh,109,,55,54
+Fulton,ROCHESTER 6,Secretary of State,,1,LBT,Lauri A. Shillings,6,,6,0
+Fulton,ROCHESTER 6,Secretary of State,,1,LIN,Greg Ballard,5,,3,2
+Fulton,ROCHESTER 6,Secretary of State,,1,,Write-In,0,,0,0
+Fulton,ROCHESTER 6,Auditor of State,,1,REP,Elise Nieshalla,165,,95,70
+Fulton,ROCHESTER 6,Auditor of State,,1,DEM,Jessica Bailey,90,,44,46
+Fulton,ROCHESTER 6,Auditor of State,,1,LBT,John Schick,9,,7,2
+Fulton,ROCHESTER 6,Treasurer of State,,1,REP,Daniel Elliott,177,,104,73
+Fulton,ROCHESTER 6,Treasurer of State,,1,DEM,Coumba Kebe,88,,42,46
+Fulton,ROCHESTER 6,U.S. House,2,1,REP,Rudy Yakym,162,,91,71
+Fulton,ROCHESTER 6,U.S. House,2,1,DEM,Jamee Decio,95,,47,48
+Fulton,ROCHESTER 6,U.S. House,2,1,LBT,William Eric Henry,10,,9,1
+Fulton,ROCHESTER 6,State House,17,1,REP,Jack Jordan,169,,98,71
+Fulton,ROCHESTER 6,State House,17,1,DEM,Mary E. Gibson,94,,45,49
+Fulton,ROCHESTER 6,Judge Of The Fulton County Circuit Court 41st Judicial Circuit,,1,DEM,A. Christopher Lee,181,,102,79
+Fulton,ROCHESTER 6,Prosecuting Attorney 41st Judicial Circuit,,1,REP,Michael Thomas Marrs,207,,118,89
+Fulton,ROCHESTER 6,County Circuit Court Clerk,,1,REP,Dawn Ziemek,212,,121,91
+Fulton,ROCHESTER 6,County Recorder,,1,REP,Debra Bock,212,,121,91
+Fulton,ROCHESTER 6,County Sheriff,,1,REP,Travis Heishman,216,,124,92
+Fulton,ROCHESTER 6,County Surveyor,,1,REP,Seth White,215,,121,94
+Fulton,ROCHESTER 6,County Assessor,,1,REP,Kasey A Lee,221,,125,96
+Fulton,ROCHESTER 6,County Commissioner District 2,,1,REP,Bryan W Lewis,203,,114,89
+Fulton,ROCHESTER 6,County Council Member District 4,,1,REP,Randy J Gundrum,168,,97,71
+Fulton,ROCHESTER 6,County Council Member District 4,,1,DEM,Josh Zehner,97,,48,49
+Fulton,ROCHESTER 6,"Township Trustee, Rochester",,1,DEM,Jayne A Tyler,148,,83,65
+Fulton,ROCHESTER 6,"Township Board Member, Rochester",,3,DEM,Stephen R Coleman,97,,56,41
+Fulton,ROCHESTER 6,"Township Board Member, Rochester",,3,DEM,Dixie L Good,114,,62,52
+Fulton,ROCHESTER 6,"Township Board Member, Rochester",,3,DEM,Maria Kelsay,94,,51,43
+Fulton,ROCHESTER 6,Fulton Rochester School Board District 1,,1,,Kalyn Ranstead,169,,103,66
+Fulton,ROCHESTER 6,Fulton Rochester School Board District 2,,3,REP,Michael A Doran,138,,76,62
+Fulton,ROCHESTER 6,Fulton Rochester School Board District 2,,3,,Tim Durkes,134,,74,60
+Fulton,ROCHESTER 6,Fulton Rochester School Board District 2,,3,,Jennifer Roberts Smith,88,,48,40
+Fulton,ROCHESTER 6,Fulton Rochester School Board District 2,,3,,Ethan L Trottier,76,,41,35
+Fulton,ROCHESTER 6,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,129,,68,61
+Fulton,ROCHESTER 6,Court Of Appeals Judicial Retention - Fourth District,,1,,No,85,,53,32
+Fulton,ROCHESTER 6,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,119,,68,51
+Fulton,ROCHESTER 6,Court Of Appeals Judicial Retention - Fifth District,,1,,No,87,,50,37
+Fulton,ROCHESTER 6,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,121,,67,54
+Fulton,ROCHESTER 6,Retention Of Judge Of The Indiana Tax Court,,1,,No,79,,45,34
+Fulton,ROCHESTER 7,Public Question #1,,1,,Yes,251,,121,130
+Fulton,ROCHESTER 7,Public Question #1,,1,,No,138,,61,77
+Fulton,ROCHESTER 7,Public Question #2,,1,,Yes,241,,116,125
+Fulton,ROCHESTER 7,Public Question #2,,1,,No,152,,70,82
+Fulton,ROCHESTER 7,Straight Party,,1,REP,Republican Party,145,,69,76
+Fulton,ROCHESTER 7,Straight Party,,1,DEM,Democratic Party,56,,17,39
+Fulton,ROCHESTER 7,Straight Party,,1,LBT,Libertarian Party,1,,1,0
+Fulton,ROCHESTER 7,Straight Party,,1,LIN,Lincoln Party,0,,0,0
+Fulton,ROCHESTER 7,Secretary of State,,1,REP,Max Engling,243,,122,121
+Fulton,ROCHESTER 7,Secretary of State,,1,DEM,Beau Bayh,143,,54,89
+Fulton,ROCHESTER 7,Secretary of State,,1,LBT,Lauri A. Shillings,5,,3,2
+Fulton,ROCHESTER 7,Secretary of State,,1,LIN,Greg Ballard,19,,12,7
+Fulton,ROCHESTER 7,Secretary of State,,1,,Write-In,0,,0,0
+Fulton,ROCHESTER 7,Auditor of State,,1,REP,Elise Nieshalla,264,,128,136
+Fulton,ROCHESTER 7,Auditor of State,,1,DEM,Jessica Bailey,139,,54,85
+Fulton,ROCHESTER 7,Auditor of State,,1,LBT,John Schick,6,,5,1
+Fulton,ROCHESTER 7,Treasurer of State,,1,REP,Daniel Elliott,285,,142,143
+Fulton,ROCHESTER 7,Treasurer of State,,1,DEM,Coumba Kebe,121,,43,78
+Fulton,ROCHESTER 7,U.S. House,2,1,REP,Rudy Yakym,275,,135,140
+Fulton,ROCHESTER 7,U.S. House,2,1,DEM,Jamee Decio,129,,48,81
+Fulton,ROCHESTER 7,U.S. House,2,1,LBT,William Eric Henry,7,,7,0
+Fulton,ROCHESTER 7,State House,17,1,REP,Jack Jordan,276,,138,138
+Fulton,ROCHESTER 7,State House,17,1,DEM,Mary E. Gibson,133,,51,82
+Fulton,ROCHESTER 7,Judge Of The Fulton County Circuit Court 41st Judicial Circuit,,1,DEM,A. Christopher Lee,281,,128,153
+Fulton,ROCHESTER 7,Prosecuting Attorney 41st Judicial Circuit,,1,REP,Michael Thomas Marrs,334,,169,165
+Fulton,ROCHESTER 7,County Circuit Court Clerk,,1,REP,Dawn Ziemek,327,,165,162
+Fulton,ROCHESTER 7,County Recorder,,1,REP,Debra Bock,329,,166,163
+Fulton,ROCHESTER 7,County Sheriff,,1,REP,Travis Heishman,338,,171,167
+Fulton,ROCHESTER 7,County Surveyor,,1,REP,Seth White,325,,163,162
+Fulton,ROCHESTER 7,County Assessor,,1,REP,Kasey A Lee,319,,159,160
+Fulton,ROCHESTER 7,County Commissioner District 2,,1,REP,Bryan W Lewis,320,,162,158
+Fulton,ROCHESTER 7,County Council Member District 4,,1,REP,Randy J Gundrum,251,,129,122
+Fulton,ROCHESTER 7,County Council Member District 4,,1,DEM,Josh Zehner,156,,61,95
+Fulton,ROCHESTER 7,"Township Trustee, Rochester",,1,DEM,Jayne A Tyler,217,,99,118
+Fulton,ROCHESTER 7,"Township Board Member, Rochester",,3,DEM,Stephen R Coleman,167,,70,97
+Fulton,ROCHESTER 7,"Township Board Member, Rochester",,3,DEM,Dixie L Good,159,,66,93
+Fulton,ROCHESTER 7,"Township Board Member, Rochester",,3,DEM,Maria Kelsay,136,,59,77
+Fulton,ROCHESTER 7,Fulton Rochester School Board District 1,,1,,Kalyn Ranstead,240,,123,117
+Fulton,ROCHESTER 7,Fulton Rochester School Board District 2,,3,REP,Michael A Doran,249,,117,132
+Fulton,ROCHESTER 7,Fulton Rochester School Board District 2,,3,,Tim Durkes,203,,105,98
+Fulton,ROCHESTER 7,Fulton Rochester School Board District 2,,3,,Jennifer Roberts Smith,103,,37,66
+Fulton,ROCHESTER 7,Fulton Rochester School Board District 2,,3,,Ethan L Trottier,125,,59,66
+Fulton,ROCHESTER 7,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,219,,107,112
+Fulton,ROCHESTER 7,Court Of Appeals Judicial Retention - Fourth District,,1,,No,109,,50,59
+Fulton,ROCHESTER 7,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,218,,108,110
+Fulton,ROCHESTER 7,Court Of Appeals Judicial Retention - Fifth District,,1,,No,106,,49,57
+Fulton,ROCHESTER 7,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,226,,111,115
+Fulton,ROCHESTER 7,Retention Of Judge Of The Indiana Tax Court,,1,,No,99,,46,53
+Fulton,ROCHESTER 8,Public Question #1,,1,,Yes,281,,158,123
+Fulton,ROCHESTER 8,Public Question #1,,1,,No,170,,97,73
+Fulton,ROCHESTER 8,Public Question #2,,1,,Yes,262,,146,116
+Fulton,ROCHESTER 8,Public Question #2,,1,,No,173,,103,70
+Fulton,ROCHESTER 8,Straight Party,,1,REP,Republican Party,185,,106,79
+Fulton,ROCHESTER 8,Straight Party,,1,DEM,Democratic Party,53,,27,26
+Fulton,ROCHESTER 8,Straight Party,,1,LBT,Libertarian Party,2,,1,1
+Fulton,ROCHESTER 8,Straight Party,,1,LIN,Lincoln Party,0,,0,0
+Fulton,ROCHESTER 8,Secretary of State,,1,REP,Max Engling,272,,165,107
+Fulton,ROCHESTER 8,Secretary of State,,1,DEM,Beau Bayh,168,,82,86
+Fulton,ROCHESTER 8,Secretary of State,,1,LBT,Lauri A. Shillings,7,,4,3
+Fulton,ROCHESTER 8,Secretary of State,,1,LIN,Greg Ballard,14,,10,4
+Fulton,ROCHESTER 8,Secretary of State,,1,,Write-In,0,,0,0
+Fulton,ROCHESTER 8,Auditor of State,,1,REP,Elise Nieshalla,286,,169,117
+Fulton,ROCHESTER 8,Auditor of State,,1,DEM,Jessica Bailey,155,,77,78
+Fulton,ROCHESTER 8,Auditor of State,,1,LBT,John Schick,18,,13,5
+Fulton,ROCHESTER 8,Treasurer of State,,1,REP,Daniel Elliott,319,,191,128
+Fulton,ROCHESTER 8,Treasurer of State,,1,DEM,Coumba Kebe,140,,68,72
+Fulton,ROCHESTER 8,U.S. House,2,1,REP,Rudy Yakym,302,,181,121
+Fulton,ROCHESTER 8,U.S. House,2,1,DEM,Jamee Decio,151,,73,78
+Fulton,ROCHESTER 8,U.S. House,2,1,LBT,William Eric Henry,13,,9,4
+Fulton,ROCHESTER 8,State House,17,1,REP,Jack Jordan,311,,186,125
+Fulton,ROCHESTER 8,State House,17,1,DEM,Mary E. Gibson,151,,74,77
+Fulton,ROCHESTER 8,Judge Of The Fulton County Circuit Court 41st Judicial Circuit,,1,DEM,A. Christopher Lee,318,,179,139
+Fulton,ROCHESTER 8,Prosecuting Attorney 41st Judicial Circuit,,1,REP,Michael Thomas Marrs,385,,220,165
+Fulton,ROCHESTER 8,County Circuit Court Clerk,,1,REP,Dawn Ziemek,382,,218,164
+Fulton,ROCHESTER 8,County Recorder,,1,REP,Debra Bock,378,,217,161
+Fulton,ROCHESTER 8,County Sheriff,,1,REP,Travis Heishman,391,,222,169
+Fulton,ROCHESTER 8,County Surveyor,,1,REP,Seth White,377,,219,158
+Fulton,ROCHESTER 8,County Assessor,,1,REP,Kasey A Lee,383,,222,161
+Fulton,ROCHESTER 8,County Commissioner District 2,,1,REP,Bryan W Lewis,374,,208,166
+Fulton,ROCHESTER 8,County Council Member District 4,,1,REP,Randy J Gundrum,271,,162,109
+Fulton,ROCHESTER 8,County Council Member District 4,,1,DEM,Josh Zehner,186,,93,93
+Fulton,ROCHESTER 8,"Township Trustee, Rochester",,1,DEM,Jayne A Tyler,237,,126,111
+Fulton,ROCHESTER 8,"Township Board Member, Rochester",,3,DEM,Stephen R Coleman,175,,99,76
+Fulton,ROCHESTER 8,"Township Board Member, Rochester",,3,DEM,Dixie L Good,182,,102,80
+Fulton,ROCHESTER 8,"Township Board Member, Rochester",,3,DEM,Maria Kelsay,174,,96,78
+Fulton,ROCHESTER 8,Fulton Rochester School Board District 1,,1,,Kalyn Ranstead,274,,164,110
+Fulton,ROCHESTER 8,Fulton Rochester School Board District 2,,3,REP,Michael A Doran,276,,162,114
+Fulton,ROCHESTER 8,Fulton Rochester School Board District 2,,3,,Tim Durkes,237,,139,98
+Fulton,ROCHESTER 8,Fulton Rochester School Board District 2,,3,,Jennifer Roberts Smith,134,,69,65
+Fulton,ROCHESTER 8,Fulton Rochester School Board District 2,,3,,Ethan L Trottier,163,,88,75
+Fulton,ROCHESTER 8,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,236,,131,105
+Fulton,ROCHESTER 8,Court Of Appeals Judicial Retention - Fourth District,,1,,No,134,,82,52
+Fulton,ROCHESTER 8,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,232,,133,99
+Fulton,ROCHESTER 8,Court Of Appeals Judicial Retention - Fifth District,,1,,No,131,,75,56
+Fulton,ROCHESTER 8,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,236,,133,103
+Fulton,ROCHESTER 8,Retention Of Judge Of The Indiana Tax Court,,1,,No,126,,72,54
+Fulton,UNION 16,Public Question #1,,1,,Yes,237,,157,80
+Fulton,UNION 16,Public Question #1,,1,,No,130,,81,49
+Fulton,UNION 16,Public Question #2,,1,,Yes,248,,173,75
+Fulton,UNION 16,Public Question #2,,1,,No,113,,62,51
+Fulton,UNION 16,Straight Party,,1,REP,Republican Party,182,,116,66
+Fulton,UNION 16,Straight Party,,1,DEM,Democratic Party,49,,32,17
+Fulton,UNION 16,Straight Party,,1,LBT,Libertarian Party,0,,0,0
+Fulton,UNION 16,Straight Party,,1,LIN,Lincoln Party,1,,1,0
+Fulton,UNION 16,Secretary of State,,1,REP,Max Engling,255,,165,90
+Fulton,UNION 16,Secretary of State,,1,DEM,Beau Bayh,112,,66,46
+Fulton,UNION 16,Secretary of State,,1,LBT,Lauri A. Shillings,9,,9,0
+Fulton,UNION 16,Secretary of State,,1,LIN,Greg Ballard,10,,9,1
+Fulton,UNION 16,Secretary of State,,1,,Write-In,0,,0,0
+Fulton,UNION 16,Auditor of State,,1,REP,Elise Nieshalla,265,,178,87
+Fulton,UNION 16,Auditor of State,,1,DEM,Jessica Bailey,108,,61,47
+Fulton,UNION 16,Auditor of State,,1,LBT,John Schick,13,,10,3
+Fulton,UNION 16,Treasurer of State,,1,REP,Daniel Elliott,283,,190,93
+Fulton,UNION 16,Treasurer of State,,1,DEM,Coumba Kebe,102,,58,44
+Fulton,UNION 16,U.S. House,2,1,REP,Rudy Yakym,264,,176,88
+Fulton,UNION 16,U.S. House,2,1,DEM,Jamee Decio,103,,57,46
+Fulton,UNION 16,U.S. House,2,1,LBT,William Eric Henry,15,,14,1
+Fulton,UNION 16,State House,17,1,REP,Jack Jordan,272,,184,88
+Fulton,UNION 16,State House,17,1,DEM,Mary E. Gibson,109,,63,46
+Fulton,UNION 16,Judge Of The Fulton County Circuit Court 41st Judicial Circuit,,1,DEM,A. Christopher Lee,214,,145,69
+Fulton,UNION 16,Prosecuting Attorney 41st Judicial Circuit,,1,REP,Michael Thomas Marrs,310,,207,103
+Fulton,UNION 16,County Circuit Court Clerk,,1,REP,Dawn Ziemek,308,,206,102
+Fulton,UNION 16,County Recorder,,1,REP,Debra Bock,311,,206,105
+Fulton,UNION 16,County Sheriff,,1,REP,Travis Heishman,307,,203,104
+Fulton,UNION 16,County Surveyor,,1,REP,Seth White,312,,204,108
+Fulton,UNION 16,County Assessor,,1,REP,Kasey A Lee,308,,199,109
+Fulton,UNION 16,County Commissioner District 2,,1,REP,Bryan W Lewis,297,,196,101
+Fulton,UNION 16,County Council Member District 1,,1,REP,Matthew Finke,266,,174,92
+Fulton,UNION 16,County Council Member District 1,,1,DEM,Chuck Smith,117,,72,45
+Fulton,UNION 16,"Township Trustee, Union",,1,REP,Gail Karas,313,,206,107
+Fulton,UNION 16,Kewanna Town Clerk-Treasurer,,1,REP,Tammy E Sanchez,108,,70,38
+Fulton,UNION 16,"Township Board Member, Union",,3,REP,Desirae Field,209,,148,61
+Fulton,UNION 16,"Township Board Member, Union",,3,REP,Renell Finke,211,,135,76
+Fulton,UNION 16,"Township Board Member, Union",,3,REP,Deana R Thomas,197,,128,69
+Fulton,UNION 16,Kewanna Town Council Member,,3,REP,Doran Collins,67,,45,22
+Fulton,UNION 16,Kewanna Town Council Member,,3,REP,Jeffrey A Finke,68,,44,24
+Fulton,UNION 16,Kewanna Town Council Member,,3,REP,Philip S Fritz,76,,55,21
+Fulton,UNION 16,"Caston School Board, District 5 At Large",,1,,Beth Howard,126,,87,39
+Fulton,UNION 16,"Caston School Board District 1, Wayne Township",,1,,Blain A Hizer,117,,82,35
+Fulton,UNION 16,"Eastern Pulaski School Board, Franklin Township",,1,REP,Tim Rausch,67,,45,22
+Fulton,UNION 16,"Eastern Pulaski School Board, Harrison Township",,1,REP,Joe A Cunningham,71,,48,23
+Fulton,UNION 16,"Eastern Pulaski School Board, Indian Creek Township",,1,,Aaron Campbell,50,,32,18
+Fulton,UNION 16,Fulton Rochester School Board District 1,,1,,Kalyn Ranstead,77,,46,31
+Fulton,UNION 16,Fulton Rochester School Board District 2,,3,REP,Michael A Doran,58,,35,23
+Fulton,UNION 16,Fulton Rochester School Board District 2,,3,,Tim Durkes,49,,30,19
+Fulton,UNION 16,Fulton Rochester School Board District 2,,3,,Jennifer Roberts Smith,28,,21,7
+Fulton,UNION 16,Fulton Rochester School Board District 2,,3,,Ethan L Trottier,23,,16,7
+Fulton,UNION 16,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,210,,134,76
+Fulton,UNION 16,Court Of Appeals Judicial Retention - Fourth District,,1,,No,108,,73,35
+Fulton,UNION 16,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,205,,134,71
+Fulton,UNION 16,Court Of Appeals Judicial Retention - Fifth District,,1,,No,103,,69,34
+Fulton,UNION 16,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,203,,132,71
+Fulton,UNION 16,Retention Of Judge Of The Indiana Tax Court,,1,,No,104,,71,33
+Fulton,WAYNE 17,Public Question #1,,1,,Yes,116,,36,80
+Fulton,WAYNE 17,Public Question #1,,1,,No,69,,20,49
+Fulton,WAYNE 17,Public Question #2,,1,,Yes,116,,35,81
+Fulton,WAYNE 17,Public Question #2,,1,,No,70,,22,48
+Fulton,WAYNE 17,Straight Party,,1,REP,Republican Party,69,,34,35
+Fulton,WAYNE 17,Straight Party,,1,DEM,Democratic Party,20,,4,16
+Fulton,WAYNE 17,Straight Party,,1,LBT,Libertarian Party,2,,1,1
+Fulton,WAYNE 17,Straight Party,,1,LIN,Lincoln Party,0,,0,0
+Fulton,WAYNE 17,Secretary of State,,1,REP,Max Engling,118,,43,75
+Fulton,WAYNE 17,Secretary of State,,1,DEM,Beau Bayh,65,,13,52
+Fulton,WAYNE 17,Secretary of State,,1,LBT,Lauri A. Shillings,6,,2,4
+Fulton,WAYNE 17,Secretary of State,,1,LIN,Greg Ballard,6,,3,3
+Fulton,WAYNE 17,Secretary of State,,1,,Write-In,0,,0,0
+Fulton,WAYNE 17,Auditor of State,,1,REP,Elise Nieshalla,129,,46,83
+Fulton,WAYNE 17,Auditor of State,,1,DEM,Jessica Bailey,54,,10,44
+Fulton,WAYNE 17,Auditor of State,,1,LBT,John Schick,10,,5,5
+Fulton,WAYNE 17,Treasurer of State,,1,REP,Daniel Elliott,141,,51,90
+Fulton,WAYNE 17,Treasurer of State,,1,DEM,Coumba Kebe,51,,9,42
+Fulton,WAYNE 17,U.S. House,2,1,REP,Rudy Yakym,129,,46,83
+Fulton,WAYNE 17,U.S. House,2,1,DEM,Jamee Decio,56,,10,46
+Fulton,WAYNE 17,U.S. House,2,1,LBT,William Eric Henry,10,,5,5
+Fulton,WAYNE 17,State House,17,1,REP,Jack Jordan,137,,49,88
+Fulton,WAYNE 17,State House,17,1,DEM,Mary E. Gibson,57,,12,45
+Fulton,WAYNE 17,Judge Of The Fulton County Circuit Court 41st Judicial Circuit,,1,DEM,A. Christopher Lee,120,,30,90
+Fulton,WAYNE 17,Prosecuting Attorney 41st Judicial Circuit,,1,REP,Michael Thomas Marrs,149,,54,95
+Fulton,WAYNE 17,County Circuit Court Clerk,,1,REP,Dawn Ziemek,147,,53,94
+Fulton,WAYNE 17,County Recorder,,1,REP,Debra Bock,151,,54,97
+Fulton,WAYNE 17,County Sheriff,,1,REP,Travis Heishman,157,,54,103
+Fulton,WAYNE 17,County Surveyor,,1,REP,Seth White,156,,55,101
+Fulton,WAYNE 17,County Assessor,,1,REP,Kasey A Lee,147,,53,94
+Fulton,WAYNE 17,County Commissioner District 2,,1,REP,Bryan W Lewis,147,,54,93
+Fulton,WAYNE 17,County Council Member District 1,,1,REP,Matthew Finke,141,,50,91
+Fulton,WAYNE 17,County Council Member District 1,,1,DEM,Chuck Smith,50,,11,39
+Fulton,WAYNE 17,"Township Trustee, Wayne",,1,DEM,Peggy Dague,143,,33,110
+Fulton,WAYNE 17,"Township Board Member, Wayne",,3,REP,Dale R Herrold,146,,40,106
+Fulton,WAYNE 17,"Township Board Member, Wayne",,3,REP,Jay Powlen,112,,36,76
+Fulton,WAYNE 17,"Township Board Member, Wayne",,3,DEM,Melanie J Berry Hoover,105,,23,82
+Fulton,WAYNE 17,"Caston School Board, District 5 At Large",,1,,Beth Howard,137,,41,96
+Fulton,WAYNE 17,"Caston School Board District 1, Wayne Township",,1,,Blain A Hizer,138,,48,90
+Fulton,WAYNE 17,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,94,,34,60
+Fulton,WAYNE 17,Court Of Appeals Judicial Retention - Fourth District,,1,,No,61,,12,49
+Fulton,WAYNE 17,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,84,,28,56
+Fulton,WAYNE 17,Court Of Appeals Judicial Retention - Fifth District,,1,,No,65,,13,52
+Fulton,WAYNE 17,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,86,,30,56
+Fulton,WAYNE 17,Retention Of Judge Of The Indiana Tax Court,,1,,No,62,,13,49
+Fulton,FED02,Straight Party,,1,REP,Republican Party,0,,0,0
+Fulton,FED02,Straight Party,,1,DEM,Democratic Party,0,,0,0
+Fulton,FED02,Straight Party,,1,LBT,Libertarian Party,0,,0,0
+Fulton,FED02,Straight Party,,1,LIN,Lincoln Party,0,,0,0
+Fulton,FED02,U.S. House,2,1,REP,Rudy Yakym,1,,0,1
+Fulton,FED02,U.S. House,2,1,DEM,Jamee Decio,3,,0,3
+Fulton,FED02,U.S. House,2,1,LBT,William Eric Henry,0,,0,0

@@ -1,0 +1,112 @@
+county,office,district,seats,party,candidate,votes,early_voting,election_day,absentee
+Ripley,Registered Voters,,,,,21219,,,
+Ripley,Ballots Cast,,,,,7887,,,
+Ripley,Public Question #1,,1,,Yes,4956,1260,3561,135
+Ripley,Public Question #1,,1,,No,2356,641,1649,66
+Ripley,Public Question #2,,1,,Yes,5023,1278,3614,131
+Ripley,Public Question #2,,1,,No,2239,616,1561,62
+Ripley,Straight Party,,1,REP,Republican Party,3915,932,2913,70
+Ripley,Straight Party,,1,DEM,Democratic Party,1103,405,643,55
+Ripley,Straight Party,,1,LBT,Libertarian Party,20,3,17,0
+Ripley,Straight Party,,1,LIN,Lincoln Party,7,3,4,0
+Ripley,Secretary of State,,1,REP,Max Engling,5326,1231,3980,115
+Ripley,Secretary of State,,1,DEM,Beau Bayh,2185,756,1310,119
+Ripley,Secretary of State,,1,LBT,Lauri A. Shillings,127,21,104,2
+Ripley,Secretary of State,,1,LIN,Greg Ballard,174,36,136,2
+Ripley,Auditor of State,,1,REP,Elise Nieshalla,5550,1279,4146,125
+Ripley,Auditor of State,,1,DEM,Jessica Bailey,2017,728,1178,111
+Ripley,Auditor of State,,1,LBT,John Schick,217,33,180,4
+Ripley,Treasurer of State,,1,REP,Daniel Elliott,5852,1339,4382,131
+Ripley,Treasurer of State,,1,DEM,Coumba Kebe,1924,698,1118,108
+Ripley,U.S. House,9,1,REP,Erin Houchin,5671,1299,4240,132
+Ripley,U.S. House,9,1,DEM,Brad A. Meyer,2004,721,1176,107
+Ripley,U.S. House,9,1,LBT,Tonya L. Hudson,139,25,114,0
+Ripley,State House,55,1,REP,Lindsay Patterson,1962,372,1541,49
+Ripley,State House,55,1,DEM,Victoria C. Martz,892,287,553,52
+Ripley,State House,67,1,REP,Alex Zimmerman,3850,951,2820,79
+Ripley,State House,67,1,DEM,Justin Chadwick,1108,441,609,58
+Ripley,Judge of the Ripley Circuit Court 80th Judicial Circuit,,1,REP,Ryan J. King,6448,1563,4725,160
+Ripley,Judge of the Ripley Superior Court,,1,REP,Jeff Sharp,6480,1572,4750,158
+Ripley,Prosecuting Attorney 80th Judicial Circuit,,1,REP,Richard J. (Ric) Hertel,6214,1507,4546,161
+Ripley,County Auditor,,1,REP,Lisa Vestal,6327,1511,4662,154
+Ripley,County Sheriff,,1,REP,Rob Bradley,6329,1514,4653,162
+Ripley,County Surveyor,,1,REP,Jeffrey P. French,6487,1570,4752,165
+Ripley,County Assessor,,1,REP,Shawna F. Bushhorn,6235,1504,4571,160
+Ripley,County Commissioner,1,1,REP,Mark A. Horstman,6257,1485,4612,160
+Ripley,County Council,1,1,REP,Ronald Decker,1437,277,1115,45
+Ripley,County Council,2,1,REP,Bryan K. Franklin,1698,373,1294,31
+Ripley,County Council,3,1,REP,Jay Gayheart,1667,394,1220,53
+Ripley,County Council,4,1,REP,David Tebbing,1433,430,975,28
+Ripley,Adams Township Trustee,,1,REP,Erick Taylor,1118,267,819,32
+Ripley,Brown Township Trustee,,1,REP,Danielle M. Mcgee,454,134,313,7
+Ripley,Center Township Trustee,,1,REP,Brenda Warren,498,101,381,16
+Ripley,Delaware Township Trustee,,1,REP,Paul A. Hardy,367,103,251,13
+Ripley,Franklin Township Trustee,,1,,No Candidate,0,0,0,0
+Ripley,Jackson Township Trustee,,1,REP,Annette Lynn Pindell,233,61,166,6
+Ripley,Johnson Township Trustee,,1,REP,Heather Hewitt,839,277,543,19
+Ripley,Laughery Township Trustee,,1,,No Candidate,0,0,0,0
+Ripley,Otter Creek Township Trustee,,1,REP,Brandi M. Brunner,295,60,227,8
+Ripley,Otter Creek Township Trustee,,1,DEM,Cynthia A. Melton,87,22,59,6
+Ripley,Shelby Township Trustee,,1,REP,Brian Meisberger,185,45,139,1
+Ripley,Washington Township Trustee,,1,REP,Jeffery Poole,592,139,445,8
+Ripley,Milan Town Clerk-Treasurer,,1,,No Candidate,0,0,0,0
+Ripley,Sunman Town Clerk-Treasurer,,1,REP,Cheryl Taylor,130,27,99,4
+Ripley,Versailles Town Clerk-Treasurer,,1,REP,Sarah Bauman,465,134,323,8
+Ripley,Sunman Town Council Member,3,1,REP,Randall Zins,143,30,109,4
+Ripley,Versailles Town Council Member,3,1,REP,Steve Mathes,505,143,353,9
+Ripley,Adams Township Board Member,,3,REP,Robert Reiners,803,205,582,16
+Ripley,Adams Township Board Member,,3,REP,Alberta (Bertie) Schmidt,725,178,526,21
+Ripley,Adams Township Board Member,,3,REP,Carol Siebert,783,207,560,16
+Ripley,Brown Township Board Member,,3,REP,Gena M. Gullion,268,82,184,2
+Ripley,Brown Township Board Member,,3,REP,James Brian Meyer,262,67,193,2
+Ripley,Brown Township Board Member,,3,REP,Scott Stutler,325,90,232,3
+Ripley,Center Township Board Member,,3,REP,Lorri Carpenter,332,76,245,11
+Ripley,Center Township Board Member,,3,REP,Donna J. Linville,369,88,269,12
+Ripley,Center Township Board Member,,3,REP,Sharon Menchhofer,342,83,248,11
+Ripley,Delaware Township Board Member,,3,REP,Kathleen Dickman,252,79,164,9
+Ripley,Delaware Township Board Member,,3,REP,Timothy Osborne,213,63,143,7
+Ripley,Delaware Township Board Member,,3,REP,James E. Purdy,215,60,149,6
+Ripley,Franklin Township Board Member,,3,,No Candidate,0,0,0,0
+Ripley,Jackson Township Board Member,,3,REP,Larry J. Abplanalp,185,48,131,6
+Ripley,Jackson Township Board Member,,3,REP,Denise Schmaltz,129,35,91,3
+Ripley,Jackson Township Board Member,,3,REP,Jane Ann Vankirk,175,43,129,3
+Ripley,Johnson Township Board Member,,3,REP,Jayne R. Guidry,752,246,490,16
+Ripley,Laughery Township Board Member,,3,,No Candidate,0,0,0,0
+Ripley,Otter Creek Township Board Member,,3,REP,Ruth Ann Adkinson,255,48,199,8
+Ripley,Otter Creek Township Board Member,,3,REP,Tammy Wiley,153,39,112,2
+Ripley,Shelby Township Board Member,,3,REP,Amanda Brunner,117,29,86,2
+Ripley,Shelby Township Board Member,,3,REP,Lafe Dobbs,115,25,89,1
+Ripley,Shelby Township Board Member,,3,REP,Amy Meisberger,124,35,87,2
+Ripley,Washington Township Board Member,,3,REP,Charles Casebolt,432,101,326,5
+Ripley,Washington Township Board Member,,3,DEM,Debra Cutter,211,64,140,7
+Ripley,Washington Township Board Member,,3,REP,Dawn Jordan,290,60,228,2
+Ripley,Milan Town Council Member At Large,,3,REP,Dillon Davidson,165,37,124,4
+Ripley,Milan Town Council Member At Large,,3,REP,Deb Shumate,143,27,109,7
+Ripley,Osgood Town Council Member At Large,,2,REP,Bill Roberts,206,39,158,9
+Ripley,Osgood Town Council Member At Large,,2,REP,Holley Rose,182,29,144,9
+Ripley,Batesville Community School Board District 1,,1,,Stephanie D. Davidson,1330,288,1005,37
+Ripley,Batesville Community School Board District 2,,1,REP,Lawrence (Larry) Merkel,1396,286,1070,40
+Ripley,Batesville Community School Board District 4,,1,REP,Robert (Rob) Shane,1016,198,791,27
+Ripley,Batesville Community School Board District 4,,1,DEM,Kenneth C. (Ken) Baran,499,164,310,25
+Ripley,Batesville Community School Board District 4,,1,IND,Rob Wagner,242,43,194,5
+Ripley,Batesville Community School Board District 4,,1,,Carla Kemper Austin,224,35,181,8
+Ripley,Jac Cen Del Community School Board District 1,,1,REP,Mike Davis,987,241,718,28
+Ripley,Jac Cen Del Community School Board District 2,,1,REP,Tiffany B. Foster,972,233,709,30
+Ripley,Jac Cen Del Community School Board District 4,,1,DEM,Leah Schoettmer,568,165,383,20
+Ripley,Milan Community School Board At Large,,1,REP,Timothy Tuttle,1199,272,907,20
+Ripley,Milan Community School Board Franklin Township,,1,REP,Gregory Dale Lewis,1207,272,917,18
+Ripley,Milan Community School Board Washington Township,,1,REP,Michael C. Alloway,1195,271,904,20
+Ripley,South Ripley Community School Board District 1,,1,REP,Kimberly Jolly,1625,466,1134,25
+Ripley,South Ripley Community School Board District 2,,1,REP,Brittany M. Bradley,1593,450,1115,28
+Ripley,South Ripley Community School Board District 4,,1,REP,Andrew C. Comer,1633,461,1141,31
+Ripley,South Ripley Community School Board District 5,,1,,Thomas Welch,1534,442,1057,35
+Ripley,Sunman Dearborn Community School Board District 1,,1,,Joseph Bulach,330,85,239,6
+Ripley,Sunman Dearborn Community School Board District 1,,1,,Michael Norman,314,86,220,8
+Ripley,Sunman Dearborn Community School Board District 4,,1,REP,Peter (Pete) Lyness,585,146,430,9
+Ripley,Sunman Dearborn Community School Board District 5,,1,,Gary Gellert,524,131,385,8
+Ripley,Court of Appeals Judicial Retention - Fourth District,,1,,Yes,4538,1148,3262,128
+Ripley,Court of Appeals Judicial Retention - Fourth District,,1,,No,1615,429,1151,35
+Ripley,Court of Appeals Judicial Retention - Fifth District,,1,,Yes,4408,1112,3180,116
+Ripley,Court of Appeals Judicial Retention - Fifth District,,1,,No,1623,444,1137,42
+Ripley,Retention of Judge of the Indiana Tax Court,,1,,Yes,4444,1119,3202,123
+Ripley,Retention of Judge of the Indiana Tax Court,,1,,No,1551,419,1094,38

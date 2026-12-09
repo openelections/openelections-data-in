@@ -1,0 +1,131 @@
+county,office,district,seats,party,candidate,votes,early_voting,election_day,absentee
+Wayne,Ballots Cast,,,,,16514,,,
+Wayne,Public Question #1,,1,,Yes,7998,3619,4059,320
+Wayne,Public Question #1,,1,,No,6185,2986,2984,215
+Wayne,Public Question #2,,1,,Yes,9293,4325,4578,390
+Wayne,Public Question #2,,1,,No,5220,2498,2560,162
+Wayne,Straight Party,,1,REP,Republican Party,5493,2376,2940,177
+Wayne,Straight Party,,1,DEM,Democratic Party,3132,1500,1417,215
+Wayne,Straight Party,,1,LBT,Libertarian Party,30,12,17,1
+Wayne,Straight Party,,1,LIN,Lincoln Party,12,4,6,2
+Wayne,Secretary of State,,1,REP,Max Engling,8113,3515,4354,244
+Wayne,Secretary of State,,1,DEM,Beau Bayh,7401,3869,3117,415
+Wayne,Secretary of State,,1,LBT,Lauri A. Shillings,371,148,213,10
+Wayne,Secretary of State,,1,LIN,Greg Ballard,406,178,218,10
+Wayne,Secretary of State,,1,,Andrew Delano,0,0,0,0
+Wayne,Auditor of State,,1,REP,Elise Nieshalla,8698,3845,4580,273
+Wayne,Auditor of State,,1,DEM,Jessica Bailey,6905,3589,2925,391
+Wayne,Auditor of State,,1,LBT,John Schick,570,218,341,11
+Wayne,Treasurer of State,,1,REP,Daniel Elliott,9315,4104,4924,287
+Wayne,Treasurer of State,,1,DEM,Coumba Kebe,6786,3512,2889,385
+Wayne,U.S. House,6,1,REP,Jefferson Shreve,9116,4012,4825,279
+Wayne,U.S. House,6,1,DEM,Cynthia (Cinde) Wirth,7141,3678,3052,411
+Wayne,State Senate,27,1,REP,Jeff Raatz,8611,3789,4539,283
+Wayne,State Senate,27,1,DEM,Ronald Itnyre,7641,3889,3355,397
+Wayne,State House,56,1,REP,Randy Retter,9526,4241,4978,307
+Wayne,State House,56,1,DEM,Thomas Scott Rockwell,6698,3426,2902,370
+Wayne,Judge of the Wayne Superior Court No. 2,,1,REP,Austin A. Shadle,8702,3852,4557,293
+Wayne,Judge of the Wayne Superior Court No. 2,,1,IND,Jessica L. Richert,5185,2666,2330,189
+Wayne,Judge of the Wayne Superior Court No. 3,,1,REP,Mark I. Cox,10886,4864,5648,374
+Wayne,Prosecuting Attorney 17th Judicial Circuit,,1,REP,Ashley J. Green,10908,4860,5674,374
+Wayne,County Auditor,,1,REP,Amy Chenowith,10822,4819,5629,374
+Wayne,County Recorder,,1,REP,Debbie Tiemann,10887,4855,5653,379
+Wayne,County Sheriff,,1,REP,Alan C Moore,11403,5104,5919,380
+Wayne,County Assessor,,1,REP,Timothy G. Smith,11006,4874,5769,363
+Wayne,County Commissioner,1,1,REP,Brad Dwenger,10843,4786,5698,359
+Wayne,County Council,1,1,REP,Jeff Cappa,2382,1108,1178,96
+Wayne,County Council,2,1,REP,Barry Ritter,2973,1232,1625,116
+Wayne,County Council,2,1,DEM,Ryan Ogden,1622,816,690,116
+Wayne,County Council,3,1,REP,Beth Leisure,2590,1084,1432,74
+Wayne,County Council,4,1,REP,Richard K Tincher,2160,1052,1052,56
+Wayne,County Council,4,1,DEM,Tom Pennington,1909,1042,793,74
+Wayne,Wayne Township Assessor,,1,REP,Gary D. Callahan,5431,2504,2697,230
+Wayne,Abington Township Trustee,,1,REP,Steve Kaiser,192,77,108,7
+Wayne,Abington Township Board Member,,3,REP,Theresa Clark,102,46,51,5
+Wayne,Abington Township Board Member,,3,REP,Tracy R Snyder,97,45,50,2
+Wayne,Abington Township Board Member,,3,REP,Douglas Toschlog,134,58,73,3
+Wayne,Boston Township Trustee,,1,,No Candidate Filed,0,0,0,0
+Wayne,Boston Township Board Member,,3,REP,Jack M Buckland,179,87,88,4
+Wayne,Center Township Trustee,,1,REP,Vicki L. Chasteen,1502,713,749,40
+Wayne,Center Township Board Member,,3,REP,Jodi Frech,955,468,460,27
+Wayne,Center Township Board Member,,3,REP,Gary E Locke,923,461,436,26
+Wayne,Center Township Board Member,,3,REP,Steve Poindexter,854,433,396,25
+Wayne,Clay Township Trustee,,1,,No Candidate Filed,0,0,0,0
+Wayne,Clay Township Board Member,,3,REP,Louis P Artman,150,69,80,1
+Wayne,Clay Township Board Member,,3,REP,David McCLAIN,121,44,77,0
+Wayne,Clay Township Board Member,,3,REP,Jan A Riggleman,164,74,90,0
+Wayne,Clay Township Board Member,,3,LBT,Cheryl L Heacox,101,41,54,6
+Wayne,Dalton Township Trustee,,1,REP,Lance A. Lumpkin,164,61,100,3
+Wayne,Dalton Township Board Member,,3,REP,Larry Joe Black,117,47,67,3
+Wayne,Dalton Township Board Member,,3,REP,Craig Dishman,104,42,60,2
+Wayne,Dalton Township Board Member,,3,REP,Bill Sullivan,112,43,66,3
+Wayne,Franklin Township Trustee,,1,REP,Corie Woesner,266,88,170,8
+Wayne,Franklin Township Board Member,,3,REP,Don Berger,212,78,128,6
+Wayne,Franklin Township Board Member,,3,REP,Jason M Roll,191,71,114,6
+Wayne,Franklin Township Board Member,,3,REP,Scott Stemple,152,59,86,7
+Wayne,Greene Township Trustee,,1,REP,Robert D. Conyers,203,71,130,2
+Wayne,Greene Township Board Member,,3,REP,Benjamin Jon Alyea,150,55,93,2
+Wayne,Greene Township Board Member,,3,REP,Alex Nocton,151,56,93,2
+Wayne,Greene Township Board Member,,3,REP,Steve Nocton,135,49,84,2
+Wayne,Harrison Township Trustee,,1,REP,James Fagan,89,38,48,3
+Wayne,Harrison Township Board Member,,3,REP,Tina Kinsinger,64,29,33,2
+Wayne,Harrison Township Board Member,,3,REP,Sara Jane Moyer,64,32,30,2
+Wayne,Jackson Township Trustee,,1,REP,Lyndon Patrick Wicker,864,373,472,19
+Wayne,Jackson Township Board Member,,3,REP,Bradley R. Bowman,619,277,328,14
+Wayne,Jackson Township Board Member,,3,REP,Judith Ann Kerney,429,195,221,13
+Wayne,Jackson Township Board Member,,3,REP,Harry F. Longnecker,455,201,243,11
+Wayne,Jefferson Township Trustee,,1,REP,Christopher R Lane,787,392,373,22
+Wayne,Jefferson Township Board Member,,3,REP,Gary R. Keesling,577,290,270,17
+Wayne,Jefferson Township Board Member,,3,REP,Anne Smith,524,283,228,13
+Wayne,Jefferson Township Board Member,,3,REP,Max Soliday,503,268,221,14
+Wayne,New Garden Township Trustee,,1,REP,Jeff Himelick,381,99,271,11
+Wayne,New Garden Township Board Member,,3,REP,Eric J. Davis,249,69,174,6
+Wayne,New Garden Township Board Member,,3,REP,Jacquelyn D. Shroyer,193,59,129,5
+Wayne,New Garden Township Board Member,,3,DEM,Robert E McGUIRE,173,64,97,12
+Wayne,Perry Township Trustee,,1,REP,Dan M Hollenberg,167,66,96,5
+Wayne,Perry Township Board Member,,3,REP,Steven R Abshire,123,55,65,3
+Wayne,Perry Township Board Member,,3,REP,Ken Banning,127,55,70,2
+Wayne,Perry Township Board Member,,3,REP,Randall Hunnicutt,106,50,54,2
+Wayne,Washington Township Trustee,,1,REP,Ken Risch,311,101,203,7
+Wayne,Washington Township Board Member,,3,REP,Allen J Wampler,235,80,151,4
+Wayne,Wayne Township Trustee,,1,REP,Susan Isaacs,4450,2084,2167,199
+Wayne,Wayne Township Trustee,,1,DEM,Jade Rockwell,4517,2329,1933,255
+Wayne,Wayne Township Board Member,,3,REP,Diane Dwyer Blackwell,3278,1481,1683,114
+Wayne,Wayne Township Board Member,,3,REP,Terri E. Smith,3167,1439,1629,99
+Wayne,Wayne Township Board Member,,3,REP,Marilyn A. Sowers,3241,1472,1651,118
+Wayne,Wayne Township Board Member,,3,DEM,James Robert Freiberger (Jimmy) II,3383,1788,1435,160
+Wayne,Wayne Township Board Member,,3,DEM,Lucas Gosnell,3365,1812,1398,155
+Wayne,Wayne Township Board Member,,3,DEM,Michael Jay,3438,1825,1446,167
+Wayne,Webster Township Trustee,,1,REP,Rodger Smith,265,142,113,10
+Wayne,Webster Township Board Member,,3,REP,Amy Fouche,187,96,83,8
+Wayne,Webster Township Board Member,,3,REP,Courtney McCAULEY,159,78,72,9
+Wayne,Webster Township Board Member,,3,DEM,Brittany Miller,99,55,35,9
+Wayne,Dublin Town Clerk-Treasurer,,1,IND,Julia A McCARTY,7,0,2,5
+Wayne,Dublin Town Council Member At Large,,2,REP,Bobby Gene Gabbard,1,0,0,1
+Wayne,Dublin Town Council Member At Large,,2,IND,Rex A. Snyder,7,0,2,5
+Wayne,Fountain City Town Council Member At Large,,2,REP,Michael A Gray,7,0,1,6
+Wayne,Fountain City Town Council Member At Large,,2,REP,Toney Wilson,6,0,0,6
+Wayne,Hagerstown Town Council Member At Large,,2,REP,Donnie Benedict,9,0,0,9
+Wayne,Hagerstown Town Council Member At Large,,2,REP,Bradley R. Clark,6,0,0,6
+Wayne,Centerville-Abington School Board District B,,1,IND,Todd D Dooley,1456,714,701,41
+Wayne,Centerville-Abington School Board District D At Large,,1,,No Candidate Filed,0,0,0,0
+Wayne,Nettle Creek School Board At Large,,2,REP,Marcie Houghton,1041,501,515,25
+Wayne,Nettle Creek School Board At Large,,2,,Shaun Lieberman,996,505,465,26
+Wayne,Nettle Creek School Board District B,,1,REP,Cody Sankey,1207,550,629,28
+Wayne,Northeastern Wayne School Board District A,,1,,Debbie Bartram,979,368,583,28
+Wayne,Northeastern Wayne School Board District E At Large,,2,,No Candidate Filed,0,0,0,0
+Wayne,Richmond Community School Board At Large,,2,REP,Roderick (Rod) Weiss,3412,1595,1704,113
+Wayne,Richmond Community School Board At Large,,2,IND,Tevin Roger Thomas,2432,1153,1182,97
+Wayne,Richmond Community School Board At Large,,2,,Michael David Elorreaga,1612,860,697,55
+Wayne,Richmond Community School Board At Large,,2,,Bruce A Laudermilk,1919,1002,841,76
+Wayne,Richmond Community School Board At Large,,2,,Kimberly Brown Pickering,2338,1179,1034,125
+Wayne,Richmond Community School Board District 3,,1,,Kristen R Brunton,5088,2443,2438,207
+Wayne,Western Wayne School Board District C,,1,,Amber R. Rushton,886,378,487,21
+Wayne,Western Wayne School Board District D At Large,,1,REP,Robert Miller,503,214,279,10
+Wayne,Western Wayne School Board District D At Large,,1,REP,Jeffrey (Jeff) Allen Munchel,650,266,369,15
+Wayne,Indiana Court of Appeals Fourth District Judge Mary A. DeBOER,,1,,Yes,9015,4214,4429,372
+Wayne,Indiana Court of Appeals Fourth District Judge Mary A. DeBOER,,1,,No,2711,1276,1365,70
+Wayne,Indiana Court of Appeals Fifth District Judge Paul A. Felix,,1,,Yes,8725,4047,4315,363
+Wayne,Indiana Court of Appeals Fifth District Judge Paul A. Felix,,1,,No,2854,1352,1423,79
+Wayne,Indiana Tax Court Judge Justin L. McADAM,,1,,Yes,8758,4069,4330,359
+Wayne,Indiana Tax Court Judge Justin L. McADAM,,1,,No,2815,1333,1401,81

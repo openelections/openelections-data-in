@@ -1,0 +1,1361 @@
+county,precinct,office,district,seats,party,candidate,votes,early_voting,election_day,absentee
+Marshall,BOURBON 1,Registered Voters,,,,,966,,,
+Marshall,BOURBON 1,Ballots Cast,,,,,362,,,
+Marshall,BOURBON 2,Registered Voters,,,,,930,,,
+Marshall,BOURBON 2,Ballots Cast,,,,,360,,,
+Marshall,CENTER 1,Registered Voters,,,,,1067,,,
+Marshall,CENTER 2,Registered Voters,,,,,1489,,,
+Marshall,CENTER 2,Ballots Cast,,,,,5041,,,
+Marshall,CENTER 3,Registered Voters,,,,,1566,,,
+Marshall,CENTER 4,Registered Voters,,,,,1751,,,
+Marshall,CENTER 4,Ballots Cast,,,,,641,,,
+Marshall,CENTER 5,Registered Voters,,,,,1219,,,
+Marshall,CENTER 5,Ballots Cast,,,,,491,,,
+Marshall,CENTER 6,Registered Voters,,,,,1065,,,
+Marshall,CENTER 6,Ballots Cast,,,,,434,,,
+Marshall,CENTER 7,Registered Voters,,,,,1093,,,
+Marshall,CENTER 8,Registered Voters,,,,,854,,,
+Marshall,CENTER 8,Ballots Cast,,,,,368,,,
+Marshall,GERMAN 1,Registered Voters,,,,,1136,,,
+Marshall,GERMAN 1,Ballots Cast,,,,,463,,,
+Marshall,GERMAN 2,Ballots Cast,,,,,396,,,
+Marshall,GERMAN 5,Registered Voters,,,,,1168,,,
+Marshall,GERMAN 5,Ballots Cast,,,,,424,,,
+Marshall,GREEN,Registered Voters,,,,,691,,,
+Marshall,GREEN,Ballots Cast,,,,,262,,,
+Marshall,NORTH 1,Registered Voters,,,,,1061,,,
+Marshall,NORTH 3,Ballots Cast,,,,,309,,,
+Marshall,POLK 1,Ballots Cast,,,,,382,,,
+Marshall,POLK 2,Registered Voters,,,,,1122,,,
+Marshall,POLK 2,Ballots Cast,,,,,4521,,,
+Marshall,TIPPECANOE,Ballots Cast,,,,,310,,,
+Marshall,UNION 1,Registered Voters,,,,,939,,,
+Marshall,UNION 1,Ballots Cast,,,,,424,,,
+Marshall,UNION 2,Registered Voters,,,,,1403,,,
+Marshall,UNION 2,Ballots Cast,,,,,602,,,
+Marshall,WALNUT 1,Registered Voters,,,,,1006,,,
+Marshall,WEST 1,Ballots Cast,,,,,409,,,
+Marshall,WEST 2,Registered Voters,,,,,1045,,,
+Marshall,WEST 3,Ballots Cast,,,,,429,,,
+Marshall,BOURBON 1,Public Question-Right to Bail,,1,,Yes,202,,130,72
+Marshall,BOURBON 1,Public Question-Right to Bail,,1,,No,115,,79,36
+Marshall,BOURBON 1,Public Question-Judge Residence,,1,,Yes,205,,140,65
+Marshall,BOURBON 1,Public Question-Judge Residence,,1,,No,113,,71,42
+Marshall,BOURBON 1,Secretary of State,,1,REP,Max Engling,233,,160,73
+Marshall,BOURBON 1,Secretary of State,,1,DEM,Beau Bayh,104,,68,36
+Marshall,BOURBON 1,Secretary of State,,1,LBT,Lauri A. Shillings,11,,9,2
+Marshall,BOURBON 1,Secretary of State,,1,LIN,GREG BALLARD,6,,6,0
+Marshall,BOURBON 1,Secretary of State,,1,,Write-In,1,,1,0
+Marshall,BOURBON 1,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,243,,166,69
+Marshall,BOURBON 1,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,90,,59,31
+Marshall,BOURBON 1,State Comptroller Auditor of State,,1,LBT,John Schick,13,,13,0
+Marshall,BOURBON 1,Treasurer of State,,1,REP,Daniel Elliott,257,,180,77
+Marshall,BOURBON 1,Treasurer of State,,1,DEM,Coumba Kebe,82,,52,30
+Marshall,BOURBON 1,U.S. House,2,1,REP,Rudy Yakym,243,,168,105
+Marshall,BOURBON 1,U.S. House,2,1,DEM,Jamee Decio,93,,59,34
+Marshall,BOURBON 1,U.S. House,2,1,LBT,William Eric Henry,14,,14,0
+Marshall,BOURBON 1,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,BOURBON 1,State House,17,1,REP,Jack Jordan,261,,182,79
+Marshall,BOURBON 1,State House,17,1,DEM,Mary E. Gibson,91,,60,31
+Marshall,BOURBON 1,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,272,,186,86
+Marshall,BOURBON 1,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,273,,184,89
+Marshall,BOURBON 1,Circuit Court Clerk,,1,REP,Jenny S Bennitt,277,,185,92
+Marshall,BOURBON 1,County Auditor,,1,REP,Angie Johnson Birchmeier,285,,193,92
+Marshall,BOURBON 1,County Recorder,,1,REP,Steve Gorski,273,,186,87
+Marshall,BOURBON 1,County Sheriff,,1,REP,Les McFarland,247,,168,79
+Marshall,BOURBON 1,County Assessor,,1,REP,Peter A Paul,267,,181,86
+Marshall,BOURBON 1,County Commissioner District 1,,1,REP,Stan Klotz,235,,163,72
+Marshall,BOURBON 1,County Commissioner District 1,,1,DEM,. Emanuel Reese,112,,76,36
+Marshall,BOURBON 1,County Council Member District 1,,1,REP,Will Patterson,252,,174,78
+Marshall,BOURBON 1,County Council Member District 1,,1,DEM,Neika Smessaert,87,,56,31
+Marshall,BOURBON 1,Bourbon Township Trustee,,1,REP,Ryan F. Schori,288,,197,91
+Marshall,BOURBON 1,Bourbon Township Board Member,,3,REP,Kris Berger,203,,139,64
+Marshall,BOURBON 1,Bourbon Township Board Member,,3,REP,Jamie Fleury,143,,90,53
+Marshall,BOURBON 1,Bourbon Town Council Member,,1,REP,Drew Westafer,139,,102,37
+Marshall,BOURBON 1,Triton SB District 1 Tippecanoe Twp,,1,,Teresa Lynn Barnhart,241,,169,72
+Marshall,BOURBON 1,Triton SB District 2 ETNa Township,,4,,Steven D. Stichter,240,,164,76
+Marshall,BOURBON 1,Triton SB District 4 Town of Bourbon,,1,,Austin Davis,258,,175,83
+Marshall,BOURBON 1,Court of Appeals District 4-DeBoer,,1,,Yes,198,,133,65
+Marshall,BOURBON 1,Court of Appeals District 4-DeBoer,,1,,No,56,,35,21
+Marshall,BOURBON 1,Court of Appeals District 5-Felix,,1,,Yes,193,,132,61
+Marshall,BOURBON 1,Court of Appeals District 5-Felix,,1,,No,57,,34,23
+Marshall,BOURBON 1,in diana Tax Court-McAdam,,1,,Yes,194,,132,62
+Marshall,BOURBON 1,in diana Tax Court-McAdam,,1,,No,60,,37,23
+Marshall,BOURBON 2,Public Question-Right to Bail,,1,,Yes,223,,185,38
+Marshall,BOURBON 2,Public Question-Right to Bail,,1,,No,100,,83,17
+Marshall,BOURBON 2,Public Question-Judge Residence,,1,,Yes,212,,166,46
+Marshall,BOURBON 2,Public Question-Judge Residence,,1,,No,113,,103,10
+Marshall,BOURBON 2,Secretary of State,,1,REP,Max Engling,216,,191,25
+Marshall,BOURBON 2,Secretary of State,,1,DEM,Beau Bayh,117,,86,31
+Marshall,BOURBON 2,Secretary of State,,1,LBT,Lauri A. Shillings,12,,10,2
+Marshall,BOURBON 2,Secretary of State,,1,LIN,GREG BALLARD,12,,14,4
+Marshall,BOURBON 2,Secretary of State,,1,,Write-In,0,,0,0
+Marshall,BOURBON 2,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,230,,201,29
+Marshall,BOURBON 2,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,114,,85,29
+Marshall,BOURBON 2,State Comptroller Auditor of State,,1,LBT,John Schick,6,,6,0
+Marshall,BOURBON 2,Treasurer of State,,1,REP,Daniel Elliott,242,,212,30
+Marshall,BOURBON 2,Treasurer of State,,1,DEM,Coumba Kebe,105,,77,28
+Marshall,BOURBON 2,U.S. House,2,1,REP,Rudy Yakym,224,,198,26
+Marshall,BOURBON 2,U.S. House,2,1,DEM,Jamee Decio,113,,81,32
+Marshall,BOURBON 2,U.S. House,2,1,LBT,William Eric Henry,17,,17,0
+Marshall,BOURBON 2,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,BOURBON 2,State House,17,1,REP,Jack Jordan,235,,205,30
+Marshall,BOURBON 2,State House,17,1,DEM,Mary E. Gibson,112,,84,28
+Marshall,BOURBON 2,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,255,,223,32
+Marshall,BOURBON 2,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,258,,226,32
+Marshall,BOURBON 2,Circuit Court Clerk,,1,REP,Jenny S Bennitt,256,,227,29
+Marshall,BOURBON 2,County Auditor,,1,REP,Angie Johnson Birchmeier,260,,228,32
+Marshall,BOURBON 2,County Recorder,,1,REP,Steve Gorski,257,,226,31
+Marshall,BOURBON 2,County Sheriff,,1,REP,Les McFarland,232,,201,31
+Marshall,BOURBON 2,County Assessor,,1,REP,Peter A Paul,257,,225,32
+Marshall,BOURBON 2,County Commissioner District 1,,1,REP,Stan Klotz,219,,192,27
+Marshall,BOURBON 2,County Commissioner District 1,,1,DEM,Emanuel Reese,119,,88,31
+Marshall,BOURBON 2,County Council Member District 1,,1,REP,Will Patterson,238,,209,29
+Marshall,BOURBON 2,County Council Member District 1,,1,DEM,Neika Smessaert,109,,81,28
+Marshall,BOURBON 2,Bourbon Township Trustee,,1,REP,Ryan F. Schori,278,,241,37
+Marshall,BOURBON 2,Bourbon Township Board Member,,3,REP,Kris Berger,200,,174,26
+Marshall,BOURBON 2,Bourbon Township Board Member,,3,REP,Jamie Fleury,130,,108,22
+Marshall,BOURBON 2,Bourbon Town Council Member,,1,REP,Drew Westafer,187,,165,22
+Marshall,BOURBON 2,Triton SB District 1 Tippecanoe Twp,,1,,Teresa Lynn Barnhart,245,,206,39
+Marshall,BOURBON 2,Triton SB District 2 ETNa Township,,4,,Steven D. Stichter,247,,214,33
+Marshall,BOURBON 2,Triton SB District 4 Town of Bourbon,,1,,Austin Davis,259,,221,38
+Marshall,BOURBON 2,Court of Appeals District 4-DeBoer,,1,,Yes,196,,166,30
+Marshall,BOURBON 2,Court of Appeals District 4-DeBoer,,1,,No,68,,57,11
+Marshall,BOURBON 2,Court of Appeals District 5-Felix,,1,,Yes,198,,170,28
+Marshall,BOURBON 2,Court of Appeals District 5-Felix,,1,,No,65,,51,14
+Marshall,BOURBON 2,in diana Tax Court-McAdam,,1,,Yes,202,,173,29
+Marshall,BOURBON 2,in diana Tax Court-McAdam,,1,,No,63,,50,13
+Marshall,CENTER 1,Public Question-Right to Bail,,1,,Yes,144,,77,67
+Marshall,CENTER 1,Public Question-Right to Bail,,1,,No,111,,56,55
+Marshall,CENTER 1,Public Question-Judge Residence,,1,,Yes,168,,86,82
+Marshall,CENTER 1,Public Question-Judge Residence,,1,,No,103,,54,49
+Marshall,CENTER 1,Secretary of State,,1,REP,Max Engling,104,,63,41
+Marshall,CENTER 1,Secretary of State,,1,DEM,Beau Bayh,173,,77,96
+Marshall,CENTER 1,Secretary of State,,1,LBT,Lauri A. Shillings,2,,1,1
+Marshall,CENTER 1,Secretary of State,,1,LIN,GREG BALLARD,4,,2,2
+Marshall,CENTER 1,Secretary of State,,1,,Write-In,0,,0,0
+Marshall,CENTER 1,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,107,,67,40
+Marshall,CENTER 1,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,165,,70,95
+Marshall,CENTER 1,State Comptroller Auditor of State,,1,LBT,John Schick,9,,4,8
+Marshall,CENTER 1,Treasurer of State,,1,REP,Daniel Elliott,114,,69,45
+Marshall,CENTER 1,Treasurer of State,,1,DEM,Coumba Kebe,163,,72,91
+Marshall,CENTER 1,U.S. House,2,1,REP,Rudy Yakym,109,,64,45
+Marshall,CENTER 1,U.S. House,2,1,DEM,Jamee Decio,163,,72,91
+Marshall,CENTER 1,U.S. House,2,1,LBT,William Eric Henry,9,,5,7
+Marshall,CENTER 1,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,CENTER 1,State House,17,1,REP,Jack Jordan,117,,72,45
+Marshall,CENTER 1,State House,17,1,DEM,Mary E. Gibson,161,,69,92
+Marshall,CENTER 1,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,146,,86,60
+Marshall,CENTER 1,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,158,,90,68
+Marshall,CENTER 1,Circuit Court Clerk,,1,REP,Jenny S Bennitt,149,,87,62
+Marshall,CENTER 1,County Auditor,,1,REP,Angie Johnson Birchmeier,155,,89,66
+Marshall,CENTER 1,County Recorder,,1,REP,Steve Gorski,149,,85,64
+Marshall,CENTER 1,County Sheriff,,1,REP,Les McFarland,145,,86,59
+Marshall,CENTER 1,County Assessor,,1,REP,Peter A Paul,149,,88,61
+Marshall,CENTER 1,County Commissioner District 1,,1,REP,Stan Klotz,100,,61,39
+Marshall,CENTER 1,County Commissioner District 1,,1,DEM,Emanuel Reese,177,,79,98
+Marshall,CENTER 1,County Council Member District 4,,1,REP,Brandon Richie,155,,90,65
+Marshall,CENTER 1,Center Township Trustee,,1,REP,Amy L. Knapp,159,,91,68
+Marshall,CENTER 1,Center Township Board Member,,3,REP,Jim Baldwin,89,,7,32
+Marshall,CENTER 1,Center Township Board Member,,3,REP,Bruce Knapp,90,,53,37
+Marshall,CENTER 1,Center Township Board Member,,3,REP,Doug Kucera,93,,57,36
+Marshall,CENTER 1,Center Township Board Member,,3,DEM,Anna Corbett,136,,62,74
+Marshall,CENTER 1,Center Township Board Member,,3,DEM,Amanda L. Petrucelli,109,,50,59
+Marshall,CENTER 1,Center Township Board Member,,3,DEM,Megan Rogers,123,,48,75
+Marshall,CENTER 1,Plymouth SB District 1 Center Twp,,1,,Morris Riddle,181,,98,83
+Marshall,CENTER 1,Plymouth SB District 3 Plymouth,,1,,Robin Cupka,103,,59,44
+Marshall,CENTER 1,Plymouth SB District 3 Plymouth,,1,,Elizabeth Ginder Wray,101,,51,50
+Marshall,CENTER 1,Court of Appeals District 4-DeBoer,,1,,Yes,142,,69,73
+Marshall,CENTER 1,Court of Appeals District 4-DeBoer,,1,,No,77,,48,29
+Marshall,CENTER 1,Court of Appeals District 5-Felix,,1,,Yes,131,,69,62
+Marshall,CENTER 1,Court of Appeals District 5-Felix,,1,,No,85,,47,38
+Marshall,CENTER 1,in diana Tax Court-McAdam,,1,,Yes,139,,70,69
+Marshall,CENTER 1,in diana Tax Court-McAdam,,1,,No,81,,46,35
+Marshall,CENTER 2,Public Question-Right to Bail,,1,,Yes,283,,151,132
+Marshall,CENTER 2,Public Question-Right to Bail,,1,,No,169,,70,99
+Marshall,CENTER 2,Public Question-Judge Residence,,1,,Yes,287,,139,148
+Marshall,CENTER 2,Public Question-Judge Residence,,1,,No,167,,84,83
+Marshall,CENTER 2,Secretary of State,,1,REP,Max Engling,208,,108,100
+Marshall,CENTER 2,Secretary of State,,1,DEM,Beau Bayh,247,,102,145
+Marshall,CENTER 2,Secretary of State,,1,LBT,Lauri A. Shillings,7,,5,2
+Marshall,CENTER 2,Secretary of State,,1,LIN,GREG BALLARD,17,,12,5
+Marshall,CENTER 2,Secretary of State,,1,,Write-In,0,,0,0
+Marshall,CENTER 2,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,229,,126,103
+Marshall,CENTER 2,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,228,,90,138
+Marshall,CENTER 2,State Comptroller Auditor of State,,1,LBT,John Schick,17,,10,7
+Marshall,CENTER 2,Treasurer of State,,1,REP,Daniel Elliott,251,,140,111
+Marshall,CENTER 2,Treasurer of State,,1,DEM,Coumba Kebe,214,,81,133
+Marshall,CENTER 2,U.S. House,2,1,REP,Rudy Yakym,235,,129,106
+Marshall,CENTER 2,U.S. House,2,1,DEM,Jamee Decio,236,,87,149
+Marshall,CENTER 2,U.S. House,2,1,LBT,William Eric Henry,13,,8,5
+Marshall,CENTER 2,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,CENTER 2,State House,17,1,REP,Jack Jordan,245,,136,109
+Marshall,CENTER 2,State House,17,1,DEM,Mary E. Gibson,221,,85,136
+Marshall,CENTER 2,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,313,,164,149
+Marshall,CENTER 2,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,319,,171,148
+Marshall,CENTER 2,Circuit Court Clerk,,1,REP,Jenny S Bennitt,308,,165,143
+Marshall,CENTER 2,County Auditor,,1,REP,Angie Johnson Birchmeier,317,,168,149
+Marshall,CENTER 2,County Recorder,,1,REP,Steve Gorski,303,,160,143
+Marshall,CENTER 2,County Sheriff,,1,REP,Les McFarland,300,,162,138
+Marshall,CENTER 2,County Assessor,,1,REP,Peter A Paul,304,,162,142
+Marshall,CENTER 2,County Commissioner District 1,,1,REP,Stan Klotz,233,,129,104
+Marshall,CENTER 2,County Commissioner District 1,,1,DEM,.Emanuel Reese,230,,97,133
+Marshall,CENTER 2,County Council Member District 4,,1,REP,Brandon Richie,305,,163,142
+Marshall,CENTER 2,Center Township Trustee,,1,REP,Amy L. Knapp,327,,172,155
+Marshall,CENTER 2,Center Township Board Member,,3,REP,Jim Baldwin,185,,101,84
+Marshall,CENTER 2,Center Township Board Member,,3,REP,Bruce Knapp,182,,101,81
+Marshall,CENTER 2,Center Township Board Member,,3,REP,Doug Kucera,204,,113,91
+Marshall,CENTER 2,Center Township Board Member,,3,DEM,Anna Corbett,204,,83,121
+Marshall,CENTER 2,Center Township Board Member,,3,DEM,Amanda L. Petrucelli,165,,59,106
+Marshall,CENTER 2,Center Township Board Member,,3,DEM,Megan Rogers,176,,71,105
+Marshall,CENTER 2,Plymouth SB District 1 Center Twp,,1,,Morris Riddle,317,,163,154
+Marshall,CENTER 2,Plymouth SB District 3 Plymouth,,1,,Robin Cupka,182,,99,83
+Marshall,CENTER 2,Plymouth SB District 3 Plymouth,,1,,Elizabeth Ginder Wray,172,,84,88
+Marshall,CENTER 2,Court of Appeals District 4-DeBoer,,1,,Yes,291,,150,141
+Marshall,CENTER 2,Court of Appeals District 4-DeBoer,,1,,No,93,,39,54
+Marshall,CENTER 2,Court of Appeals District 5-Felix,,1,,Yes,282,,146,136
+Marshall,CENTER 2,Court of Appeals District 5-Felix,,1,,No,95,,38,57
+Marshall,CENTER 2,in diana Tax Court-McAdam,,1,,Yes,283,,144,139
+Marshall,CENTER 2,in diana Tax Court-McAdam,,1,,No,99,,42,57
+Marshall,CENTER 3,Public Question-Right to Bail,,1,,Yes,339,,172,167
+Marshall,CENTER 3,Public Question-Right to Bail,,1,,No,194,,108,86
+Marshall,CENTER 3,Public Question-Judge Residence,,1,,Yes,348,,191,157
+Marshall,CENTER 3,Public Question-Judge Residence,,1,,No,200,,99,101
+Marshall,CENTER 3,Secretary of State,,1,REP,Max Engling,244,,134,110
+Marshall,CENTER 3,Secretary of State,,1,DEM,Beau Bayh,299,,141,158
+Marshall,CENTER 3,Secretary of State,,1,LBT,Lauri A. Shillings,8,,6,2
+Marshall,CENTER 3,Secretary of State,,1,LIN,GREG BALLARD,16,,13,3
+Marshall,CENTER 3,Secretary of State,,1,,Write-In,1,,0,1
+Marshall,CENTER 3,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,271,,150,121
+Marshall,CENTER 3,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,281,,132,149
+Marshall,CENTER 3,State Comptroller Auditor of State,,1,LBT,John Schick,9,,5,4
+Marshall,CENTER 3,Treasurer of State,,1,REP,Daniel Elliott,293,,160,133
+Marshall,CENTER 3,Treasurer of State,,1,DEM,Coumba Kebe,271,,129,142
+Marshall,CENTER 3,U.S. House,2,1,REP,Rudy Yakym,275,,4151,124
+Marshall,CENTER 3,U.S. House,2,1,DEM,Jamee Decio,282,,1330,149
+Marshall,CENTER 3,U.S. House,2,1,LBT,William Eric Henry,11,,9,2
+Marshall,CENTER 3,U.S. House,2,1,,Write-In,1,,0,1
+Marshall,CENTER 3,State House,17,1,REP,Jack Jordan,292,,159,133
+Marshall,CENTER 3,State House,17,1,DEM,Mary E. Gibson,275,,132,143
+Marshall,CENTER 3,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,379,,205,174
+Marshall,CENTER 3,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,395,,211,184
+Marshall,CENTER 3,Circuit Court Clerk,,1,REP,Jenny S Bennitt,380,,205,175
+Marshall,CENTER 3,County Auditor,,1,REP,Angie Johnson Birchmeier,390,,208,182
+Marshall,CENTER 3,County Recorder,,1,REP,Steve Gorski,375,,204,171
+Marshall,CENTER 3,County Sheriff,,1,REP,Les McFarland,375,,202,173
+Marshall,CENTER 3,County Assessor,,1,REP,Peter A Paul,374,,205,169
+Marshall,CENTER 3,County Commissioner District 1,,1,REP,Stan Klotz,269,,146,123
+Marshall,CENTER 3,County Commissioner District 1,,1,DEM,Emanuel Reese,292,,142,150
+Marshall,CENTER 3,County Council Member District 4,,1,REP,Brandon Richie,379,,207,172
+Marshall,CENTER 3,Center Township Trustee,,1,REP,Amy L. Knapp,403,,220,183
+Marshall,CENTER 3,Center Township Board Member,,3,REP,Jim Baldwin,200,,111,89
+Marshall,CENTER 3,Center Township Board Member,,3,REP,Bruce Knapp,207,,113,94
+Marshall,CENTER 3,Center Township Board Member,,3,REP,Doug Kucera,230,,127,103
+Marshall,CENTER 3,Center Township Board Member,,3,DEM,Anna Corbett,283,,134,149
+Marshall,CENTER 3,Center Township Board Member,,3,DEM,Amanda L. Petrucelli,209,,97,112
+Marshall,CENTER 3,Center Township Board Member,,3,DEM,Megan Rogers,233,,108,125
+Marshall,CENTER 3,Plymouth SB District 1 Center Twp,,1,,Morris Riddle,385,,203,182
+Marshall,CENTER 3,Plymouth SB District 3 Plymouth,,1,,Robin Cupka,217,,116,101
+Marshall,CENTER 3,Plymouth SB District 3 Plymouth,,1,,Elizabeth Ginder Wray,217,,109,108
+Marshall,CENTER 3,Court of Appeals District 4-DeBoer,,1,,Yes,345,,185,160
+Marshall,CENTER 3,Court of Appeals District 4-DeBoer,,1,,No,102,,53,49
+Marshall,CENTER 3,Court of Appeals District 5-Felix,,1,,Yes,330,,175,155
+Marshall,CENTER 3,Court of Appeals District 5-Felix,,1,,No,111,,61,50
+Marshall,CENTER 3,in diana Tax Court-McAdam,,1,,Yes,339,,179,160
+Marshall,CENTER 3,in diana Tax Court-McAdam,,1,,No,106,,57,49
+Marshall,CENTER 4,Public Question-Right to Bail,,1,,Yes,347,,175,172
+Marshall,CENTER 4,Public Question-Right to Bail,,1,,No,247,,140,107
+Marshall,CENTER 4,Public Question-Judge Residence,,1,,Yes,393,,200,193
+Marshall,CENTER 4,Public Question-Judge Residence,,1,,No,205,,114,94
+Marshall,CENTER 4,Secretary of State,,1,REP,Max Engling,256,,146,110
+Marshall,CENTER 4,Secretary of State,,1,DEM,Beau Bayh,341,,158,183
+Marshall,CENTER 4,Secretary of State,,1,LBT,Lauri A. Shillings,6,,4,2
+Marshall,CENTER 4,Secretary of State,,1,LIN,GREG BALLARD,24,,16,8
+Marshall,CENTER 4,Secretary of State,,1,,Write-In,0,,0,0
+Marshall,CENTER 4,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,295,,168,127
+Marshall,CENTER 4,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,308,,143,165
+Marshall,CENTER 4,State Comptroller Auditor of State,,1,LBT,John Schick,15,,10,5
+Marshall,CENTER 4,Treasurer of State,,1,REP,Daniel Elliott,309,,177,132
+Marshall,CENTER 4,Treasurer of State,,1,DEM,Coumba Kebe,304,,141,163
+Marshall,CENTER 4,U.S. House,2,1,REP,Rudy Yakym,303,,168,435
+Marshall,CENTER 4,U.S. House,2,1,DEM,Jamee Decio,309,,144,165
+Marshall,CENTER 4,U.S. House,2,1,LBT,William Eric Henry,9,,8,1
+Marshall,CENTER 4,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,CENTER 4,State House,17,1,REP,Jack Jordan,314,,179,135
+Marshall,CENTER 4,State House,17,1,DEM,Mary E. Gibson,303,,140,163
+Marshall,CENTER 4,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,383,,217,166
+Marshall,CENTER 4,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,397,,217,180
+Marshall,CENTER 4,Circuit Court Clerk,,1,REP,Jenny S Bennitt,380,,213,167
+Marshall,CENTER 4,County Auditor,,1,REP,Angie Johnson Birchmeier,402,,220,182
+Marshall,CENTER 4,County Recorder,,1,REP,Steve Gorski,385,,215,170
+Marshall,CENTER 4,County Sheriff,,1,REP,Les McFarland,391,,223,168
+Marshall,CENTER 4,County Assessor,,1,REP,Peter A Paul,374,,214,160
+Marshall,CENTER 4,County Commissioner District 1,,1,REP,Stan Klotz,292,,168,124
+Marshall,CENTER 4,County Commissioner District 1,,1,DEM,Emanuel Reese,317,,162,165
+Marshall,CENTER 4,County Council Member District 4,,1,REP,Brandon Richie,386,,221,165
+Marshall,CENTER 4,Center Township Trustee,,1,REP,Amy L. Knapp,387,,219,168
+Marshall,CENTER 4,Center Township Board Member,,3,REP,Jim Baldwin,224,,127,87
+Marshall,CENTER 4,Center Township Board Member,,3,REP,Bruce Knapp,223,,122,101
+Marshall,CENTER 4,Center Township Board Member,,3,REP,Doug Kucera,247,,138,109
+Marshall,CENTER 4,Center Township Board Member,,3,DEM,Anna Corbett,293,,140,153
+Marshall,CENTER 4,Center Township Board Member,,3,DEM,Amanda L. Petrucelli,229,,107,122
+Marshall,CENTER 4,Center Township Board Member,,3,DEM,Megan Rogers,245,,119,126
+Marshall,CENTER 4,Plymouth SB District 1 Center Twp,,1,,Morris Riddle,404,,219,185
+Marshall,CENTER 4,Plymouth SB District 3 Plymouth,,1,,Robin Cupka,203,,110,93
+Marshall,CENTER 4,Plymouth SB District 3 Plymouth,,1,,Elizabeth Ginder Wray,258,,134,125
+Marshall,CENTER 4,Court of Appeals District 4-DeBoer,,1,,Yes,352,,183,169
+Marshall,CENTER 4,Court of Appeals District 4-DeBoer,,1,,No,139,,84,55
+Marshall,CENTER 4,Court of Appeals District 5-Felix,,1,,Yes,330,,176,154
+Marshall,CENTER 4,Court of Appeals District 5-Felix,,1,,No,155,,89,66
+Marshall,CENTER 4,in diana Tax Court-McAdam,,1,,Yes,337,,179,158
+Marshall,CENTER 4,in diana Tax Court-McAdam,,1,,No,156,,86,70
+Marshall,CENTER 5,Public Question-Right to Bail,,1,,Yes,277,,135,142
+Marshall,CENTER 5,Public Question-Right to Bail,,1,,No,181,,104,77
+Marshall,CENTER 5,Public Question-Judge Residence,,1,,Yes,274,,126,148
+Marshall,CENTER 5,Public Question-Judge Residence,,1,,No,191,,118,73
+Marshall,CENTER 5,Secretary of State,,1,REP,Max Engling,301,,170,134
+Marshall,CENTER 5,Secretary of State,,1,DEM,Beau Bayh,151,,64,87
+Marshall,CENTER 5,Secretary of State,,1,LBT,Lauri A. Shillings,12,,6,6
+Marshall,CENTER 5,Secretary of State,,1,LIN,GREG BALLARD,22,,13,9
+Marshall,CENTER 5,Secretary of State,,1,,Write-In,0,,0,0
+Marshall,CENTER 5,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,311,,171,140
+Marshall,CENTER 5,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,148,,64,84
+Marshall,CENTER 5,State Comptroller Auditor of State,,1,LBT,John Schick,14,,10,4
+Marshall,CENTER 5,Treasurer of State,,1,REP,Daniel Elliott,333,,186,147
+Marshall,CENTER 5,Treasurer of State,,1,DEM,Coumba Kebe,139,,60,79
+Marshall,CENTER 5,U.S. House,2,1,REP,Rudy Yakym,320,,176,144
+Marshall,CENTER 5,U.S. House,2,1,DEM,Jamee Decio,148,,64,84
+Marshall,CENTER 5,U.S. House,2,1,LBT,William Eric Henry,10,,9,1
+Marshall,CENTER 5,U.S. House,2,1,,Write-In,1,,0,4
+Marshall,CENTER 5,State House,17,1,REP,Jack Jordan,331,,182,149
+Marshall,CENTER 5,State House,17,1,DEM,Mary E. Gibson,145,,66,79
+Marshall,CENTER 5,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,368,,199,169
+Marshall,CENTER 5,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,381,,207,174
+Marshall,CENTER 5,Circuit Court Clerk,,1,REP,Jenny S Bennitt,361,,196,165
+Marshall,CENTER 5,County Auditor,,1,REP,Angie Johnson Birchmeier,383,,206,177
+Marshall,CENTER 5,County Recorder,,1,REP,Steve Gorski,374,,201,173
+Marshall,CENTER 5,County Sheriff,,1,REP,Les McFarland,377,,208,169
+Marshall,CENTER 5,County Assessor,,1,REP,Peter A Paul,364,,195,169
+Marshall,CENTER 5,County Commissioner District 1,,1,REP,Stan Klotz,321,,181,140
+Marshall,CENTER 5,County Commissioner District 1,,1,DEM,Emanuel Reese,152,,70,82
+Marshall,CENTER 5,County Council Member District 3,,1,REP,Nicole Cox,323,,180,133
+Marshall,CENTER 5,County Council Member District 3,,1,DEM,Jessica O'Blenis,152,,67,85
+Marshall,CENTER 5,Center Township Trustee,,1,REP,Amy L. Knapp,369,,196,173
+Marshall,CENTER 5,Center Township Board Member,,3,REP,Jim Baldwin,239,,130,109
+Marshall,CENTER 5,Center Township Board Member,,3,REP,Bruce Knapp,234,,132,102
+Marshall,CENTER 5,Center Township Board Member,,3,REP,Doug Kucera,254,,134,120
+Marshall,CENTER 5,Center Township Board Member,,3,DEM,Anna Corbett,131,,58,73
+Marshall,CENTER 5,Center Township Board Member,,3,DEM,Amanda L. Petrucelli,106,,48,58
+Marshall,CENTER 5,Center Township Board Member,,3,DEM,Megan Rogers,106,,47,59
+Marshall,CENTER 5,Plymouth SB District 1 Center Twp,,1,,Morris Riddle,326,,169,157
+Marshall,CENTER 5,Plymouth SB District 3 Plymouth,,1,,Robin Cupka,182,,92,90
+Marshall,CENTER 5,Plymouth SB District 3 Plymouth,,1,,Elizabeth Ginder Wray,165,,87,78
+Marshall,CENTER 5,Court of Appeals District 4-DeBoer,,1,,Yes,269,,143,126
+Marshall,CENTER 5,Court of Appeals District 4-DeBoer,,1,,No,106,,54,52
+Marshall,CENTER 5,Court of Appeals District 5-Felix,,1,,Yes,257,,140,117
+Marshall,CENTER 5,Court of Appeals District 5-Felix,,1,,No,110,,53,57
+Marshall,CENTER 5,in diana Tax Court-McAdam,,1,,Yes,259,,137,122
+Marshall,CENTER 5,in diana Tax Court-McAdam,,1,,No,115,,57,58
+Marshall,CENTER 6,Public Question-Right to Bail,,1,,Yes,256,,151,105
+Marshall,CENTER 6,Public Question-Right to Bail,,1,,No,155,,84,71
+Marshall,CENTER 6,Public Question-Judge Residence,,1,,Yes,239,,128,111
+Marshall,CENTER 6,Public Question-Judge Residence,,1,,No,175,,110,65
+Marshall,CENTER 6,Secretary of State,,1,REP,Max Engling,243,,157,86
+Marshall,CENTER 6,Secretary of State,,1,DEM,Beau Bayh,169,,78,91
+Marshall,CENTER 6,Secretary of State,,1,LBT,Lauri A. Shillings,5,,4,1
+Marshall,CENTER 6,Secretary of State,,1,LIN,GREG BALLARD,12,,8,4
+Marshall,CENTER 6,Secretary of State,,1,,Write-In,0,,0,0
+Marshall,CENTER 6,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,251,,161,90
+Marshall,CENTER 6,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,160,,75,85
+Marshall,CENTER 6,State Comptroller Auditor of State,,1,LBT,John Schick,10,,7,3
+Marshall,CENTER 6,Treasurer of State,,1,REP,Daniel Elliott,268,,175,93
+Marshall,CENTER 6,Treasurer of State,,1,DEM,Coumba Kebe,155,,69,86
+Marshall,CENTER 6,U.S. House,2,1,REP,Rudy Yakym,263,,169,94
+Marshall,CENTER 6,U.S. House,2,1,DEM,Jamee Decio,153,,71,82
+Marshall,CENTER 6,U.S. House,2,1,LBT,William Eric Henry,10,,6,4
+Marshall,CENTER 6,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,CENTER 6,State House,17,1,REP,Jack Jordan,272,,172,100
+Marshall,CENTER 6,State House,17,1,DEM,Mary E. Gibson,152,,72,80
+Marshall,CENTER 6,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,312,,190,122
+Marshall,CENTER 6,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,333,,200,133
+Marshall,CENTER 6,Circuit Court Clerk,,1,REP,Jenny S Bennitt,310,,190,120
+Marshall,CENTER 6,County Auditor,,1,REP,Angie Johnson Birchmeier,316,,190,126
+Marshall,CENTER 6,County Recorder,,1,REP,Steve Gorski,326,,196,130
+Marshall,CENTER 6,County Sheriff,,1,REP,Les McFarland,314,,188,126
+Marshall,CENTER 6,County Assessor,,1,REP,Peter A Paul,317,,193,124
+Marshall,CENTER 6,County Commissioner District 1,,1,REP,Stan Klotz,242,,149,93
+Marshall,CENTER 6,County Commissioner District 1,,1,DEM,Emanuel Reese,175,,90,85
+Marshall,CENTER 6,County Council Member District 3,,1,REP,Nicole Cox,263,,165,98
+Marshall,CENTER 6,County Council Member District 3,,1,DEM,Jessica O'Blenis,160,,78,82
+Marshall,CENTER 6,Center Township Trustee,,1,REP,Amy L. Knapp,315,,191,124
+Marshall,CENTER 6,Center Township Board Member,,3,REP,Jim Baldwin,207,,133,74
+Marshall,CENTER 6,Center Township Board Member,,3,REP,Bruce Knapp,221,,145,76
+Marshall,CENTER 6,Center Township Board Member,,3,REP,Doug Kucera,216,,141,75
+Marshall,CENTER 6,Center Township Board Member,,3,DEM,Anna Corbett,158,,73,85
+Marshall,CENTER 6,Center Township Board Member,,3,DEM,Amanda L. Petrucelli,132,,64,68
+Marshall,CENTER 6,Center Township Board Member,,3,DEM,Megan Rogers,135,,57,78
+Marshall,CENTER 6,Plymouth SB District 1 Center Twp,,1,,Morris Riddle,309,,178,131
+Marshall,CENTER 6,Plymouth SB District 3 Plymouth,,1,,Robin Cupka,150,,96,54
+Marshall,CENTER 6,Plymouth SB District 3 Plymouth,,1,,Elizabeth Ginder Wray,168,,84,84
+Marshall,CENTER 6,Court of Appeals District 4-DeBoer,,1,,Yes,244,,132,112
+Marshall,CENTER 6,Court of Appeals District 4-DeBoer,,1,,No,101,,62,39
+Marshall,CENTER 6,Court of Appeals District 5-Felix,,1,,Yes,232,,132,100
+Marshall,CENTER 6,Court of Appeals District 5-Felix,,1,,No,108,,63,45
+Marshall,CENTER 6,in diana Tax Court-McAdam,,1,,Yes,240,,135,135
+Marshall,CENTER 6,in diana Tax Court-McAdam,,1,,No,103,,60,43
+Marshall,CENTER 7,Public Question-Right to Bail,,1,,Yes,273,,160,113
+Marshall,CENTER 7,Public Question-Right to Bail,,1,,No,181,,101,80
+Marshall,CENTER 7,Public Question-Judge Residence,,1,,Yes,286,,163,123
+Marshall,CENTER 7,Public Question-Judge Residence,,1,,No,178,,105,73
+Marshall,CENTER 7,Secretary of State,,1,REP,Max Engling,267,,179,88
+Marshall,CENTER 7,Secretary of State,,1,DEM,Beau Bayh,192,,81,111
+Marshall,CENTER 7,Secretary of State,,1,LBT,Lauri A. Shillings,9,,7,2
+Marshall,CENTER 7,Secretary of State,,1,LIN,GREG BALLARD,15,,7,8
+Marshall,CENTER 7,Secretary of State,,1,,Write-In,0,,0,0
+Marshall,CENTER 7,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,295,,185,110
+Marshall,CENTER 7,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,170,,78,92
+Marshall,CENTER 7,State Comptroller Auditor of State,,1,LBT,John Schick,16,,13,3
+Marshall,CENTER 7,Treasurer of State,,1,REP,Daniel Elliott,318,,203,115
+Marshall,CENTER 7,Treasurer of State,,1,DEM,Coumba Kebe,164,,72,92
+Marshall,CENTER 7,U.S. House,2,1,REP,Rudy Yakym,308,,198,110
+Marshall,CENTER 7,U.S. House,2,1,DEM,Jamee Decio,163,,72,91
+Marshall,CENTER 7,U.S. House,2,1,LBT,William Eric Henry,10,,7,3
+Marshall,CENTER 7,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,CENTER 7,State House,17,1,REP,Jack Jordan,313,,197,116
+Marshall,CENTER 7,State House,17,1,DEM,Mary E. Gibson,165,,78,87
+Marshall,CENTER 7,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,361,,227,134
+Marshall,CENTER 7,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,387,,240,147
+Marshall,CENTER 7,Circuit Court Clerk,,1,REP,Jenny S Bennitt,360,,229,131
+Marshall,CENTER 7,County Auditor,,1,REP,Angie Johnson Birchmeier,369,,231,138
+Marshall,CENTER 7,County Recorder,,1,REP,Steve Gorski,361,,227,134
+Marshall,CENTER 7,County Sheriff,,1,REP,Les McFarland,342,,213,129
+Marshall,CENTER 7,County Assessor,,1,REP,Peter A Paul,352,,221,131
+Marshall,CENTER 7,County Commissioner District 1,,1,REP,Stan Klotz,289,,186,103
+Marshall,CENTER 7,County Commissioner District 1,,1,DEM,Emanuel Reese,183,,82,101
+Marshall,CENTER 7,County Council Member District 3,,1,REP,Nicole Cox,308,,201,107
+Marshall,CENTER 7,County Council Member District 3,,1,DEM,Jessica O'Blenis,168,,73,95
+Marshall,CENTER 7,Center Township Trustee,,1,REP,Amy L. Knapp,368,,231,137
+Marshall,CENTER 7,Center Township Board Member,,3,REP,Jim Baldwin,246,,159,87
+Marshall,CENTER 7,Center Township Board Member,,3,REP,Bruce Knapp,255,,170,85
+Marshall,CENTER 7,Center Township Board Member,,3,REP,Doug Kucera,271,,171,100
+Marshall,CENTER 7,Center Township Board Member,,3,DEM,Anna Corbett,179,,83,96
+Marshall,CENTER 7,Center Township Board Member,,3,DEM,Amanda L. Petrucelli,131,,56,75
+Marshall,CENTER 7,Center Township Board Member,,3,DEM,Megan Rogers,145,,63,82
+Marshall,CENTER 7,Plymouth SB District 1 Center Twp,,1,,Morris Riddle,362,,207,155
+Marshall,CENTER 7,Plymouth SB District 3 Plymouth,,1,,Robin Cupka,167,,103,64
+Marshall,CENTER 7,Plymouth SB District 3 Plymouth,,1,,Elizabeth Ginder Wray,207,,108,99
+Marshall,CENTER 7,Court of Appeals District 4-DeBoer,,1,,Yes,311,,182,129
+Marshall,CENTER 7,Court of Appeals District 4-DeBoer,,1,,No,94,,45,49
+Marshall,CENTER 7,Court of Appeals District 5-Felix,,1,,Yes,298,,173,125
+Marshall,CENTER 7,Court of Appeals District 5-Felix,,1,,No,104,,49,55
+Marshall,CENTER 7,in diana Tax Court-McAdam,,1,,Yes,304,,179,125
+Marshall,CENTER 7,in diana Tax Court-McAdam,,1,,No,99,,47,52
+Marshall,CENTER 8,Public Question-Right to Bail,,1,,Yes,218,,109,109
+Marshall,CENTER 8,Public Question-Right to Bail,,1,,No,113,,50,63
+Marshall,CENTER 8,Public Question-Judge Residence,,1,,Yes,202,,101,101
+Marshall,CENTER 8,Public Question-Judge Residence,,1,,No,132,,62,70
+Marshall,CENTER 8,Secretary of State,,1,REP,Max Engling,194,,108,86
+Marshall,CENTER 8,Secretary of State,,1,DEM,Beau Bayh,155,,55,100
+Marshall,CENTER 8,Secretary of State,,1,LBT,Lauri A. Shillings,6,,5,1
+Marshall,CENTER 8,Secretary of State,,1,LIN,GREG BALLARD,3,,2,1
+Marshall,CENTER 8,Secretary of State,,1,,Write-In,0,,0,0
+Marshall,CENTER 8,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,214,,117,97
+Marshall,CENTER 8,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,135,,45,90
+Marshall,CENTER 8,State Comptroller Auditor of State,,1,LBT,John Schick,8,,6,2
+Marshall,CENTER 8,Treasurer of State,,1,REP,Daniel Elliott,216,,120,96
+Marshall,CENTER 8,Treasurer of State,,1,DEM,Coumba Kebe,136,,46,90
+Marshall,CENTER 8,U.S. House,2,1,REP,Rudy Yakym,215,,119,96
+Marshall,CENTER 8,U.S. House,2,1,DEM,Jamee Decio,138,,46,92
+Marshall,CENTER 8,U.S. House,2,1,LBT,William Eric Henry,10,,7,3
+Marshall,CENTER 8,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,CENTER 8,State House,17,1,REP,Jack Jordan,224,,121,103
+Marshall,CENTER 8,State House,17,1,DEM,Mary E. Gibson,136,,47,89
+Marshall,CENTER 8,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,250,,129,121
+Marshall,CENTER 8,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,267,,133,134
+Marshall,CENTER 8,Circuit Court Clerk,,1,REP,Jenny S Bennitt,249,,134,418
+Marshall,CENTER 8,County Auditor,,1,REP,Angie Johnson Birchmeier,262,,132,130
+Marshall,CENTER 8,County Recorder,,1,REP,Steve Gorski,248,,126,122
+Marshall,CENTER 8,County Sheriff,,1,REP,Les McFarland,250,,129,121
+Marshall,CENTER 8,County Assessor,,1,REP,Peter A Paul,244,,128,116
+Marshall,CENTER 8,County Commissioner District 1,,1,REP,Stan Klotz,194,,114,80
+Marshall,CENTER 8,County Commissioner District 1,,1,DEM,Emanuel Reese,153,,51,102
+Marshall,CENTER 8,County Council Member District 4,,1,REP,Brandon Richie,251,,129,122
+Marshall,CENTER 8,Center Township Trustee,,1,REP,Amy L. Knapp,266,,136,130
+Marshall,CENTER 8,Center Township Board Member,,3,REP,Jim Baldwin,169,,96,73
+Marshall,CENTER 8,Center Township Board Member,,3,REP,Bruce Knapp,177,,94,83
+Marshall,CENTER 8,Center Township Board Member,,3,REP,Doug Kucera,173,,93,80
+Marshall,CENTER 8,Center Township Board Member,,3,DEM,Anna Corbett,138,,49,89
+Marshall,CENTER 8,Center Township Board Member,,3,DEM,Amanda L. Petrucelli,118,,43,75
+Marshall,CENTER 8,Center Township Board Member,,3,DEM,Megan Rogers,112,,40,72
+Marshall,CENTER 8,Plymouth SB District 1 Center Twp,,1,,Morris Riddle,253,,118,135
+Marshall,CENTER 8,Plymouth SB District 3 Plymouth,,1,,Robin Cupka,124,,66,58
+Marshall,CENTER 8,Plymouth SB District 3 Plymouth,,1,,Elizabeth Ginder Wray,156,,64,92
+Marshall,CENTER 8,Court of Appeals District 4-DeBoer,,1,,Yes,230,,111,119
+Marshall,CENTER 8,Court of Appeals District 4-DeBoer,,1,,No,56,,24,32
+Marshall,CENTER 8,Court of Appeals District 5-Felix,,1,,Yes,218,,106,112
+Marshall,CENTER 8,Court of Appeals District 5-Felix,,1,,No,64,,27,37
+Marshall,CENTER 8,in diana Tax Court-McAdam,,1,,Yes,219,,106,4113
+Marshall,CENTER 8,in diana Tax Court-McAdam,,1,,No,64,,29,35
+Marshall,GERMAN 1,Public Question-Right to Bail,,1,,Yes,283,,178,105
+Marshall,GERMAN 1,Public Question-Right to Bail,,1,,No,143,,82,61
+Marshall,GERMAN 1,Public Question-Judge Residence,,1,,Yes,255,,161,94
+Marshall,GERMAN 1,Public Question-Judge Residence,,1,,No,170,,98,72
+Marshall,GERMAN 1,Secretary of State,,1,REP,Max Engling,286,,185,101
+Marshall,GERMAN 1,Secretary of State,,1,DEM,Beau Bayh,144,,77,67
+Marshall,GERMAN 1,Secretary of State,,1,LBT,Lauri A. Shillings,4,,1,3
+Marshall,GERMAN 1,Secretary of State,,1,LIN,GREG BALLARD,20,,10,10
+Marshall,GERMAN 1,Secretary of State,,1,,Write-In,0,,0,0
+Marshall,GERMAN 1,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,331,,20,120
+Marshall,GERMAN 1,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,113,,58,55
+Marshall,GERMAN 1,State Comptroller Auditor of State,,1,LBT,John Schick,5,,3,2
+Marshall,GERMAN 1,Treasurer of State,,1,REP,Daniel Elliott,346,,223,123
+Marshall,GERMAN 1,Treasurer of State,,1,DEM,Coumba Kebe,105,,49,56
+Marshall,GERMAN 1,U.S. House,2,1,REP,Rudy Yakym,330,,215,115
+Marshall,GERMAN 1,U.S. House,2,1,DEM,Jamee Decio,117,,55,62
+Marshall,GERMAN 1,U.S. House,2,1,LBT,William Eric Henry,3,,1,2
+Marshall,GERMAN 1,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,GERMAN 1,State House,17,1,REP,Jack Jordan,329,,217,112
+Marshall,GERMAN 1,State House,17,1,DEM,Mary E. Gibson,119,,54,65
+Marshall,GERMAN 1,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,356,,228,128
+Marshall,GERMAN 1,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,355,,224,131
+Marshall,GERMAN 1,Circuit Court Clerk,,1,REP,Jenny S Bennitt,366,,234,132
+Marshall,GERMAN 1,County Auditor,,1,REP,Angie Johnson Birchmeier,356,,226,130
+Marshall,GERMAN 1,County Recorder,,1,REP,Steve Gorski,359,,229,130
+Marshall,GERMAN 1,County Sheriff,,1,REP,Les McFarland,353,,225,128
+Marshall,GERMAN 1,County Assessor,,1,REP,Peter A Paul,355,,227,128
+Marshall,GERMAN 1,County Commissioner District 1,,1,REP,Stan Klotz,297,,198,99
+Marshall,GERMAN 1,County Commissioner District 1,,1,DEM,Emanuel Reese,141,,69,72
+Marshall,GERMAN 1,County Council Member District 1,,1,REP,Will Patterson,326,,211,115
+Marshall,GERMAN 1,County Council Member District 1,,1,DEM,Neika Smessaert,124,,61,63
+Marshall,GERMAN 1,German Township Trustee,,1,REP,Phillip Meister,368,,234,134
+Marshall,GERMAN 1,German Township Board Member,,3,REP,Amy Castille,263,,171,92
+Marshall,GERMAN 1,German Township Board Member,,3,REP,Robert (Bob) Huff,293,,183,110
+Marshall,GERMAN 1,German Township Board Member,,3,REP,Jon Monhaut,254,,153,101
+Marshall,GERMAN 1,German Township Board Member,,3,DEM,Paul Irons,103,,51,52
+Marshall,GERMAN 1,Bremen Public SB District 1 In Town,,1,REP,Todd Allen Huff,355,,222,133
+Marshall,GERMAN 1,Bremen Public SB District 2 Out of Town,,1,,Todd Stuckman,322,,197,125
+Marshall,GERMAN 1,Lake of the Woods Sewer District,,2,NPA,Gordon Charles Guntner,124,,79,45
+Marshall,GERMAN 1,Lake of the Woods Sewer District,,2,NPA,Rollo M (Jay) Stoneburner,130,,73,57
+Marshall,GERMAN 1,Court of Appeals District 4-DeBoer,,1,,Yes,285,,184,101
+Marshall,GERMAN 1,Court of Appeals District 4-DeBoer,,1,,No,89,,46,43
+Marshall,GERMAN 1,Court of Appeals District 5-Felix,,1,,Yes,278,,181,97
+Marshall,GERMAN 1,Court of Appeals District 5-Felix,,1,,No,92,,49,43
+Marshall,GERMAN 1,in diana Tax Court-McAdam,,1,,Yes,283,,184,99
+Marshall,GERMAN 1,in diana Tax Court-McAdam,,1,,No,87,,46,41
+Marshall,GERMAN 2,Public Question-Right to Bail,,1,,Yes,234,,174,60
+Marshall,GERMAN 2,Public Question-Right to Bail,,1,,No,133,,96,37
+Marshall,GERMAN 2,Public Question-Judge Residence,,1,,Yes,225,,162,63
+Marshall,GERMAN 2,Public Question-Judge Residence,,1,,No,146,,109,37
+Marshall,GERMAN 2,Secretary of State,,1,REP,Max Engling,267,,211,56
+Marshall,GERMAN 2,Secretary of State,,1,DEM,Beau Bayh,109,,65,44
+Marshall,GERMAN 2,Secretary of State,,1,LBT,Lauri A. Shillings,6,,4,2
+Marshall,GERMAN 2,Secretary of State,,1,LIN,GREG BALLARD,8,,7,1
+Marshall,GERMAN 2,Secretary of State,,1,,Write-In,0,,0,0
+Marshall,GERMAN 2,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,269,,212,57
+Marshall,GERMAN 2,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,98,,60,38
+Marshall,GERMAN 2,State Comptroller Auditor of State,,1,LBT,John Schick,17,,15,2
+Marshall,GERMAN 2,Treasurer of State,,1,REP,Daniel Elliott,290,,227,63
+Marshall,GERMAN 2,Treasurer of State,,1,DEM,Coumba Kebe,93,,58,35
+Marshall,GERMAN 2,U.S. House,2,1,REP,Rudy Yakym,275,,213,62
+Marshall,GERMAN 2,U.S. House,2,1,DEM,Jamee Decio,98,,60,38
+Marshall,GERMAN 2,U.S. House,2,1,LBT,William Eric Henry,11,,10,1
+Marshall,GERMAN 2,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,GERMAN 2,State House,17,1,REP,Jack Jordan,297,,228,69
+Marshall,GERMAN 2,State House,17,1,DEM,Mary E. Gibson,85,,53,32
+Marshall,GERMAN 2,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,308,,243,65
+Marshall,GERMAN 2,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,306,,243,63
+Marshall,GERMAN 2,Circuit Court Clerk,,1,REP,Jenny S Bennitt,319,,250,69
+Marshall,GERMAN 2,County Auditor,,1,REP,Angie Johnson Birchmeier,306,,239,67
+Marshall,GERMAN 2,County Recorder,,1,REP,Steve Gorski,314,,245,69
+Marshall,GERMAN 2,County Sheriff,,1,REP,Les McFarland,309,,243,66
+Marshall,GERMAN 2,County Assessor,,1,REP,Peter A Paul,306,,244,65
+Marshall,GERMAN 2,County Commissioner District 1,,1,REP,Stan Klotz,270,,210,60
+Marshall,GERMAN 2,County Commissioner District 1,,1,DEM,Emanuel Reese,101,,65,36
+Marshall,GERMAN 2,County Council Member District 1,,1,,(R) Will Patterson,288,,226,62
+Marshall,GERMAN 2,County Council Member District 1,,1,DEM,Neika Smessaert,90,,58,32
+Marshall,GERMAN 2,German Township Trustee,,1,REP,Phillip Meister,323,,251,72
+Marshall,GERMAN 2,German Township Board Member,,3,REP,Amy Castille,201,,153,51
+Marshall,GERMAN 2,German Township Board Member,,3,REP,Robert (Bob) Huff,261,,198,63
+Marshall,GERMAN 2,German Township Board Member,,3,REP,Jon Monhaut,216,,165,51
+Marshall,GERMAN 2,German Township Board Member,,3,DEM,Paul Irons,79,,48,31
+Marshall,GERMAN 2,Bremen Public SB District 1 In Town,,1,REP,Todd Allen Huff,319,,245,74
+Marshall,GERMAN 2,Bremen Public SB District 2 Out of Town,,1,,Todd Stuckman,257,,195,62
+Marshall,GERMAN 2,Court of Appeals District 4-DeBoer,,1,,Yes,237,,177,60
+Marshall,GERMAN 2,Court of Appeals District 4-DeBoer,,1,,No,68,,49,19
+Marshall,GERMAN 2,Court of Appeals District 5-Felix,,1,,Yes,228,,171,57
+Marshall,GERMAN 2,Court of Appeals District 5-Felix,,1,,No,70,,52,18
+Marshall,GERMAN 2,in diana Tax Court-McAdam,,1,,Yes,225,,169,56
+Marshall,GERMAN 2,in diana Tax Court-McAdam,,1,,No,73,,56,17
+Marshall,GERMAN 3,Public Question-Right to Bail,,1,,Yes,170,,115,55
+Marshall,GERMAN 3,Public Question-Right to Bail,,1,,No,87,,62,25
+Marshall,GERMAN 3,Public Question-Judge Residence,,1,,Yes,162,,111,51
+Marshall,GERMAN 3,Public Question-Judge Residence,,1,,No,94,,66,28
+Marshall,GERMAN 3,Secretary of State,,1,REP,Max Engling,154,,102,52
+Marshall,GERMAN 3,Secretary of State,,1,DEM,Beau Bayh,107,,71,36
+Marshall,GERMAN 3,Secretary of State,,1,LBT,Lauri A. Shillings,1,,0,1
+Marshall,GERMAN 3,Secretary of State,,1,LIN,GREG BALLARD,10,,9,1
+Marshall,GERMAN 3,Secretary of State,,1,,Write-In,0,,0,0
+Marshall,GERMAN 3,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,166,,1,55
+Marshall,GERMAN 3,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,100,,67,33
+Marshall,GERMAN 3,State Comptroller Auditor of State,,1,LBT,John Schick,4,,2,2
+Marshall,GERMAN 3,Treasurer of State,,1,REP,Daniel Elliott,176,,118,58
+Marshall,GERMAN 3,Treasurer of State,,1,DEM,Coumba Kebe,93,,62,31
+Marshall,GERMAN 3,U.S. House,2,1,REP,Rudy Yakym,158,,108,50
+Marshall,GERMAN 3,U.S. House,2,1,DEM,Jamee Decio,105,,66,39
+Marshall,GERMAN 3,U.S. House,2,1,LBT,William Eric Henry,3,,3,0
+Marshall,GERMAN 3,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,GERMAN 3,State House,17,1,REP,Jack Jordan,177,,119,58
+Marshall,GERMAN 3,State House,17,1,DEM,Mary E. Gibson,92,,61,31
+Marshall,GERMAN 3,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,190,,126,64
+Marshall,GERMAN 3,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,190,,126,64
+Marshall,GERMAN 3,Circuit Court Clerk,,1,REP,Jenny S Bennitt,196,,126,70
+Marshall,GERMAN 3,County Auditor,,1,REP,Angie Johnson Birchmeier,191,,126,65
+Marshall,GERMAN 3,County Recorder,,1,REP,Steve Gorski,191,,126,65
+Marshall,GERMAN 3,County Sheriff,,1,REP,Les McFarland,191,,125,66
+Marshall,GERMAN 3,County Assessor,,1,REP,Peter A Paul,187,,125,62
+Marshall,GERMAN 3,County Commissioner District 1,,1,REP,Stan Klotz,154,,100,54
+Marshall,GERMAN 3,County Commissioner District 1,,1,DEM,Emanuel Reese,109,,77,32
+Marshall,GERMAN 3,County Council Member District 1,,1,REP,Will Patterson,167,,113,54
+Marshall,GERMAN 3,County Council Member District 1,,1,DEM,Neika Smessaert,91,,63,28
+Marshall,GERMAN 3,German Township Trustee,,1,REP,Phillip Meister,198,,130,68
+Marshall,GERMAN 3,German Township Board Member,,3,REP,Amy Castille,123,,79,44
+Marshall,GERMAN 3,German Township Board Member,,3,REP,Robert (Bob) Huff,155,,99,56
+Marshall,GERMAN 3,German Township Board Member,,3,REP,Jon Monhaut,146,,95,51
+Marshall,GERMAN 3,German Township Board Member,,3,DEM,Paul Irons,83,,55,28
+Marshall,GERMAN 3,Bremen Public SB District 1 In Town,,1,REP,Todd Allen Huff,206,,135,71
+Marshall,GERMAN 3,Bremen Public SB District 2 Out of Town,,1,,Todd Stuckman,184,,120,64
+Marshall,GERMAN 3,Court of Appeals District 4-DeBoer,,1,,Yes,171,,117,54
+Marshall,GERMAN 3,Court of Appeals District 4-DeBoer,,1,,No,37,,28,9
+Marshall,GERMAN 3,Court of Appeals District 5-Felix,,1,,Yes,164,,112,52
+Marshall,GERMAN 3,Court of Appeals District 5-Felix,,1,,No,44,,30,14
+Marshall,GERMAN 3,in diana Tax Court-McAdam,,1,,Yes,160,,108,52
+Marshall,GERMAN 3,in diana Tax Court-McAdam,,1,,No,46,,32,14
+Marshall,GERMAN 4,Public Question-Right to Bail,,1,,Yes,172,,108,64
+Marshall,GERMAN 4,Public Question-Right to Bail,,1,,No,107,,70,37
+Marshall,GERMAN 4,Public Question-Judge Residence,,1,,Yes,175,,113,62
+Marshall,GERMAN 4,Public Question-Judge Residence,,1,,No,109,,69,40
+Marshall,GERMAN 4,Secretary of State,,1,REP,Max Engling,145,,93,52
+Marshall,GERMAN 4,Secretary of State,,1,DEM,Beau Bayh,145,,91,54
+Marshall,GERMAN 4,Secretary of State,,1,LBT,Lauri A. Shillings,4,,4,0
+Marshall,GERMAN 4,Secretary of State,,1,LIN,GREG BALLARD,7,,4,3
+Marshall,GERMAN 4,Secretary of State,,1,,Write-In,0,,,
+Marshall,GERMAN 4,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,159,,101,58
+Marshall,GERMAN 4,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,139,,89,50
+Marshall,GERMAN 4,State Comptroller Auditor of State,,1,LBT,John Schick,4,,2,2
+Marshall,GERMAN 4,Treasurer of State,,1,REP,Daniel Elliott,170,,109,61
+Marshall,GERMAN 4,Treasurer of State,,1,DEM,Coumba Kebe,130,,81,49
+Marshall,GERMAN 4,U.S. House,2,1,REP,Rudy Yakym,155,,97,58
+Marshall,GERMAN 4,U.S. House,2,1,DEM,Jamee Decio,139,,90,49
+Marshall,GERMAN 4,U.S. House,2,1,LBT,William Eric Henry,7,,4,3
+Marshall,GERMAN 4,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,GERMAN 4,State House,17,1,REP,Jack Jordan,167,,104,63
+Marshall,GERMAN 4,State House,17,1,DEM,Mary E. Gibson,138,,90,48
+Marshall,GERMAN 4,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,197,,124,73
+Marshall,GERMAN 4,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,203,,129,74
+Marshall,GERMAN 4,Circuit Court Clerk,,1,REP,Jenny S Bennitt,203,,128,75
+Marshall,GERMAN 4,County Auditor,,1,REP,Angie Johnson Birchmeier,201,,128,73
+Marshall,GERMAN 4,County Recorder,,1,REP,Steve Gorski,201,,127,74
+Marshall,GERMAN 4,County Sheriff,,1,REP,Les McFarland,197,,123,74
+Marshall,GERMAN 4,County Assessor,,1,REP,Peter A Paul,198,,124,74
+Marshall,GERMAN 4,County Commissioner District 1,,1,REP,Stan Klotz,149,,90,59
+Marshall,GERMAN 4,County Commissioner District 1,,1,DEM,Emanuel Reese,152,,100,52
+Marshall,GERMAN 4,County Council Member District 1,,1,REP,Will Patterson,167,,105,62
+Marshall,GERMAN 4,County Council Member District 1,,1,DEM,Neika Smessaert,133,,86,47
+Marshall,GERMAN 4,German Township Trustee,,1,REP,Phillip Meister,211,,133,78
+Marshall,GERMAN 4,German Township Board Member,,3,REP,Amy Castille,131,,76,55
+Marshall,GERMAN 4,German Township Board Member,,3,REP,Robert (Bob) Huff,151,,90,61
+Marshall,GERMAN 4,German Township Board Member,,3,REP,Jon Monhaut,133,,79,54
+Marshall,GERMAN 4,German Township Board Member,,3,DEM,Paul Irons,111,,71,40
+Marshall,GERMAN 4,Bremen Public SB District 1 In Town,,1,REP,Todd Allen Huff,217,,142,75
+Marshall,GERMAN 4,Bremen Public SB District 2 Out of Town,,1,,Todd Stuckman,192,,126,66
+Marshall,GERMAN 4,Court of Appeals District 4-DeBoer,,1,,Yes,172,,110,62
+Marshall,GERMAN 4,Court of Appeals District 4-DeBoer,,1,,No,50,,37,16
+Marshall,GERMAN 4,Court of Appeals District 5-Felix,,1,,Yes,168,,108,60
+Marshall,GERMAN 4,Court of Appeals District 5-Felix,,1,,No,47,,36,11
+Marshall,GERMAN 4,in diana Tax Court-McAdam,,1,,Yes,168,,107,61
+Marshall,GERMAN 4,in diana Tax Court-McAdam,,1,,No,48,,38,10
+Marshall,GERMAN 5,Public Question-Right to Bail,,1,,Yes,246,,174,72
+Marshall,GERMAN 5,Public Question-Right to Bail,,1,,No,148,,95,53
+Marshall,GERMAN 5,Public Question-Judge Residence,,1,,Yes,241,,169,72
+Marshall,GERMAN 5,Public Question-Judge Residence,,1,,No,156,,102,54
+Marshall,GERMAN 5,Secretary of State,,1,REP,Max Engling,228,,162,66
+Marshall,GERMAN 5,Secretary of State,,1,DEM,Beau Bayh,163,,100,63
+Marshall,GERMAN 5,Secretary of State,,1,LBT,Lauri A. Shillings,13,,13,0
+Marshall,GERMAN 5,Secretary of State,,1,LIN,GREG BALLARD,13,,7,6
+Marshall,GERMAN 5,Secretary of State,,1,,Write-In,0,,0,0
+Marshall,GERMAN 5,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,251,,178,73
+Marshall,GERMAN 5,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,156,,98,58
+Marshall,GERMAN 5,State Comptroller Auditor of State,,1,LBT,John Schick,6,,5,1
+Marshall,GERMAN 5,Treasurer of State,,1,REP,Daniel Elliott,256,,179,77
+Marshall,GERMAN 5,Treasurer of State,,1,DEM,Coumba Kebe,154,,98,56
+Marshall,GERMAN 5,U.S. House,2,1,REP,Rudy Yakym,244,,169,75
+Marshall,GERMAN 5,U.S. House,2,1,DEM,Jamee Decio,158,,99,59
+Marshall,GERMAN 5,U.S. House,2,1,LBT,William Eric Henry,15,,14,4
+Marshall,GERMAN 5,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,GERMAN 5,State House,17,1,REP,Jack Jordan,261,,182,79
+Marshall,GERMAN 5,State House,17,1,DEM,Mary E. Gibson,153,,99,54
+Marshall,GERMAN 5,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,296,,211,85
+Marshall,GERMAN 5,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,295,,210,85
+Marshall,GERMAN 5,Circuit Court Clerk,,1,REP,Jenny S Bennitt,305,,216,89
+Marshall,GERMAN 5,County Auditor,,1,REP,Angie Johnson Birchmeier,298,,212,86
+Marshall,GERMAN 5,County Recorder,,1,REP,Steve Gorski,296,,210,86
+Marshall,GERMAN 5,County Sheriff,,1,REP,Les McFarland,299,,211,88
+Marshall,GERMAN 5,County Assessor,,1,REP,Peter A Paul,287,,205,82
+Marshall,GERMAN 5,County Commissioner District 1,,1,REP,Stan Klotz,241,,168,73
+Marshall,GERMAN 5,County Commissioner District 1,,1,DEM,Emanuel Reese,160,,104,56
+Marshall,GERMAN 5,County Council Member District 1,,1,REP,Will Patterson,255,,181,74
+Marshall,GERMAN 5,County Council Member District 1,,1,DEM,Neika Smessaert,158,,98,60
+Marshall,GERMAN 5,German Township Trustee,,1,REP,Phillip Meister,304,,217,87
+Marshall,GERMAN 5,German Township Board Member,,3,REP,Amy Castille,198,,140,58
+Marshall,GERMAN 5,German Township Board Member,,3,REP,Robert (Bob) Huff,223,,151,72
+Marshall,GERMAN 5,German Township Board Member,,3,REP,Jon Monhaut,200,,140,60
+Marshall,GERMAN 5,German Township Board Member,,3,DEM,Paul Irons,139,,87,52
+Marshall,GERMAN 5,Bremen Public SB District 1 In Town,,1,REP,Todd Allen Huff,316,,222,94
+Marshall,GERMAN 5,Bremen Public SB District 2 Out of Town,,1,,Todd Stuckman,279,,197,82
+Marshall,GERMAN 5,Court of Appeals District 4-DeBoer,,1,,Yes,255,,184,71
+Marshall,GERMAN 5,Court of Appeals District 4-DeBoer,,1,,No,78,,50,28
+Marshall,GERMAN 5,Court of Appeals District 5-Felix,,1,,Yes,259,,185,74
+Marshall,GERMAN 5,Court of Appeals District 5-Felix,,1,,No,72,,45,27
+Marshall,GERMAN 5,in diana Tax Court-McAdam,,1,,Yes,258,,184,74
+Marshall,GERMAN 5,in diana Tax Court-McAdam,,1,,No,73,,47,26
+Marshall,GREEN,Public Question-Right to Bail,,1,,Yes,144,,114,30
+Marshall,GREEN,Public Question-Right to Bail,,1,,No,103,,72,31
+Marshall,GREEN,Public Question-Judge Residence,,1,,Yes,165,,133,32
+Marshall,GREEN,Public Question-Judge Residence,,1,,No,90,,60,30
+Marshall,GREEN,Secretary of State,,1,REP,Max Engling,155,,122,33
+Marshall,GREEN,Secretary of State,,1,DEM,Beau Bayh,90,,58,32
+Marshall,GREEN,Secretary of State,,1,LBT,Lauri A. Shillings,2,,1,4
+Marshall,GREEN,Secretary of State,,1,LIN,GREG BALLARD,11,,11,0
+Marshall,GREEN,Secretary of State,,1,,Write-In,0,,0,0
+Marshall,GREEN,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,170,,137,33
+Marshall,GREEN,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,76,,46,30
+Marshall,GREEN,State Comptroller Auditor of State,,1,LBT,John Schick,10,,7,3
+Marshall,GREEN,Treasurer of State,,1,REP,Daniel Elliott,187,,149,38
+Marshall,GREEN,Treasurer of State,,1,DEM,Coumba Kebe,65,,38,27
+Marshall,GREEN,U.S. House,2,1,REP,Rudy Yakym,166,,133,33
+Marshall,GREEN,U.S. House,2,1,DEM,Jamee Decio,78,,49,29
+Marshall,GREEN,U.S. House,2,1,LBT,William Eric Henry,13,,8,5
+Marshall,GREEN,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,GREEN,State House,17,1,REP,Jack Jordan,180,,143,37
+Marshall,GREEN,State House,17,1,DEM,Mary E. Gibson,76,,47,29
+Marshall,GREEN,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,208,,163,45
+Marshall,GREEN,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,206,,161,45
+Marshall,GREEN,Circuit Court Clerk,,1,REP,Jenny S Bennitt,200,,157,43
+Marshall,GREEN,County Auditor,,1,REP,Angie Johnson Birchmeier,205,,162,43
+Marshall,GREEN,County Recorder,,1,REP,Steve Gorski,206,,159,47
+Marshall,GREEN,County Sheriff,,1,REP,Les McFarland,203,,156,47
+Marshall,GREEN,County Assessor,,1,REP,Peter A Paul,209,,164,45
+Marshall,GREEN,County Commissioner District 1,,1,,(R) Stan Klotz,177,,138,39
+Marshall,GREEN,County Commissioner District 1,,1,DEM,Emanuel Reese,73,,45,28
+Marshall,GREEN,County Council Member District 2,,1,REP,Deborah Johnson,212,,166,46
+Marshall,GREEN,Green Township Trustee,,1,,No Candidate Filed,0,,0,0
+Marshall,GREEN,Green Township Board Member,,1,REP,Jacob A. Mechling,184,,152,32
+Marshall,GREEN,Argos Town Council Member,,2,REP,George Null,11,,8,3
+Marshall,GREEN,Argos Town Council Member,,2,REP,Erica Partin,7,,5,2
+Marshall,GREEN,Argos B District 1 Town-Walnut Two,,1,REP,Karra Duff,183,,144,39
+Marshall,GREEN,Argos SB District 2 At Large,,4,,Jeremy A Umbaugh,172,,136,36
+Marshall,GREEN,Argos SB District 3 At Large,,1,,Christopher W O'Dell,178,,140,38
+Marshall,GREEN,Court of Appeals District 4-DeBoer,,1,,Yes,159,,125,34
+Marshall,GREEN,Court of Appeals District 4-DeBoer,,1,,No,57,,42,15
+Marshall,GREEN,Court of Appeals District 5-Felix,,1,,Yes,156,,124,32
+Marshall,GREEN,Court of Appeals District 5-Felix,,1,,No,59,,43,16
+Marshall,GREEN,in diana Tax Court-McAdam,,1,,Yes,153,,122,31
+Marshall,GREEN,in diana Tax Court-McAdam,,1,,No,61,,44,17
+Marshall,NORTH 1,Public Question-Right to Bail,,1,,Yes,224,,152,72
+Marshall,NORTH 1,Public Question-Right to Bail,,1,,No,138,,95,43
+Marshall,NORTH 1,Public Question-Judge Residence,,1,,Yes,237,,161,76
+Marshall,NORTH 1,Public Question-Judge Residence,,1,,No,140,,96,44
+Marshall,NORTH 1,Secretary of State,,1,REP,Max Engling,244,,180,64
+Marshall,NORTH 1,Secretary of State,,1,DEM,Beau Bayh,134,,80,54
+Marshall,NORTH 1,Secretary of State,,1,LBT,Lauri A. Shillings,9,,5,4
+Marshall,NORTH 1,Secretary of State,,1,LIN,GREG BALLARD,6,,3,3
+Marshall,NORTH 1,Secretary of State,,1,,Write-In,0,,0,0
+Marshall,NORTH 1,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,246,,177,69
+Marshall,NORTH 1,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,133,,79,54
+Marshall,NORTH 1,State Comptroller Auditor of State,,1,LBT,John Schick,8,,5,3
+Marshall,NORTH 1,Treasurer of State,,1,REP,Daniel Elliott,255,,183,72
+Marshall,NORTH 1,Treasurer of State,,1,DEM,Coumba Kebe,126,,76,50
+Marshall,NORTH 1,U.S. House,2,1,REP,Rudy Yakym,240,,176,64
+Marshall,NORTH 1,U.S. House,2,1,DEM,Jamee Decio,138,,79,59
+Marshall,NORTH 1,U.S. House,2,1,LBT,William Eric Henry,6,,4,2
+Marshall,NORTH 1,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,NORTH 1,State House,07,1,REP,Jake Teshka,252,,181,71
+Marshall,NORTH 1,State House,07,1,DEM,Oliver Davis,131,,79,52
+Marshall,NORTH 1,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,291,,208,83
+Marshall,NORTH 1,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,297,,212,85
+Marshall,NORTH 1,Circuit Court Clerk,,1,REP,Jenny S Bennitt,288,,204,84
+Marshall,NORTH 1,County Auditor,,1,REP,Angie Johnson Birchmeier,290,,208,82
+Marshall,NORTH 1,County Recorder,,1,REP,Steve Gorski,288,,208,80
+Marshall,NORTH 1,County Sheriff,,1,REP,Les McFarland,295,,209,86
+Marshall,NORTH 1,County Assessor,,1,REP,Peter A Paul,288,,208,80
+Marshall,NORTH 1,County Commissioner District 1,,1,REP,Stan Klotz,244,,180,64
+Marshall,NORTH 1,County Commissioner District 1,,1,DEM,Emanuel Reese,140,,83,57
+Marshall,NORTH 1,County Council Member District 3,,1,REP,Nicole Cox,243,,176,67
+Marshall,NORTH 1,County Council Member District 3,,1,DEM,Jessica O'Blenis,139,,82,57
+Marshall,NORTH 1,North Township Trustee,,1,REP,Thomas Youdbulis,230,,167,63
+Marshall,NORTH 1,North Township Trustee,,1,DEM,Douglas Baney,117,,70,47
+Marshall,NORTH 1,North Township Trustee,,1,LBT,Sarah Klingerman,35,,22,13
+Marshall,NORTH 1,North Township Board Member,,3,REP,Andrew P. Hostetler,232,,166,66
+Marshall,NORTH 1,North Township Board Member,,3,REP,Stan Murphy,177,,130,47
+Marshall,NORTH 1,North Township Board Member,,3,REP,Scott N Read,167,,417,50
+Marshall,NORTH 1,North Township Board Member,,3,DEM,Stephen J. Barber,101,,61,40
+Marshall,NORTH 1,North Township Board Member,,3,DEM,Judy Fisher,117,,69,48
+Marshall,NORTH 1,Laville SB North Twp,,1,,Thomas R. Strang,292,,206,86
+Marshall,NORTH 1,Laville SB Union Twp,,1,,Arden Balmer,139,,97,42
+Marshall,NORTH 1,Laville SB Union Twp,,1,,Bradley Sherman,175,,126,49
+Marshall,NORTH 1,Court of Appeals District 4-DeBoer,,1,,Yes,237,,160,77
+Marshall,NORTH 1,Court of Appeals District 4-DeBoer,,1,,No,73,,48,25
+Marshall,NORTH 1,Court of Appeals District 5-Felix,,1,,Yes,230,,154,76
+Marshall,NORTH 1,Court of Appeals District 5-Felix,,1,,No,77,,52,25
+Marshall,NORTH 1,in diana Tax Court-McAdam,,1,,Yes,230,,155,75
+Marshall,NORTH 1,in diana Tax Court-McAdam,,1,,No,82,,56,26
+Marshall,NORTH 2,Public Question-Right to Bail,,1,,Yes,182,,115,67
+Marshall,NORTH 2,Public Question-Right to Bail,,1,,No,120,,79,41
+Marshall,NORTH 2,Public Question-Judge Residence,,1,,Yes,191,,123,68
+Marshall,NORTH 2,Public Question-Judge Residence,,1,,No,120,,79,41
+Marshall,NORTH 2,Secretary of State,,1,REP,Max Engling,204,,137,67
+Marshall,NORTH 2,Secretary of State,,1,DEM,Beau Bayh,114,,67,47
+Marshall,NORTH 2,Secretary of State,,1,LBT,Lauri A. Shillings,4,,4,0
+Marshall,NORTH 2,Secretary of State,,1,LIN,GREG BALLARD,5,,4,1
+Marshall,NORTH 2,Secretary of State,,1,,Write-In,1,,4,0
+Marshall,NORTH 2,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,217,,149,68
+Marshall,NORTH 2,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,97,,56,41
+Marshall,NORTH 2,State Comptroller Auditor of State,,1,LBT,John Schick,7,,6,1
+Marshall,NORTH 2,Treasurer of State,,1,REP,Daniel Elliott,225,,153,72
+Marshall,NORTH 2,Treasurer of State,,1,DEM,Coumba Kebe,95,,57,38
+Marshall,NORTH 2,U.S. House,2,1,REP,Rudy Yakym,216,,145,71
+Marshall,NORTH 2,U.S. House,2,1,DEM,Jamee Decio,95,,55,40
+Marshall,NORTH 2,U.S. House,2,1,LBT,William Eric Henry,13,,12,1
+Marshall,NORTH 2,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,NORTH 2,State House,17,1,REP,Jack Jordan,223,,155,68
+Marshall,NORTH 2,State House,17,1,DEM,Mary E. Gibson,94,,53,41
+Marshall,NORTH 2,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,245,,166,79
+Marshall,NORTH 2,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,250,,170,80
+Marshall,NORTH 2,Circuit Court Clerk,,1,REP,Jenny S Bennitt,246,,170,76
+Marshall,NORTH 2,County Auditor,,1,REP,Angie Johnson Birchmeier,248,,167,81
+Marshall,NORTH 2,County Recorder,,1,REP,Steve Gorski,247,,167,80
+Marshall,NORTH 2,County Sheriff,,1,REP,Les McFarland,239,,161,78
+Marshall,NORTH 2,County Assessor,,1,REP,Peter A Paul,244,,166,78
+Marshall,NORTH 2,County Commissioner District 1,,1,REP,Stan Klotz,215,,147,68
+Marshall,NORTH 2,County Commissioner District 1,,1,DEM,Emanuel Reese,102,,59,43
+Marshall,NORTH 2,County Council Member District 3,,1,REP,Nicole Cox,232,,159,73
+Marshall,NORTH 2,County Council Member District 3,,1,DEM,Jessica O'Blenis,90,,53,37
+Marshall,NORTH 2,North Township Trustee,,1,REP,Thomas Youdbulis,210,,144,66
+Marshall,NORTH 2,North Township Trustee,,1,DEM,Douglas Baney,85,,51,34
+Marshall,NORTH 2,North Township Trustee,,1,IND,Sarah Klingerman,27,,16,11
+Marshall,NORTH 2,North Township Board Member,,3,REP,Andrew P. Hostetler,191,,134,57
+Marshall,NORTH 2,North Township Board Member,,3,REP,Stan Murphy,177,,121,56
+Marshall,NORTH 2,North Township Board Member,,3,REP,Scott N Read,170,,114,56
+Marshall,NORTH 2,North Township Board Member,,3,DEM,Stephen. J. Barber,71,,37,37
+Marshall,NORTH 2,North Township Board Member,,3,DEM,Judy Fisher,70,,40,30
+Marshall,NORTH 2,Laville SB North Twp,,1,,Thomas R. Strang,239,,164,75
+Marshall,NORTH 2,Laville SB Union Twp,,1,,Arden Balmer,131,,89,42
+Marshall,NORTH 2,Laville SB Union Twp,,1,,Bradley Sherman,104,,71,33
+Marshall,NORTH 2,Lake of the Woods Sewer District,,2,NPA,Gordon Charies Guntner,47,,23,24
+Marshall,NORTH 2,Lake of the Woods Sewer District,,2,NPA,Rollo M (Jay) Stoneburner,45,,23,22
+Marshall,NORTH 2,Court of Appeals District 4-DeBoer,,1,,Yes,202,,130,72
+Marshall,NORTH 2,Court of Appeals District 4-DeBoer,,1,,No,56,,41,15
+Marshall,NORTH 2,Court of Appeals District 5-Felix,,1,,Yes,198,,124,74
+Marshall,NORTH 2,Court of Appeals District 5-Felix,,1,,No,58,,45,13
+Marshall,NORTH 2,in diana Tax Court-McAdam,,1,,Yes,198,,124,77
+Marshall,NORTH 2,in diana Tax Court-McAdam,,1,,No,57,,44,13
+Marshall,NORTH 3,Public Question-Right to Bail,,1,,Yes,182,,106,76
+Marshall,NORTH 3,Public Question-Right to Bail,,1,,No,108,,67,11
+Marshall,NORTH 3,Public Question-Judge Residence,,1,,Yes,181,,108,73
+Marshall,NORTH 3,Public Question-Judge Residence,,1,,No,114,,71,43
+Marshall,NORTH 3,Secretary of State,,1,REP,Max Engling,188,,122,66
+Marshall,NORTH 3,Secretary of State,,1,DEM,Beau Bayh,98,,47,51
+Marshall,NORTH 3,Secretary of State,,1,LBT,Lauri A. Shillings,8,,6,2
+Marshall,NORTH 3,Secretary of State,,1,LIN,GREG BALLARD,9,,8,1
+Marshall,NORTH 3,Secretary of State,,1,,Write-In,0,,0,0
+Marshall,NORTH 3,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,199,,130,69
+Marshall,NORTH 3,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,91,,45,46
+Marshall,NORTH 3,State Comptroller Auditor of State,,1,LBT,John Schick,12,,9,3
+Marshall,NORTH 3,Treasurer of State,,1,REP,Daniel Elliott,211,,138,73
+Marshall,NORTH 3,Treasurer of State,,1,DEM,Coumba Kebe,90,,45,45
+Marshall,NORTH 3,U.S. House,2,1,REP,Rudy Yakym,201,,130,71
+Marshall,NORTH 3,U.S. House,2,1,DEM,Jamee Decio,92,,44,48
+Marshall,NORTH 3,U.S. House,2,1,LBT,William Eric Henry,12,,10,2
+Marshall,NORTH 3,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,NORTH 3,State House,17,1,REP,Jack Jordan,210,,137,73
+Marshall,NORTH 3,State House,17,1,DEM,Mary E. Gibson,95,,47,48
+Marshall,NORTH 3,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,223,,145,78
+Marshall,NORTH 3,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,228,,147,81
+Marshall,NORTH 3,Circuit Court Clerk,,1,REP,Jenny S Bennitt,221,,141,80
+Marshall,NORTH 3,County Auditor,,1,REP,Angie Johnson Birchmeier,227,,143,84
+Marshall,NORTH 3,County Recorder,,1,REP,Steve Gorski,229,,149,80
+Marshall,NORTH 3,County Sheriff,,1,REP,Les McFarland,227,,144,83
+Marshall,NORTH 3,County Assessor,,1,REP,Peter A Paul,224,,145,79
+Marshall,NORTH 3,County Commissioner District 1,,1,REP,Stan Klotz,204,,133,71
+Marshall,NORTH 3,County Commissioner District 1,,1,DEM,Emanuel Reese,99,,50,49
+Marshall,NORTH 3,County Council Member District 3,,1,REP,Nicole Cox,204,,132,72
+Marshall,NORTH 3,County Council Member District 3,,1,DEM,Jessica O'Blenis,96,,50,46
+Marshall,NORTH 3,North Township Trustee,,1,REP,Thomas Youdbulis,198,,124,74
+Marshall,NORTH 3,North Township Trustee,,1,DEM,Douglas Baney,80,,41,39
+Marshall,NORTH 3,North Township Trustee,,1,IND,Sarah Klingerman,25,,20,5
+Marshall,NORTH 3,North Township Board Member,,3,REP,Andrew P. Hostetler,178,,117,61
+Marshall,NORTH 3,North Township Board Member,,3,REP,Stan Murphy,155,,102,53
+Marshall,NORTH 3,North Township Board Member,,3,REP,Scott N Read,137,,86,51
+Marshall,NORTH 3,North Township Board Member,,3,DEM,Stephen. J. Barber,76,,45,31
+Marshall,NORTH 3,North Township Board Member,,3,DEM,Judy Fisher,75,,39,36
+Marshall,NORTH 3,Laville SB North Twp,,1,,Thomas R. Strang,227,,146,81
+Marshall,NORTH 3,Laville SB Union Twp,,1,,Arden Balmer,111,,66,45
+Marshall,NORTH 3,Laville SB Union Twp,,1,,Bradley Sherman,127,,80,47
+Marshall,NORTH 3,Court of Appeals District 4-DeBoer,,1,,Yes,155,,90,65
+Marshall,NORTH 3,Court of Appeals District 4-DeBoer,,1,,No,85,,60,25
+Marshall,NORTH 3,Court of Appeals District 5-Felix,,1,,Yes,147,,86,91
+Marshall,NORTH 3,Court of Appeals District 5-Felix,,1,,No,89,,63,26
+Marshall,NORTH 3,in diana Tax Court-McAdam,,1,,Yes,156,,94,62
+Marshall,NORTH 3,in diana Tax Court-McAdam,,1,,No,87,,57,30
+Marshall,POLK 1,Public Question-Right to Bail,,1,,Yes,217,,155,62
+Marshall,POLK 1,Public Question-Right to Bail,,1,,No,142,,100,42
+Marshall,POLK 1,Public Question-Judge Residence,,1,,Yes,228,,160,68
+Marshall,POLK 1,Public Question-Judge Residence,,1,,No,135,,98,37
+Marshall,POLK 1,Secretary of State,,1,REP,Max Engling,224,,186,38
+Marshall,POLK 1,Secretary of State,,1,DEM,Beau Bayh,132,,66,66
+Marshall,POLK 1,Secretary of State,,1,LBT,Lauri A. Shillings,12,,14,1
+Marshall,POLK 1,Secretary of State,,1,LIN,GREG BALLARD,9,,9,0
+Marshall,POLK 1,Secretary of State,,1,,Write-In,0,,0,0
+Marshall,POLK 1,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,228,,190,38
+Marshall,POLK 1,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,123,,62,61
+Marshall,POLK 1,State Comptroller Auditor of State,,1,LBT,John Schick,16,,14,2
+Marshall,POLK 1,Treasurer of State,,1,REP,Daniel Elliott,254,,207,47
+Marshall,POLK 1,Treasurer of State,,1,DEM,Coumba Kebe,112,,58,54
+Marshall,POLK 1,U.S. House,2,1,REP,Rudy Yakym,237,,197,40
+Marshall,POLK 1,U.S. House,2,1,DEM,Jamee Decio,122,,61,61
+Marshall,POLK 1,U.S. House,2,1,LBT,William Eric Henry,13,,10,3
+Marshall,POLK 1,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,POLK 1,State House,17,1,REP,Jack Jordan,245,,203,42
+Marshall,POLK 1,State House,17,1,DEM,Mary E. Gibson,122,,61,61
+Marshall,POLK 1,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,261,,209,52
+Marshall,POLK 1,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,276,,220,56
+Marshall,POLK 1,Circuit Court Clerk,,1,REP,Jenny S Bennitt,262,,210,52
+Marshall,POLK 1,County Auditor,,1,REP,Angie Johnson Birchmeier,272,,216,56
+Marshall,POLK 1,County Recorder,,1,REP,Steve Gorski,267,,212,55
+Marshall,POLK 1,County Sheriff,,1,REP,Les McFarland,265,,212,53
+Marshall,POLK 1,County Assessor,,1,REP,Peter A Paul,269,,214,55
+Marshall,POLK 1,County Commissioner District 1,,1,REP,Stan Klotz,247,,204,43
+Marshall,POLK 1,County Commissioner District 1,,1,DEM,Emanuel Reese,118,,60,58
+Marshall,POLK 1,County Council Member District 3,,1,REP,Nicole Cox,240,,197,43
+Marshall,POLK 1,County Council Member District 3,,1,DEM,Jessica O'Blenis,124,,64,60
+Marshall,POLK 1,Polk Township Trustee,,1,REP,Tim Kazanecki,277,,223,54
+Marshall,POLK 1,Polk Township Board Member,,3,REP,Jeff Gustafson,201,,154,47
+Marshall,POLK 1,Polk Township Board Member,,3,REP,Jerry Moore,165,,127,38
+Marshall,POLK 1,Polk Township Board Member,,3,REP,Michael C Norris,161,,124,37
+Marshall,POLK 1,John Glenn SB Liberty Twp,,4,,Christine L. Carson,216,,159,57
+Marshall,POLK 1,John-Glenn B Lincoln Twp,,1,,Dennis Leon Metz Jr.,111,,87,24
+Marshall,POLK 1,John-Glenn B Lincoln Twp,,1,,Carissa Smith,143,,96,47
+Marshall,POLK 1,John Glenn SB Polk Twp,,1,,Todd A. McGaughey,268,,198,70
+Marshall,POLK 1,Court of Appeals District 4-DeBoer,,1,,Yes,213,,150,63
+Marshall,POLK 1,Court of Appeals District 4-DeBoer,,1,,No,79,,56,23
+Marshall,POLK 1,Court of Appeals District 5-Felix,,1,,Yes,204,,147,57
+Marshall,POLK 1,Court of Appeals District 5-Felix,,1,,No,82,,56,26
+Marshall,POLK 1,in diana Tax Court-McAdam,,1,,Yes,209,,152,57
+Marshall,POLK 1,in diana Tax Court-McAdam,,1,,No,82,,56,26
+Marshall,POLK 2,Public Question-Right to Bail,,1,,Yes,268,,193,75
+Marshall,POLK 2,Public Question-Right to Bail,,1,,No,150,,116,34
+Marshall,POLK 2,Public Question-Judge Residence,,1,,Yes,244,,175,69
+Marshall,POLK 2,Public Question-Judge Residence,,1,,No,175,,139,36
+Marshall,POLK 2,Secretary of State,,1,REP,Max Engling,263,,204,59
+Marshall,POLK 2,Secretary of State,,1,DEM,Beau Bayh,158,,101,57
+Marshall,POLK 2,Secretary of State,,1,LBT,Lauri A. Shillings,7,,6,1
+Marshall,POLK 2,Secretary of State,,1,LIN,GREG BALLARD,15,,13,2
+Marshall,POLK 2,Secretary of State,,1,,Write-In,0,,0,0
+Marshall,POLK 2,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,285,,224,61
+Marshall,POLK 2,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,136,,81,55
+Marshall,POLK 2,State Comptroller Auditor of State,,1,LBT,John Schick,14,,12,2
+Marshall,POLK 2,Treasurer of State,,1,REP,Daniel Elliott,305,,241,64
+Marshall,POLK 2,Treasurer of State,,1,DEM,Coumba Kebe,130,,76,54
+Marshall,POLK 2,U.S. House,2,1,REP,Rudy Yakym,296,,233,63
+Marshall,POLK 2,U.S. House,2,1,DEM,Jamee Decio,134,,77,57
+Marshall,POLK 2,U.S. House,2,1,LBT,William Eric Henry,11,,10,1
+Marshall,POLK 2,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,POLK 2,State House,17,1,REP,Jack Jordan,305,,242,63
+Marshall,POLK 2,State House,17,1,DEM,Mary E. Gibson,132,,77,55
+Marshall,POLK 2,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,338,,264,74
+Marshall,POLK 2,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,341,,266,75
+Marshall,POLK 2,Circuit Court Clerk,,1,REP,Jenny S Bennitt,329,,257,72
+Marshall,POLK 2,County Auditor,,1,,Angie Johnson Birchmeier,335,,260,75
+Marshall,POLK 2,County Recorder,,1,REP,Steve Gorski,342,,265,67
+Marshall,POLK 2,County Sheriff,,1,REP,Les McFarland,341,,266,75
+Marshall,POLK 2,County Assessor,,1,REP,Peter A Paul,337,,261,76
+Marshall,POLK 2,County Commissioner District 1,,1,REP,Stan Klotz,292,,227,65
+Marshall,POLK 2,County Commissioner District 1,,1,DEM,Emanuel Reese,142,,88,54
+Marshall,POLK 2,County Council Member District 3,,1,REP,Nicole Cox,302,,240,62
+Marshall,POLK 2,County Council Member District 3,,1,DEM,Jessica O'Blenis,136,,81,55
+Marshall,POLK 2,Polk Township Trustee,,1,REP,Tim Kazanecki,351,,272,79
+Marshall,POLK 2,Polk Township Board Member,,3,REP,Jeff Gustafson,264,,199,65
+Marshall,POLK 2,Polk Township Board Member,,3,REP,Jerry Moore,221,,169,52
+Marshall,POLK 2,Polk Township Board Member,,3,REP,Michael C Norris,216,,168,48
+Marshall,POLK 2,John Glenn SB Liberty Twp,,4,,Christine L. Carson,257,,200,57
+Marshall,POLK 2,John-Glenn B Lincoln Twp,,1,,Dennis Leon Metz Jr.,125,,87,38
+Marshall,POLK 2,John-Glenn B Lincoln Twp,,1,,Carissa Smith,160,,126,34
+Marshall,POLK 2,John Glenn SB Polk Twp,,1,,Todd A. McGaughey,307,,231,76
+Marshall,POLK 2,Court of Appeals District 4-DeBoer,,1,,Yes,253,,189,64
+Marshall,POLK 2,Court of Appeals District 4-DeBoer,,1,,No,90,,67,23
+Marshall,POLK 2,Court of Appeals District 5-Felix,,1,,Yes,246,,182,64
+Marshall,POLK 2,Court of Appeals District 5-Felix,,1,,No,93,,70,23
+Marshall,POLK 2,in diana Tax Court-McAdam,,1,,Yes,244,,180,64
+Marshall,POLK 2,in diana Tax Court-McAdam,,1,,No,92,,70,22
+Marshall,TIPPECANOE,Public Question-Right to Bail,,1,,Yes,190,,163,27
+Marshall,TIPPECANOE,Public Question-Right to Bail,,1,,No,88,,73,15
+Marshall,TIPPECANOE,Public Question-Judge Residence,,1,,Yes,189,,164,25
+Marshall,TIPPECANOE,Public Question-Judge Residence,,1,,No,102,,85,7
+Marshall,TIPPECANOE,Secretary of State,,1,REP,Max Engling,218,,198,20
+Marshall,TIPPECANOE,Secretary of State,,1,DEM,Beau Bayh,70,,47,23
+Marshall,TIPPECANOE,Secretary of State,,1,LBT,Lauri A. Shillings,9,,9,0
+Marshall,TIPPECANOE,Secretary of State,,1,LIN,GREG BALLARD,8,,8,0
+Marshall,TIPPECANOE,Secretary of State,,1,,Write-In,0,,0,0
+Marshall,TIPPECANOE,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,228,,207,21
+Marshall,TIPPECANOE,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,61,,40,21
+Marshall,TIPPECANOE,State Comptroller Auditor of State,,1,LBT,John Schick,12,,12,0
+Marshall,TIPPECANOE,Treasurer of State,,1,REP,Daniel Elliott,243,,222,21
+Marshall,TIPPECANOE,Treasurer of State,,1,DEM,Coumba Kebe,56,,35,21
+Marshall,TIPPECANOE,U.S. House,2,1,REP,Rudy Yakym,224,,204,20
+Marshall,TIPPECANOE,U.S. House,2,1,DEM,Jamee Decio,61,,39,22
+Marshall,TIPPECANOE,U.S. House,2,1,LBT,William Eric Henry,15,,15,0
+Marshall,TIPPECANOE,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,TIPPECANOE,State House,17,1,REP,Jack Jordan,240,,219,21
+Marshall,TIPPECANOE,State House,17,1,DEM,Mary E. Gibson,61,,39,22
+Marshall,TIPPECANOE,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,258,,228,30
+Marshall,TIPPECANOE,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,258,,228,30
+Marshall,TIPPECANOE,Circuit Court Clerk,,1,REP,Jenny S Bennitt,258,,229,29
+Marshall,TIPPECANOE,County Auditor,,1,REP,Angie Johnson Birchmeier,260,,230,30
+Marshall,TIPPECANOE,County Recorder,,1,REP,Steve Gorski,254,,226,28
+Marshall,TIPPECANOE,County Sheriff,,1,REP,Les McFarland,236,,208,28
+Marshall,TIPPECANOE,County Assessor,,1,REP,Peter A Paul,263,,231,32
+Marshall,TIPPECANOE,County Commissioner District 1,,1,REP,Stan Klotz,213,,193,20
+Marshall,TIPPECANOE,County Commissioner District 1,,1,DEM,Emanuel Reese,80,,57,23
+Marshall,TIPPECANOE,County Council Member District 2,,1,REP,Deborah Johnson,255,,225,30
+Marshall,TIPPECANOE,Tippecanoe Township Trustee,,1,REP,Matthew D Pitney,250,,222,28
+Marshall,TIPPECANOE,Tippecanoe Township Board Member,,3,REP,Dale Poisel,154,,135,19
+Marshall,TIPPECANOE,Tippecanoe Township Board Member,,3,REP,Jeff Snyder,193,,175,18
+Marshall,TIPPECANOE,Tippecanoe Township Board Member,,3,REP,Thomas Worsham,171,,151,20
+Marshall,TIPPECANOE,Triton SB District 1 Tippecanoe Twp,,1,,Teresa Lynn Barnhart,230,,198,32
+Marshall,TIPPECANOE,Triton SB District 2 ETNa Township,,4,,Steven D. Stichter,218,,192,26
+Marshall,TIPPECANOE,Triton SB District 4 Town of Bourbon,,1,,Austin Davis,218,,192,26
+Marshall,TIPPECANOE,Court of Appeals District 4-DeBoer,,1,,Yes,199,,175,24
+Marshall,TIPPECANOE,Court of Appeals District 4-DeBoer,,1,,No,58,,47,11
+Marshall,TIPPECANOE,Court of Appeals District 5-Felix,,1,,Yes,197,,175,22
+Marshall,TIPPECANOE,Court of Appeals District 5-Felix,,1,,No,58,,46,12
+Marshall,TIPPECANOE,in diana Tax Court-McAdam,,1,,Yes,203,,180,23
+Marshall,TIPPECANOE,in diana Tax Court-McAdam,,1,,No,52,,42,10
+Marshall,UNION 1,Public Question-Right to Bail,,1,,Yes,228,,106,122
+Marshall,UNION 1,Public Question-Right to Bail,,1,,No,167,,85,82
+Marshall,UNION 1,Public Question-Judge Residence,,1,,Yes,249,,124,125
+Marshall,UNION 1,Public Question-Judge Residence,,1,,No,149,,73,76
+Marshall,UNION 1,Public Question Culver Schools,,1,,Yes,231,,114,117
+Marshall,UNION 1,Public Question Culver Schools,,1,,No,177,,82,95
+Marshall,UNION 1,Secretary of State,,1,REP,Max Engling,185,,91,94
+Marshall,UNION 1,Secretary of State,,1,DEM,Beau Bayh,206,,100,106
+Marshall,UNION 1,Secretary of State,,1,LBT,Lauri A. Shillings,4,,2,2
+Marshall,UNION 1,Secretary of State,,1,LIN,GREG BALLARD,18,,5,13
+Marshall,UNION 1,Secretary of State,,1,,Write-In,0,,0,0
+Marshall,UNION 1,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,214,,105,109
+Marshall,UNION 1,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,181,,83,98
+Marshall,UNION 1,State Comptroller Auditor of State,,1,LBT,John Schick,7,,3,4
+Marshall,UNION 1,Treasurer of State,,1,REP,Daniel Elliott,221,,112,109
+Marshall,UNION 1,Treasurer of State,,1,DEM,Coumba Kebe,182,,79,103
+Marshall,UNION 1,U.S. House,2,1,REP,Rudy Yakym,205,,402,103
+Marshall,UNION 1,U.S. House,2,1,DEM,Jamee Decio,195,,91,104
+Marshall,UNION 1,U.S. House,2,1,LBT,William Eric Henry,6,,3,3
+Marshall,UNION 1,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,UNION 1,State House,17,1,REP,Jack Jordan,221,,111,110
+Marshall,UNION 1,State House,17,1,DEM,Mary E. Gibson,183,,83,100
+Marshall,UNION 1,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,264,,131,133
+Marshall,UNION 1,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,262,,131,131
+Marshall,UNION 1,Circuit Court Clerk,,1,REP,Jenny S Bennitt,251,,124,127
+Marshall,UNION 1,County Auditor,,1,REP,Angie Johnson Birchmeier,253,,126,127
+Marshall,UNION 1,County Recorder,,1,REP,Steve Gorski,266,,130,136
+Marshall,UNION 1,County Sheriff,,1,REP,Les McFarland,265,,128,137
+Marshall,UNION 1,County Assessor,,1,REP,Peter A Paul,263,,131,132
+Marshall,UNION 1,County Commissioner District 1,,1,REP,Stan Klotz,208,,104,104
+Marshall,UNION 1,County Commissioner District 1,,1,DEM,Emanuel Reese,187,,83,104
+Marshall,UNION 1,County Council Member District 2,,1,REP,Deborah Johnson,267,,136,131
+Marshall,UNION 1,Union Township Trustee,,1,REP,Bruce Snyder,273,,139,134
+Marshall,UNION 1,Union Township Board Member,,3,REP,Terri Jo Morrison Hinds,176,,81,95
+Marshall,UNION 1,Union Township Board Member,,3,REP,Diane Hansen Miller,192,,94,98
+Marshall,UNION 1,Union Township Board Member,,3,REP,Heather Overmyer,213,,99,114
+Marshall,UNION 1,Union Township Board Member,,3,DEM,Kathleen Daly Kline,190,,91,99
+Marshall,UNION 1,Culver Town Council Member,,2,REP,Bill Cleavenger,189,,88,101
+Marshall,UNION 1,Culver Town Council Member,,2,REP,Joe Day,266,,132,134
+Marshall,UNION 1,Culver SB At Large B,,1,,Amy M. Pugh,274,,140,134
+Marshall,UNION 1,Culver SB District 3 North Bend Twp,,1,,Kevin Falk,250,,127,123
+Marshall,UNION 1,Culver SB District 4 Tippecanoe Twp,,1,REP,Megan Carter,252,,126,126
+Marshall,UNION 1,Court of Appeals District 4-DeBoer,,1,,Yes,231,,116,115
+Marshall,UNION 1,Court of Appeals District 4-DeBoer,,1,,No,72,,30,42
+Marshall,UNION 1,Court of Appeals District 5-Felix,,1,,Yes,222,,111,112
+Marshall,UNION 1,Court of Appeals District 5-Felix,,1,,No,79,,35,44
+Marshall,UNION 1,in diana Tax Court-McAdam,,1,,Yes,223,,116,107
+Marshall,UNION 1,in diana Tax Court-McAdam,,1,,No,80,,32,48
+Marshall,UNION 2,Public Question-Right to Bail,,1,,Yes,334,,164,170
+Marshall,UNION 2,Public Question-Right to Bail,,1,,No,226,,114,112
+Marshall,UNION 2,Public Question-Judge Residence,,1,,Yes,368,,185,183
+Marshall,UNION 2,Public Question-Judge Residence,,1,,No,198,,97,101
+Marshall,UNION 2,Public Question Culver Schools,,1,,Yes,309,,140,169
+Marshall,UNION 2,Public Question Culver Schools,,1,,No,273,,151,122
+Marshall,UNION 2,Secretary of State,,1,REP,Max Engling,308,,172,136
+Marshall,UNION 2,Secretary of State,,1,DEM,Beau Bayh,257,,110,147
+Marshall,UNION 2,Secretary of State,,1,LBT,Lauri A. Shillings,12,,10,2
+Marshall,UNION 2,Secretary of State,,1,LIN,GREG BALLARD,12,,3,9
+Marshall,UNION 2,Secretary of State,,1,,Write-In,0,,0,0
+Marshall,UNION 2,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,330,,182,148
+Marshall,UNION 2,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,230,,93,137
+Marshall,UNION 2,State Comptroller Auditor of State,,1,LBT,John Schick,15,,11,4
+Marshall,UNION 2,Treasurer of State,,1,REP,Daniel Elliott,362,,201,161
+Marshall,UNION 2,Treasurer of State,,1,DEM,Coumba Kebe,219,,87,132
+Marshall,UNION 2,U.S. House,2,1,REP,Rudy Yakym,332,,183,149
+Marshall,UNION 2,U.S. House,2,1,DEM,Jamee Decio,234,,95,139
+Marshall,UNION 2,U.S. House,2,1,LBT,William Eric Henry,15,,12,3
+Marshall,UNION 2,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,UNION 2,State House,17,1,REP,Jack Jordan,345,,194,151
+Marshall,UNION 2,State House,17,1,DEM,Mary E. Gibson,238,,99,139
+Marshall,UNION 2,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,389,,214,175
+Marshall,UNION 2,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,388,,211,177
+Marshall,UNION 2,Circuit Court Clerk,,1,REP,Jenny S Bennitt,382,,213,169
+Marshall,UNION 2,County Auditor,,1,REP,Angie Johnson Birchmeier,391,,217,174
+Marshall,UNION 2,County Recorder,,1,REP,Steve Gorski,389,,213,176
+Marshall,UNION 2,County Sheriff,,1,REP,Les McFarland,386,,215,171
+Marshall,UNION 2,County Assessor,,1,REP,Peter A Paul,382,,212,170
+Marshall,UNION 2,County Commissioner District 1,,1,REP,Stan Klotz,327,,183,144
+Marshall,UNION 2,County Commissioner District 1,,1,DEM,Emanuel Reese,239,,103,136
+Marshall,UNION 2,County Council Member District 2,,1,REP,Deborah Johnson,387,,215,172
+Marshall,UNION 2,Union Township Trustee,,1,REP,Bruce Snyder,420,,230,190
+Marshall,UNION 2,Union Township Board Member,,3,REP,Terri Jo Morrison Hinds,295,,163,132
+Marshall,UNION 2,Union Township Board Member,,3,REP,Diane Hansen Miller,288,,148,140
+Marshall,UNION 2,Union Township Board Member,,3,REP,Heather Overmyer,314,,172,142
+Marshall,UNION 2,Union Township Board Member,,3,DEM,Kathleen Daly Kline,239,,102,137
+Marshall,UNION 2,Culver Town Council Member,,2,REP,Bill Cleavenger,9,,7,2
+Marshall,UNION 2,Culver Town Council Member,,2,REP,Joe Day,5,,5,0
+Marshall,UNION 2,Culver SB At Large B,,1,,Amy M. Pugh,387,,208,179
+Marshall,UNION 2,Culver SB District 3 North Bend Twp,,1,,Kevin Falk,372,,203,169
+Marshall,UNION 2,Culver SB District 4 Tippecanoe Twp,,1,REP,Megan Carter,374,,211,163
+Marshall,UNION 2,Court of Appeals District 4-DeBoer,,1,,Yes,332,,172,160
+Marshall,UNION 2,Court of Appeals District 4-DeBoer,,1,,No,132,,69,63
+Marshall,UNION 2,Court of Appeals District 5-Felix,,1,,Yes,325,,164,161
+Marshall,UNION 2,Court of Appeals District 5-Felix,,1,,No,133,,72,61
+Marshall,UNION 2,in diana Tax Court-McAdam,,1,,Yes,331,,169,162
+Marshall,UNION 2,in diana Tax Court-McAdam,,1,,No,127,,69,58
+Marshall,WALNUT 1,Public Question-Right to Bail,,1,,Yes,178,,139,39
+Marshall,WALNUT 1,Public Question-Right to Bail,,1,,No,126,,84,42
+Marshall,WALNUT 1,Public Question-Judge Residence,,1,,Yes,193,,141,52
+Marshall,WALNUT 1,Public Question-Judge Residence,,1,,No,114,,84,30
+Marshall,WALNUT 1,Secretary of State,,1,REP,Max Engling,151,,117,34
+Marshall,WALNUT 1,Secretary of State,,1,DEM,Beau Bayh,140,,91,49
+Marshall,WALNUT 1,Secretary of State,,1,LBT,Lauri A. Shillings,7,,6,1
+Marshall,WALNUT 1,Secretary of State,,1,LIN,GREG BALLARD,17,,14,3
+Marshall,WALNUT 1,Secretary of State,,1,,Write-In,0,,,
+Marshall,WALNUT 1,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,173,,133,40
+Marshall,WALNUT 1,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,117,,77,40
+Marshall,WALNUT 1,State Comptroller Auditor of State,,1,LBT,John Schick,17,,12,5
+Marshall,WALNUT 1,Treasurer of State,,1,REP,Daniel Elliott,188,,146,42
+Marshall,WALNUT 1,Treasurer of State,,1,DEM,Coumba Kebe,118,,75,43
+Marshall,WALNUT 1,U.S. House,2,1,REP,Rudy Yakym,172,,132,40
+Marshall,WALNUT 1,U.S. House,2,1,DEM,Jamee Decio,116,,73,43
+Marshall,WALNUT 1,U.S. House,2,1,LBT,William Eric Henry,17,,15,2
+Marshall,WALNUT 1,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,WALNUT 1,State House,17,1,REP,Jack Jordan,187,,142,45
+Marshall,WALNUT 1,State House,17,1,DEM,Mary E. Gibson,122,,82,40
+Marshall,WALNUT 1,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,231,,175,56
+Marshall,WALNUT 1,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,221,,168,53
+Marshall,WALNUT 1,Circuit Court Clerk,,1,REP,Jenny S Bennitt,222,,164,58
+Marshall,WALNUT 1,County Auditor,,1,REP,Angie Johnson Birchmeier,220,,166,54
+Marshall,WALNUT 1,County Recorder,,1,REP,Steve Gorski,224,,170,54
+Marshall,WALNUT 1,County Sheriff,,1,REP,Les McFarland,217,,164,53
+Marshall,WALNUT 1,County Assessor,,1,REP,Peter A Paul,223,,168,55
+Marshall,WALNUT 1,County Commissioner District 1,,1,REP,Stan Klotz,176,,131,45
+Marshall,WALNUT 1,County Commissioner District 1,,1,DEM,Emanuel Reese,127,,86,41
+Marshall,WALNUT 1,County Council Member District 2,,1,REP,Deborah Johnson,229,,170,89
+Marshall,WALNUT 1,Walnut Township Trustee,,1,REP,Stephen A. Wilhelm,233,,176,57
+Marshall,WALNUT 1,Walnut Township Board Member,,3,REP,Kenneth F. Dowdle,135,,102,33
+Marshall,WALNUT 1,Walnut Township Board Member,,3,REP,Joseph P Stone,181,,142,39
+Marshall,WALNUT 1,Walnut Township Board Member,,3,REP,David L. Stuits,170,,134,36
+Marshall,WALNUT 1,Argos Town Council Member,,2,REP,George Null,209,,157,52
+Marshall,WALNUT 1,Argos Town Council Member,,2,REP,Erica Partin,161,,122,39
+Marshall,WALNUT 1,Argos B District 1 Town-Walnut Two,,1,REP,Karra Duff,230,,168,62
+Marshall,WALNUT 1,Argos SB District 2 At Large,,4,,Jeremy A Umbaugh,221,,168,53
+Marshall,WALNUT 1,Argos SB District 3 At Large,,1,,Christopher W O'Dell,226,,167,59
+Marshall,WALNUT 1,Court of Appeals District 4-DeBoer,,1,,Yes,193,,147,46
+Marshall,WALNUT 1,Court of Appeals District 4-DeBoer,,1,,No,64,,44,20
+Marshall,WALNUT 1,Court of Appeals District 5-Felix,,1,,Yes,193,,144,49
+Marshall,WALNUT 1,Court of Appeals District 5-Felix,,1,,No,61,,44,17
+Marshall,WALNUT 1,in diana Tax Court-McAdam,,1,,Yes,195,,152,43
+Marshall,WALNUT 1,in diana Tax Court-McAdam,,1,,No,62,,42,20
+Marshall,WALNUT 2,Public Question-Right to Bail,,1,,Yes,155,,123,32
+Marshall,WALNUT 2,Public Question-Right to Bail,,1,,No,102,,75,27
+Marshall,WALNUT 2,Public Question-Judge Residence,,1,,Yes,164,,126,38
+Marshall,WALNUT 2,Public Question-Judge Residence,,1,,No,91,,70,21
+Marshall,WALNUT 2,Secretary of State,,1,REP,Max Engling,185,,158,27
+Marshall,WALNUT 2,Secretary of State,,1,DEM,Beau Bayh,71,,39,32
+Marshall,WALNUT 2,Secretary of State,,1,LBT,Lauri A. Shillings,8,,7,1
+Marshall,WALNUT 2,Secretary of State,,1,LIN,GREG BALLARD,5,,4,1
+Marshall,WALNUT 2,Secretary of State,,1,,Write-In,0,,0,0
+Marshall,WALNUT 2,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,194,,162,32
+Marshall,WALNUT 2,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,63,,35,28
+Marshall,WALNUT 2,State Comptroller Auditor of State,,1,LBT,John Schick,11,,10,1
+Marshall,WALNUT 2,Treasurer of State,,1,REP,Daniel Elliott,202,,170,32
+Marshall,WALNUT 2,Treasurer of State,,1,DEM,Coumba Kebe,64,,35,29
+Marshall,WALNUT 2,U.S. House,2,1,REP,Rudy Yakym,191,,160,31
+Marshall,WALNUT 2,U.S. House,2,1,DEM,Jamee Decio,65,,36,29
+Marshall,WALNUT 2,U.S. House,2,1,LBT,William Eric Henry,11,,10,4
+Marshall,WALNUT 2,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,WALNUT 2,State House,17,1,REP,Jack Jordan,198,,167,31
+Marshall,WALNUT 2,State House,17,1,DEM,Mary E. Gibson,68,,38,30
+Marshall,WALNUT 2,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,223,,182,41
+Marshall,WALNUT 2,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,223,,184,39
+Marshall,WALNUT 2,Circuit Court Clerk,,1,REP,Jenny S Bennitt,221,,182,39
+Marshall,WALNUT 2,County Auditor,,1,REP,Angie Johnson Birchmeier,218,,179,39
+Marshall,WALNUT 2,County Recorder,,1,REP,Steve Gorski,219,,179,40
+Marshall,WALNUT 2,County Sheriff,,1,REP,Les McFarland,210,,171,39
+Marshall,WALNUT 2,County Assessor,,1,REP,Peter A Paul,222,,183,39
+Marshall,WALNUT 2,County Commissioner District 1,,1,REP,Stan Klotz,192,,158,34
+Marshall,WALNUT 2,County Commissioner District 1,,1,DEM,Emanuel Reese,72,,45,27
+Marshall,WALNUT 2,County Council Member District 2,,1,REP,Deborah Johnson,219,,177,42
+Marshall,WALNUT 2,Walnut Township Trustee,,1,REP,Stephen A. Wilhelm,228,,186,42
+Marshall,WALNUT 2,Walnut Township Board Member,,3,REP,Kenneth F. Dowdle,163,,130,33
+Marshall,WALNUT 2,Walnut Township Board Member,,3,REP,Joseph P Stone,158,,125,33
+Marshall,WALNUT 2,Walnut Township Board Member,,3,REP,David L. Stults,175,,137,38
+Marshall,WALNUT 2,Argos B District 1 Town-Walnut Two,,1,REP,Karra Duff,196,,159,37
+Marshall,WALNUT 2,Argos SB District 2 At Large,,4,,Jeremy A Umbaugh,178,,137,41
+Marshall,WALNUT 2,Argos SB District 3 At Large,,1,,Christopher W O'Dell,197,,153,44
+Marshall,WALNUT 2,Court of Appeals District 4-DeBoer,,1,,Yes,166,,128,38
+Marshall,WALNUT 2,Court of Appeals District 4-DeBoer,,1,,No,62,,47,15
+Marshall,WALNUT 2,Court of Appeals District 5-Felix,,1,,Yes,162,,125,37
+Marshall,WALNUT 2,Court of Appeals District 5-Felix,,1,,No,64,,49,15
+Marshall,WALNUT 2,in diana Tax Court-McAdam,,1,,Yes,165,,127,38
+Marshall,WALNUT 2,in diana Tax Court-McAdam,,1,,No,61,,46,15
+Marshall,WEST 1,Public Question-Right to Bail,,1,,Yes,244,,133,111
+Marshall,WEST 1,Public Question-Right to Bail,,1,,No,137,,67,60
+Marshall,WEST 1,Public Question-Judge Residence,,1,,Yes,240,,117,123
+Marshall,WEST 1,Public Question-Judge Residence,,1,,No,144,,83,61
+Marshall,WEST 1,Secretary of State,,1,REP,Max Engling,213,,136,77
+Marshall,WEST 1,Secretary of State,,1,DEM,Beau Bayh,162,,53,81
+Marshall,WEST 1,Secretary of State,,1,LBT,Lauri A. Shillings,7,,3,4
+Marshall,WEST 1,Secretary of State,,1,LIN,GREG BALLARD,16,,10,6
+Marshall,WEST 1,Secretary of State,,1,,Write-In,0,,0,0
+Marshall,WEST 1,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,229,,145,84
+Marshall,WEST 1,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,147,,45,102
+Marshall,WEST 1,State Comptroller Auditor of State,,1,LBT,John Schick,8,,5,3
+Marshall,WEST 1,Treasurer of State,,1,REP,Daniel Elliott,245,,155,90
+Marshall,WEST 1,Treasurer of State,,1,DEM,Coumba Kebe,139,,4,98
+Marshall,WEST 1,U.S. House,2,1,REP,Rudy Yakym,238,,149,89
+Marshall,WEST 1,U.S. House,2,1,DEM,Jamee Decio,147,,43,104
+Marshall,WEST 1,U.S. House,2,1,LBT,William Eric Henry,10,,8,2
+Marshall,WEST 1,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,WEST 1,State House,17,1,REP,Jack Jordan,252,,158,94
+Marshall,WEST 1,State House,17,1,DEM,Mary E. Gibson,141,,43,98
+Marshall,WEST 1,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,256,,146,110
+Marshall,WEST 1,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,271,,161,110
+Marshall,WEST 1,Circuit Court Clerk,,1,REP,Jenny S Bennitt,259,,153,106
+Marshall,WEST 1,County Auditor,,1,REP,Angie Johnson Birchmeier,260,,148,112
+Marshall,WEST 1,County Recorder,,1,REP,Steve Gorski,263,,158,105
+Marshall,WEST 1,County Sheriff,,1,REP,Les McFarland,266,,159,107
+Marshall,WEST 1,County Assessor,,1,REP,Peter A Paul,262,,153,109
+Marshall,WEST 1,County Commissioner District 1,,1,REP,Stan Klotz,231,,140,91
+Marshall,WEST 1,County Commissioner District 1,,1,DEM,Emanuel Reese,153,,56,97
+Marshall,WEST 1,County Council Member District 2,,1,REP,Deborah Johnson,261,,156,105
+Marshall,WEST 1,West Township Trustee,,1,REP,Terry Borggren,213,,119,94
+Marshall,WEST 1,West Township Trustee,,1,IND,Bill Woodward,144,,75,69
+Marshall,WEST 1,West Township Board Member,,3,REP,Jonathan Bryant,190,,117,73
+Marshall,WEST 1,West Township Board Member,,3,REP,Tom Flynn,189,,114,75
+Marshall,WEST 1,West Township Board Member,,3,REP,Cynthia Slonaker.,193,,122,71
+Marshall,WEST 1,West Township Board Member,,3,DEM,Kendra S Hundt,160,,63,97
+Marshall,WEST 1,Plymouth SB District 1 Center Twp,,1,,Morris Riddle,259,,153,106
+Marshall,WEST 1,Plymouth SB District 3 Plymouth,,1,,Robin Cupka,144,,76,68
+Marshall,WEST 1,Plymouth SB District 3 Plymouth,,1,,Elizabeth Ginder Wray,145,,82,63
+Marshall,WEST 1,Court of Appeals District 4-DeBoer,,1,,Yes,235,,121,114
+Marshall,WEST 1,Court of Appeals District 4-DeBoer,,1,,No,91,,53,38
+Marshall,WEST 1,Court of Appeals District 5-Felix,,1,,Yes,226,,120,106
+Marshall,WEST 1,Court of Appeals District 5-Felix,,1,,No,95,,52,33
+Marshall,WEST 1,in diana Tax Court-McAdam,,1,,Yes,230,,123,107
+Marshall,WEST 1,in diana Tax Court-McAdam,,1,,No,94,,51,43
+Marshall,WEST 2,Public Question-Right to Bail,,1,,Yes,254,,160,94
+Marshall,WEST 2,Public Question-Right to Bail,,1,,No,134,,86,48
+Marshall,WEST 2,Public Question-Judge Residence,,1,,Yes,256,,154,92
+Marshall,WEST 2,Public Question-Judge Residence,,1,,No,144,,97,47
+Marshall,WEST 2,Secretary of State,,1,REP,Max Engling,262,,173,89
+Marshall,WEST 2,Secretary of State,,1,DEM,Beau Bayh,131,,62,69
+Marshall,WEST 2,Secretary of State,,1,LBT,Lauri A. Shillings,8,,8,0
+Marshall,WEST 2,Secretary of State,,1,LIN,GREG BALLARD,9,,8,1
+Marshall,WEST 2,Secretary of State,,1,,Write-In,0,,0,0
+Marshall,WEST 2,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,270,,179,91
+Marshall,WEST 2,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,118,,55,63
+Marshall,WEST 2,State Comptroller Auditor of State,,1,LBT,John Schick,13,,12,1
+Marshall,WEST 2,Treasurer of State,,1,REP,Daniel Elliott,288,,194,94
+Marshall,WEST 2,Treasurer of State,,1,DEM,Coumba Kebe,115,,62,63
+Marshall,WEST 2,U.S. House,2,1,REP,Rudy Yakym,275,,183,92
+Marshall,WEST 2,U.S. House,2,1,DEM,Jamee Decio,124,,58,66
+Marshall,WEST 2,U.S. House,2,1,LBT,William Eric Henry,7,,7,1
+Marshall,WEST 2,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,WEST 2,State House,17,1,REP,Jack Jordan,288,,190,98
+Marshall,WEST 2,State House,17,1,DEM,Mary E. Gibson,117,,57,60
+Marshall,WEST 2,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,301,,200,101
+Marshall,WEST 2,Prosecuting Atty 72nd Judicial Circuit,,1,,Joseph (Joe) Morris,308,,207,101
+Marshall,WEST 2,Circuit Court Clerk,,1,REP,Jenny S Bennitt,298,,200,98
+Marshall,WEST 2,County Auditor,,1,REP,Angie Johnson Birchmeier,303,,205,98
+Marshall,WEST 2,County Recorder,,1,REP,Steve Gorski,303,,205,98
+Marshall,WEST 2,County Sheriff,,1,REP,Les McFarland,301,,199,102
+Marshall,WEST 2,County Assessor,,1,REP,Peter A Paul,304,,206,98
+Marshall,WEST 2,County Commissioner District 1,,1,REP,Stan Klotz,269,,174,95
+Marshall,WEST 2,County Commissioner District 1,,1,DEM,Emanuel Reese,129,,68,61
+Marshall,WEST 2,County Council Member District 2,,1,REP,Deborah Johnson,306,,205,101
+Marshall,WEST 2,West Township Trustee,,1,REP,Terry Borggren,236,,159,77
+Marshall,WEST 2,West Township Trustee,,1,IND,Bill Woodward,145,,82,63
+Marshall,WEST 2,West Township Board Member,,3,REP,Jonathan Bryant,212,,143,69
+Marshall,WEST 2,West Township Board Member,,3,REP,Tom Flynn,223,,157,66
+Marshall,WEST 2,West Township Board Member,,3,REP,Cynthia Slonaker.,219,,152,67
+Marshall,WEST 2,West Township Board Member,,3,DEM,Kendra S Hundt,123,,62,61
+Marshall,WEST 2,Plymouth SB District 1 Center Twp,,1,,Morris Riddle,273,,188,85
+Marshall,WEST 2,Plymouth SB District 3 Plymouth,,1,,Robin Cupka,157,,409,48
+Marshall,WEST 2,Plymouth SB District 3 Plymouth,,1,,Elizabeth Ginder Wray,137,,89,48
+Marshall,WEST 2,Court of Appeals District 4-DeBoer,,1,,Yes,229,,146,83
+Marshall,WEST 2,Court of Appeals District 4-DeBoer,,1,,No,95,,59,36
+Marshall,WEST 2,Court of Appeals District 5-Felix,,1,,Yes,232,,151,81
+Marshall,WEST 2,Court of Appeals District 5-Felix,,1,,No,91,,55,36
+Marshall,WEST 2,in diana Tax Court-McAdam,,1,,Yes,231,,148,83
+Marshall,WEST 2,in diana Tax Court-McAdam,,1,,No,96,,61,35
+Marshall,WEST 3,Public Question-Right to Bail,,1,,Yes,257,,149,108
+Marshall,WEST 3,Public Question-Right to Bail,,1,,No,140,,77,63
+Marshall,WEST 3,Public Question-Judge Residence,,1,,Yes,263,,147,116
+Marshall,WEST 3,Public Question-Judge Residence,,1,,No,144,,81,63
+Marshall,WEST 3,Secretary of State,,1,REP,Max Engling,210,,139,71
+Marshall,WEST 3,Secretary of State,,1,DEM,Beau Bayh,180,,74,106
+Marshall,WEST 3,Secretary of State,,1,LBT,Lauri A. Shillings,4,,4,0
+Marshall,WEST 3,Secretary of State,,1,LIN,GREG BALLARD,26,,18,8
+Marshall,WEST 3,Secretary of State,,1,,Write-In,0,,0,0
+Marshall,WEST 3,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,246,,161,85
+Marshall,WEST 3,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,156,,64,92
+Marshall,WEST 3,State Comptroller Auditor of State,,1,LBT,John Schick,12,,7,5
+Marshall,WEST 3,Treasurer of State,,1,REP,Daniel Elliott,265,,171,94
+Marshall,WEST 3,Treasurer of State,,1,DEM,Coumba Kebe,146,,58,88
+Marshall,WEST 3,U.S. House,2,1,REP,Rudy Yakym,236,,155,81
+Marshall,WEST 3,U.S. House,2,1,DEM,Jamee Decio,166,,66,100
+Marshall,WEST 3,U.S. House,2,1,LBT,William Eric Henry,18,,13,5
+Marshall,WEST 3,U.S. House,2,1,,Write-In,0,,0,0
+Marshall,WEST 3,State House,17,1,REP,Jack Jordan,262,,173,89
+Marshall,WEST 3,State House,17,1,DEM,Mary E. Gibson,157,,62,95
+Marshall,WEST 3,Judge of the Superior Court No 2,,1,REP,Matthew T. Aldridge,303,,189,114
+Marshall,WEST 3,Prosecuting Atty 72nd Judicial Circuit,,1,REP,Joseph (Joe) Morris,316,,194,122
+Marshall,WEST 3,Circuit Court Clerk,,1,REP,Jenny S Bennitt,286,,180,106
+Marshall,WEST 3,County Auditor,,1,REP,Angie Johnson Birchmeier,305,,188,117
+Marshall,WEST 3,County Recorder,,1,REP,Steve Gorski,296,,185,111
+Marshall,WEST 3,County Sheriff,,1,REP,Les McFarland,290,,186,104
+Marshall,WEST 3,County Assessor,,1,REP,Peter A Paul,293,,186,107
+Marshall,WEST 3,County Commissioner District 1,,1,REP,Stan Klotz,236,,151,85
+Marshall,WEST 3,County Commissioner District 1,,1,DEM,Emanuel Reese,167,,74,93
+Marshall,WEST 3,County Council Member District 2,,1,REP,Deborah Johnson,287,,186,101
+Marshall,WEST 3,West Township Trustee,,1,REP,Terry Borggren,214,,122,92
+Marshall,WEST 3,West Township Trustee,,1,IND,Bill Woodward,181,,109,72
+Marshall,WEST 3,West Township Board Member,,3,REP,Jonathan Bryant,217,,137,80
+Marshall,WEST 3,West Township Board Member,,3,REP,Tom Flynn,248,,153,95
+Marshall,WEST 3,West Township Board Member,,3,REP,Cynthia Slonaker,212,,131,81
+Marshall,WEST 3,West Township Board Member,,3,DEM,Kendra S Hundt,181,,79,102
+Marshall,WEST 3,Plymouth SB District 1 Center Twp,,1,,Morris Riddle,292,,181,111
+Marshall,WEST 3,Plymouth SB District 3 Plymouth,,1,,Robin Cupka,133,,83,50
+Marshall,WEST 3,Plymouth SB District 3 Plymouth,,1,,Elizabeth Ginder Wray,177,,98,79
+Marshall,WEST 3,Court of Appeals District 4-DeBoer,,1,,Yes,245,,144,104
+Marshall,WEST 3,Court of Appeals District 4-DeBoer,,1,,No,85,,47,38
+Marshall,WEST 3,Court of Appeals District 5-Felix,,1,,Yes,234,,140,94
+Marshall,WEST 3,Court of Appeals District 5-Felix,,1,,No,88,,47,41
+Marshall,WEST 3,in diana Tax Court-McAdam,,1,,Yes,243,,143,100
+Marshall,WEST 3,in diana Tax Court-McAdam,,1,,No,85,,45,40

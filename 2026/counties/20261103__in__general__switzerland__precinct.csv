@@ -1,0 +1,762 @@
+county,precinct,office,district,seats,party,candidate,votes,early_voting,election_day,absentee
+Switzerland,COTTON 1,Ballots Cast,,,,,300,,,
+Switzerland,COTTON 2,Ballots Cast,,,,,147,,,
+Switzerland,CRAIG 1,Ballots Cast,,,,,144,,,
+Switzerland,CRAIG 2,Ballots Cast,,,,,149,,,
+Switzerland,FED9,Ballots Cast,,,,,0,,,
+Switzerland,JEFFERSON 1 - OUTSIDE,Ballots Cast,,,,,30,,,
+Switzerland,JEFFERSON 1 - VEVAY,Ballots Cast,,,,,316,,,
+Switzerland,JEFFERSON 2 - OUTSIDE,Ballots Cast,,,,,206,,,
+Switzerland,JEFFERSON 2 - VEVAY,Ballots Cast,,,,,186,,,
+Switzerland,JEFFERSON 3,Ballots Cast,,,,,244,,,
+Switzerland,PLEASANT 1,Ballots Cast,,,,,110,,,
+Switzerland,PLEASANT 2,Ballots Cast,,,,,203,,,
+Switzerland,POSEY 1 - OUTSIDE,Ballots Cast,,,,,85,,,
+Switzerland,POSEY 1 - PATRIOT,Ballots Cast,,,,,43,,,
+Switzerland,POSEY 2,Ballots Cast,,,,,237,,,
+Switzerland,YORK,Ballots Cast,,,,,249,,,
+Switzerland,COTTON 1,Public Question #1,,1,,Yes,176,0,48,128
+Switzerland,COTTON 1,Public Question #1,,1,,No,89,0,19,70
+Switzerland,COTTON 1,Public Question #2,,1,,Yes,177,0,52,125
+Switzerland,COTTON 1,Public Question #2,,1,,No,81,0,19,62
+Switzerland,COTTON 1,Straight Party,,1,REP,Republican Party,101,0,29,72
+Switzerland,COTTON 1,Straight Party,,1,DEM,Democratic Party,45,0,17,28
+Switzerland,COTTON 1,Straight Party,,1,LBT,Libertarian Party,5,0,0,5
+Switzerland,COTTON 1,Straight Party,,1,LIN,Lincoln Party,1,0,0,1
+Switzerland,COTTON 1,Secretary of State,,1,REP,Max Engling,170,0,45,125
+Switzerland,COTTON 1,Secretary of State,,1,DEM,Beau Bayh,113,0,27,86
+Switzerland,COTTON 1,Secretary of State,,1,LBT,Lauri A. Shillings,1,0,0,1
+Switzerland,COTTON 1,Secretary of State,,1,LIN,Greg Ballard,6,0,0,6
+Switzerland,COTTON 1,Auditor of State,,1,REP,Elise Nieshalla,168,0,45,123
+Switzerland,COTTON 1,Auditor of State,,1,DEM,Jessica Bailey,110,0,26,84
+Switzerland,COTTON 1,Auditor of State,,1,LBT,John Schick,8,0,0,8
+Switzerland,COTTON 1,Treasurer of State,,1,REP,Daniel Elliott,187,0,49,138
+Switzerland,COTTON 1,Treasurer of State,,1,DEM,Coumba Kebe,100,0,24,76
+Switzerland,COTTON 1,U.S. House,9,1,REP,Erin Houchin,186,0,47,139
+Switzerland,COTTON 1,U.S. House,9,1,DEM,Brad A. Meyer,100,0,25,75
+Switzerland,COTTON 1,U.S. House,9,1,LBT,Tonya L. Hudson,7,0,2,5
+Switzerland,COTTON 1,State Senate,43,1,REP,Randall D. Maxwell,182,0,51,131
+Switzerland,COTTON 1,State Senate,43,1,DEM,Byron E. Holland,107,0,24,83
+Switzerland,COTTON 1,State House,68,1,REP,Garrett R. Bascom,186,0,48,138
+Switzerland,COTTON 1,State House,68,1,DEM,Hunter B Collins,105,0,27,78
+Switzerland,COTTON 1,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,REP,Michelle K. Hicks,152,0,41,111
+Switzerland,COTTON 1,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,DEM,W. Gregory (GREG) Coy,145,0,36,109
+Switzerland,COTTON 1,Prosecuting Attorney 91st Judicial Circuit,,1,REP,Ryan Marshall,203,0,56,147
+Switzerland,COTTON 1,County Circuit Court Clerk,,1,REP,Karin S Dutkiewicz,202,0,56,146
+Switzerland,COTTON 1,County Auditor,,1,REP,Gayle Sullivan,233,0,61,172
+Switzerland,COTTON 1,County Sheriff,,1,REP,Clinton Earls,238,0,61,177
+Switzerland,COTTON 1,County Assessor,,1,REP,David M Weitzel,139,0,38,101
+Switzerland,COTTON 1,County Assessor,,1,DEM,Stacey Mathews,156,0,37,119
+Switzerland,COTTON 1,County Commissioner District 3,,1,REP,Harold Scranton JR.,179,0,45,134
+Switzerland,COTTON 1,County Commissioner District 3,,1,DEM,Teresa Bovard Lyons,111,0,30,81
+Switzerland,COTTON 1,County Council District 4,,1,REP,Samuel Girod,156,0,41,115
+Switzerland,COTTON 1,County Council District 4,,1,DEM,Patrick S Jones,138,0,34,104
+Switzerland,COTTON 1,Cotton Township Trustee,,1,REP,Kelly Marie Purvis,230,0,61,169
+Switzerland,COTTON 1,Cotton Township Board Member,,3,REP,Marcie Hensley,142,0,44,98
+Switzerland,COTTON 1,Cotton Township Board Member,,3,REP,Kendra Johnson,154,0,38,116
+Switzerland,COTTON 1,Cotton Township Board Member,,3,REP,Lisa R Scranton,140,0,40,100
+Switzerland,COTTON 1,School Board Member Craig,,1,REP,Cliff Meyer,193,0,54,139
+Switzerland,COTTON 1,School Board Member Jefferson,,1,,Adam D Cole,192,0,52,140
+Switzerland,COTTON 1,School Board Member Posey,,1,,Jon Bond,179,0,50,129
+Switzerland,COTTON 1,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,123,0,39,84
+Switzerland,COTTON 1,Court Of Appeals Judicial Retention - Fourth District,,1,,No,76,0,15,61
+Switzerland,COTTON 1,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,116,0,37,79
+Switzerland,COTTON 1,Court Of Appeals Judicial Retention - Fifth District,,1,,No,82,0,18,64
+Switzerland,COTTON 1,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,123,0,37,86
+Switzerland,COTTON 1,Retention Of Judge Of The Indiana Tax Court,,1,,No,70,0,16,54
+Switzerland,COTTON 2,Public Question #1,,1,,Yes,88,0,38,50
+Switzerland,COTTON 2,Public Question #1,,1,,No,39,0,16,23
+Switzerland,COTTON 2,Public Question #2,,1,,Yes,95,0,41,54
+Switzerland,COTTON 2,Public Question #2,,1,,No,36,0,14,22
+Switzerland,COTTON 2,Straight Party,,1,REP,Republican Party,50,0,24,26
+Switzerland,COTTON 2,Straight Party,,1,DEM,Democratic Party,19,0,9,10
+Switzerland,COTTON 2,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Switzerland,COTTON 2,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Switzerland,COTTON 2,Secretary of State,,1,REP,Max Engling,98,0,45,53
+Switzerland,COTTON 2,Secretary of State,,1,DEM,Beau Bayh,37,0,12,25
+Switzerland,COTTON 2,Secretary of State,,1,LBT,Lauri A. Shillings,5,0,1,4
+Switzerland,COTTON 2,Secretary of State,,1,LIN,Greg Ballard,4,0,2,2
+Switzerland,COTTON 2,Auditor of State,,1,REP,Elise Nieshalla,98,0,44,54
+Switzerland,COTTON 2,Auditor of State,,1,DEM,Jessica Bailey,36,0,13,23
+Switzerland,COTTON 2,Auditor of State,,1,LBT,John Schick,3,0,1,2
+Switzerland,COTTON 2,Treasurer of State,,1,REP,Daniel Elliott,109,0,47,62
+Switzerland,COTTON 2,Treasurer of State,,1,DEM,Coumba Kebe,28,0,12,16
+Switzerland,COTTON 2,U.S. House,9,1,REP,Erin Houchin,106,0,48,58
+Switzerland,COTTON 2,U.S. House,9,1,DEM,Brad A. Meyer,33,0,11,22
+Switzerland,COTTON 2,U.S. House,9,1,LBT,Tonya L. Hudson,3,0,0,3
+Switzerland,COTTON 2,State Senate,43,1,REP,Randall D. Maxwell,109,0,48,61
+Switzerland,COTTON 2,State Senate,43,1,DEM,Byron E. Holland,32,0,11,21
+Switzerland,COTTON 2,State House,68,1,REP,Garrett R. Bascom,111,0,47,64
+Switzerland,COTTON 2,State House,68,1,DEM,Hunter B Collins,30,0,12,18
+Switzerland,COTTON 2,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,REP,Michelle K. Hicks,80,0,33,47
+Switzerland,COTTON 2,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,DEM,W. Gregory (GREG) Coy,67,0,27,40
+Switzerland,COTTON 2,Prosecuting Attorney 91st Judicial Circuit,,1,REP,Ryan Marshall,114,0,48,66
+Switzerland,COTTON 2,County Circuit Court Clerk,,1,REP,Karin S Dutkiewicz,109,0,49,60
+Switzerland,COTTON 2,County Auditor,,1,REP,Gayle Sullivan,122,0,49,73
+Switzerland,COTTON 2,County Sheriff,,1,REP,Clinton Earls,124,0,50,74
+Switzerland,COTTON 2,County Assessor,,1,REP,David M Weitzel,78,0,36,42
+Switzerland,COTTON 2,County Assessor,,1,DEM,Stacey Mathews,68,0,23,45
+Switzerland,COTTON 2,County Commissioner District 3,,1,REP,Harold Scranton JR.,101,0,46,55
+Switzerland,COTTON 2,County Commissioner District 3,,1,DEM,Teresa Bovard Lyons,45,0,14,31
+Switzerland,COTTON 2,County Council District 4,,1,REP,Samuel Girod,85,0,37,48
+Switzerland,COTTON 2,County Council District 4,,1,DEM,Patrick S Jones,56,0,19,37
+Switzerland,COTTON 2,Cotton Township Trustee,,1,REP,Kelly Marie Purvis,128,0,54,74
+Switzerland,COTTON 2,Cotton Township Board Member,,3,REP,Marcie Hensley,65,0,24,41
+Switzerland,COTTON 2,Cotton Township Board Member,,3,REP,Kendra Johnson,81,0,29,52
+Switzerland,COTTON 2,Cotton Township Board Member,,3,REP,Lisa R Scranton,80,0,30,50
+Switzerland,COTTON 2,School Board Member Craig,,1,REP,Cliff Meyer,114,0,48,66
+Switzerland,COTTON 2,School Board Member Jefferson,,1,,Adam D Cole,100,0,37,63
+Switzerland,COTTON 2,School Board Member Posey,,1,,Jon Bond,100,0,35,65
+Switzerland,COTTON 2,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,74,0,29,45
+Switzerland,COTTON 2,Court Of Appeals Judicial Retention - Fourth District,,1,,No,25,0,8,17
+Switzerland,COTTON 2,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,73,0,27,46
+Switzerland,COTTON 2,Court Of Appeals Judicial Retention - Fifth District,,1,,No,22,0,8,14
+Switzerland,COTTON 2,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,73,0,28,45
+Switzerland,COTTON 2,Retention Of Judge Of The Indiana Tax Court,,1,,No,22,0,7,15
+Switzerland,CRAIG 1,Public Question #1,,1,,Yes,83,0,38,45
+Switzerland,CRAIG 1,Public Question #1,,1,,No,42,0,12,30
+Switzerland,CRAIG 1,Public Question #2,,1,,Yes,84,0,36,48
+Switzerland,CRAIG 1,Public Question #2,,1,,No,39,0,16,23
+Switzerland,CRAIG 1,Straight Party,,1,REP,Republican Party,63,0,30,33
+Switzerland,CRAIG 1,Straight Party,,1,DEM,Democratic Party,9,0,0,9
+Switzerland,CRAIG 1,Straight Party,,1,LBT,Libertarian Party,5,0,3,2
+Switzerland,CRAIG 1,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Switzerland,CRAIG 1,Secretary of State,,1,REP,Max Engling,107,0,52,55
+Switzerland,CRAIG 1,Secretary of State,,1,DEM,Beau Bayh,25,0,4,21
+Switzerland,CRAIG 1,Secretary of State,,1,LBT,Lauri A. Shillings,6,0,3,3
+Switzerland,CRAIG 1,Secretary of State,,1,LIN,Greg Ballard,1,0,0,1
+Switzerland,CRAIG 1,Auditor of State,,1,REP,Elise Nieshalla,107,0,50,57
+Switzerland,CRAIG 1,Auditor of State,,1,DEM,Jessica Bailey,22,0,4,18
+Switzerland,CRAIG 1,Auditor of State,,1,LBT,John Schick,8,0,5,3
+Switzerland,CRAIG 1,Treasurer of State,,1,REP,Daniel Elliott,117,0,54,63
+Switzerland,CRAIG 1,Treasurer of State,,1,DEM,Coumba Kebe,18,0,5,13
+Switzerland,CRAIG 1,U.S. House,9,1,REP,Erin Houchin,116,0,55,61
+Switzerland,CRAIG 1,U.S. House,9,1,DEM,Brad A. Meyer,20,0,4,16
+Switzerland,CRAIG 1,U.S. House,9,1,LBT,Tonya L. Hudson,3,0,0,3
+Switzerland,CRAIG 1,State Senate,43,1,REP,Randall D. Maxwell,119,0,56,63
+Switzerland,CRAIG 1,State Senate,43,1,DEM,Byron E. Holland,19,0,4,15
+Switzerland,CRAIG 1,State House,68,1,REP,Garrett R. Bascom,118,0,56,62
+Switzerland,CRAIG 1,State House,68,1,DEM,Hunter B Collins,20,0,4,16
+Switzerland,CRAIG 1,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,REP,Michelle K. Hicks,86,0,44,42
+Switzerland,CRAIG 1,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,DEM,W. Gregory (GREG) Coy,53,0,14,39
+Switzerland,CRAIG 1,Prosecuting Attorney 91st Judicial Circuit,,1,REP,Ryan Marshall,117,0,54,63
+Switzerland,CRAIG 1,County Circuit Court Clerk,,1,REP,Karin S Dutkiewicz,114,0,55,59
+Switzerland,CRAIG 1,County Auditor,,1,REP,Gayle Sullivan,129,0,59,70
+Switzerland,CRAIG 1,County Sheriff,,1,REP,Clinton Earls,124,0,56,68
+Switzerland,CRAIG 1,County Assessor,,1,REP,David M Weitzel,74,0,37,37
+Switzerland,CRAIG 1,County Assessor,,1,DEM,Stacey Mathews,67,0,24,43
+Switzerland,CRAIG 1,County Commissioner District 3,,1,REP,Harold Scranton JR.,107,0,51,56
+Switzerland,CRAIG 1,County Commissioner District 3,,1,DEM,Teresa Bovard Lyons,31,0,9,22
+Switzerland,CRAIG 1,County Council District 3,,1,REP,Travis (TJ) Richards,116,0,54,62
+Switzerland,CRAIG 1,Craig Township Trustee,,1,REP,Travis Miller,122,0,56,66
+Switzerland,CRAIG 1,Craig Township Board Member,,3,REP,Randall Leap,90,0,40,50
+Switzerland,CRAIG 1,Craig Township Board Member,,3,REP,Teresa Lutz,66,0,34,32
+Switzerland,CRAIG 1,Craig Township Board Member,,3,REP,Brandon James Taylor,58,0,31,27
+Switzerland,CRAIG 1,School Board Member Craig,,1,REP,Cliff Meyer,116,0,52,64
+Switzerland,CRAIG 1,School Board Member Jefferson,,1,,Adam D Cole,101,0,49,52
+Switzerland,CRAIG 1,School Board Member Posey,,1,,Jon Bond,85,0,40,45
+Switzerland,CRAIG 1,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,79,0,32,47
+Switzerland,CRAIG 1,Court Of Appeals Judicial Retention - Fourth District,,1,,No,29,0,10,19
+Switzerland,CRAIG 1,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,77,0,29,48
+Switzerland,CRAIG 1,Court Of Appeals Judicial Retention - Fifth District,,1,,No,29,0,12,17
+Switzerland,CRAIG 1,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,78,0,29,49
+Switzerland,CRAIG 1,Retention Of Judge Of The Indiana Tax Court,,1,,No,28,0,11,17
+Switzerland,CRAIG 2,Public Question #1,,1,,Yes,87,0,24,63
+Switzerland,CRAIG 2,Public Question #1,,1,,No,38,0,8,30
+Switzerland,CRAIG 2,Public Question #2,,1,,Yes,86,0,18,68
+Switzerland,CRAIG 2,Public Question #2,,1,,No,36,0,14,22
+Switzerland,CRAIG 2,Straight Party,,1,REP,Republican Party,53,0,21,32
+Switzerland,CRAIG 2,Straight Party,,1,DEM,Democratic Party,26,0,2,24
+Switzerland,CRAIG 2,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Switzerland,CRAIG 2,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Switzerland,CRAIG 2,Secretary of State,,1,REP,Max Engling,88,0,29,59
+Switzerland,CRAIG 2,Secretary of State,,1,DEM,Beau Bayh,42,0,6,36
+Switzerland,CRAIG 2,Secretary of State,,1,LBT,Lauri A. Shillings,3,0,1,2
+Switzerland,CRAIG 2,Secretary of State,,1,LIN,Greg Ballard,0,0,0,0
+Switzerland,CRAIG 2,Auditor of State,,1,REP,Elise Nieshalla,91,0,31,60
+Switzerland,CRAIG 2,Auditor of State,,1,DEM,Jessica Bailey,37,0,5,32
+Switzerland,CRAIG 2,Auditor of State,,1,LBT,John Schick,5,0,1,4
+Switzerland,CRAIG 2,Treasurer of State,,1,REP,Daniel Elliott,101,0,33,68
+Switzerland,CRAIG 2,Treasurer of State,,1,DEM,Coumba Kebe,31,0,5,26
+Switzerland,CRAIG 2,U.S. House,9,1,REP,Erin Houchin,94,0,30,64
+Switzerland,CRAIG 2,U.S. House,9,1,DEM,Brad A. Meyer,37,0,7,30
+Switzerland,CRAIG 2,U.S. House,9,1,LBT,Tonya L. Hudson,3,0,1,2
+Switzerland,CRAIG 2,State Senate,43,1,REP,Randall D. Maxwell,99,0,32,67
+Switzerland,CRAIG 2,State Senate,43,1,DEM,Byron E. Holland,36,0,6,30
+Switzerland,CRAIG 2,State House,68,1,REP,Garrett R. Bascom,102,0,31,71
+Switzerland,CRAIG 2,State House,68,1,DEM,Hunter B Collins,35,0,7,28
+Switzerland,CRAIG 2,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,REP,Michelle K. Hicks,81,0,29,52
+Switzerland,CRAIG 2,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,DEM,W. Gregory (GREG) Coy,65,0,9,56
+Switzerland,CRAIG 2,Prosecuting Attorney 91st Judicial Circuit,,1,REP,Ryan Marshall,105,0,34,71
+Switzerland,CRAIG 2,County Circuit Court Clerk,,1,REP,Karin S Dutkiewicz,92,0,31,61
+Switzerland,CRAIG 2,County Auditor,,1,REP,Gayle Sullivan,117,0,34,83
+Switzerland,CRAIG 2,County Sheriff,,1,REP,Clinton Earls,115,0,35,80
+Switzerland,CRAIG 2,County Assessor,,1,REP,David M Weitzel,66,0,24,42
+Switzerland,CRAIG 2,County Assessor,,1,DEM,Stacey Mathews,81,0,13,68
+Switzerland,CRAIG 2,County Commissioner District 3,,1,REP,Harold Scranton JR.,89,0,28,61
+Switzerland,CRAIG 2,County Commissioner District 3,,1,DEM,Teresa Bovard Lyons,53,0,9,44
+Switzerland,CRAIG 2,County Council District 3,,1,REP,Travis (TJ) Richards,107,0,33,74
+Switzerland,CRAIG 2,Craig Township Trustee,,1,REP,Travis Miller,111,0,35,76
+Switzerland,CRAIG 2,Craig Township Board Member,,3,REP,Randall Leap,69,0,22,47
+Switzerland,CRAIG 2,Craig Township Board Member,,3,REP,Teresa Lutz,44,0,13,31
+Switzerland,CRAIG 2,Craig Township Board Member,,3,REP,Brandon James Taylor,62,0,17,45
+Switzerland,CRAIG 2,School Board Member Craig,,1,REP,Cliff Meyer,93,0,28,65
+Switzerland,CRAIG 2,School Board Member Jefferson,,1,,Adam D Cole,83,0,23,60
+Switzerland,CRAIG 2,School Board Member Posey,,1,,Jon Bond,75,0,22,53
+Switzerland,CRAIG 2,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,63,0,17,46
+Switzerland,CRAIG 2,Court Of Appeals Judicial Retention - Fourth District,,1,,No,36,0,12,24
+Switzerland,CRAIG 2,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,65,0,18,47
+Switzerland,CRAIG 2,Court Of Appeals Judicial Retention - Fifth District,,1,,No,32,0,11,21
+Switzerland,CRAIG 2,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,63,0,19,44
+Switzerland,CRAIG 2,Retention Of Judge Of The Indiana Tax Court,,1,,No,34,0,10,24
+Switzerland,JEFFERSON 1 - OUTSIDE,Public Question #1,,1,,Yes,22,0,7,15
+Switzerland,JEFFERSON 1 - OUTSIDE,Public Question #1,,1,,No,7,0,2,5
+Switzerland,JEFFERSON 1 - OUTSIDE,Public Question #2,,1,,Yes,16,0,5,11
+Switzerland,JEFFERSON 1 - OUTSIDE,Public Question #2,,1,,No,12,0,4,8
+Switzerland,JEFFERSON 1 - OUTSIDE,Straight Party,,1,REP,Republican Party,16,0,5,11
+Switzerland,JEFFERSON 1 - OUTSIDE,Straight Party,,1,DEM,Democratic Party,3,0,1,2
+Switzerland,JEFFERSON 1 - OUTSIDE,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Switzerland,JEFFERSON 1 - OUTSIDE,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Switzerland,JEFFERSON 1 - OUTSIDE,Secretary of State,,1,REP,Max Engling,23,0,9,14
+Switzerland,JEFFERSON 1 - OUTSIDE,Secretary of State,,1,DEM,Beau Bayh,6,0,1,5
+Switzerland,JEFFERSON 1 - OUTSIDE,Secretary of State,,1,LBT,Lauri A. Shillings,0,0,0,0
+Switzerland,JEFFERSON 1 - OUTSIDE,Secretary of State,,1,LIN,Greg Ballard,1,0,0,1
+Switzerland,JEFFERSON 1 - OUTSIDE,Auditor of State,,1,REP,Elise Nieshalla,24,0,9,15
+Switzerland,JEFFERSON 1 - OUTSIDE,Auditor of State,,1,DEM,Jessica Bailey,6,0,1,5
+Switzerland,JEFFERSON 1 - OUTSIDE,Auditor of State,,1,LBT,John Schick,0,0,0,0
+Switzerland,JEFFERSON 1 - OUTSIDE,Treasurer of State,,1,REP,Daniel Elliott,26,0,9,17
+Switzerland,JEFFERSON 1 - OUTSIDE,Treasurer of State,,1,DEM,Coumba Kebe,4,0,1,3
+Switzerland,JEFFERSON 1 - OUTSIDE,U.S. House,9,1,REP,Erin Houchin,25,0,9,16
+Switzerland,JEFFERSON 1 - OUTSIDE,U.S. House,9,1,DEM,Brad A. Meyer,3,0,1,2
+Switzerland,JEFFERSON 1 - OUTSIDE,U.S. House,9,1,LBT,Tonya L. Hudson,1,0,0,1
+Switzerland,JEFFERSON 1 - OUTSIDE,State Senate,43,1,REP,Randall D. Maxwell,25,0,9,16
+Switzerland,JEFFERSON 1 - OUTSIDE,State Senate,43,1,DEM,Byron E. Holland,5,0,1,4
+Switzerland,JEFFERSON 1 - OUTSIDE,State House,68,1,REP,Garrett R. Bascom,25,0,9,16
+Switzerland,JEFFERSON 1 - OUTSIDE,State House,68,1,DEM,Hunter B Collins,5,0,1,4
+Switzerland,JEFFERSON 1 - OUTSIDE,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,REP,Michelle K. Hicks,19,0,5,14
+Switzerland,JEFFERSON 1 - OUTSIDE,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,DEM,W. Gregory (GREG) Coy,11,0,5,6
+Switzerland,JEFFERSON 1 - OUTSIDE,Prosecuting Attorney 91st Judicial Circuit,,1,REP,Ryan Marshall,23,0,8,15
+Switzerland,JEFFERSON 1 - OUTSIDE,County Circuit Court Clerk,,1,REP,Karin S Dutkiewicz,25,0,8,17
+Switzerland,JEFFERSON 1 - OUTSIDE,County Auditor,,1,REP,Gayle Sullivan,26,0,9,17
+Switzerland,JEFFERSON 1 - OUTSIDE,County Sheriff,,1,REP,Clinton Earls,25,0,9,16
+Switzerland,JEFFERSON 1 - OUTSIDE,County Assessor,,1,REP,David M Weitzel,18,0,5,13
+Switzerland,JEFFERSON 1 - OUTSIDE,County Assessor,,1,DEM,Stacey Mathews,12,0,5,7
+Switzerland,JEFFERSON 1 - OUTSIDE,County Commissioner District 3,,1,REP,Harold Scranton JR.,19,0,6,13
+Switzerland,JEFFERSON 1 - OUTSIDE,County Commissioner District 3,,1,DEM,Teresa Bovard Lyons,10,0,4,6
+Switzerland,JEFFERSON 1 - OUTSIDE,County Council District 1,,1,REP,Gayle A Rayles,26,0,9,17
+Switzerland,JEFFERSON 1 - OUTSIDE,County Council District 1,,1,DEM,Matthew J Conway,4,0,1,3
+Switzerland,JEFFERSON 1 - OUTSIDE,Jefferson Township Trustee,,1,REP,Wade Hughes,26,0,9,17
+Switzerland,JEFFERSON 1 - OUTSIDE,Jefferson Township Board Member,,3,REP,Deborah L (DEBBIE) Hickman,21,0,6,15
+Switzerland,JEFFERSON 1 - OUTSIDE,Jefferson Township Board Member,,3,REP,Paul Reagan,16,0,5,11
+Switzerland,JEFFERSON 1 - OUTSIDE,Jefferson Township Board Member,,3,REP,Rita L. Sullivan,16,0,4,12
+Switzerland,JEFFERSON 1 - OUTSIDE,Jefferson Township Board Member,,3,DEM,Carol Ann Sublett,6,0,2,4
+Switzerland,JEFFERSON 1 - OUTSIDE,School Board Member Craig,,1,REP,Cliff Meyer,26,0,9,17
+Switzerland,JEFFERSON 1 - OUTSIDE,School Board Member Jefferson,,1,,Adam D Cole,19,0,9,10
+Switzerland,JEFFERSON 1 - OUTSIDE,School Board Member Posey,,1,,Jon Bond,17,0,8,9
+Switzerland,JEFFERSON 1 - OUTSIDE,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,13,0,6,7
+Switzerland,JEFFERSON 1 - OUTSIDE,Court Of Appeals Judicial Retention - Fourth District,,1,,No,11,0,4,7
+Switzerland,JEFFERSON 1 - OUTSIDE,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,13,0,5,8
+Switzerland,JEFFERSON 1 - OUTSIDE,Court Of Appeals Judicial Retention - Fifth District,,1,,No,11,0,5,6
+Switzerland,JEFFERSON 1 - OUTSIDE,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,15,0,8,7
+Switzerland,JEFFERSON 1 - OUTSIDE,Retention Of Judge Of The Indiana Tax Court,,1,,No,9,0,2,7
+Switzerland,JEFFERSON 1 - VEVAY,Public Question #1,,1,,Yes,186,0,68,118
+Switzerland,JEFFERSON 1 - VEVAY,Public Question #1,,1,,No,86,0,27,59
+Switzerland,JEFFERSON 1 - VEVAY,Public Question #2,,1,,Yes,179,0,62,117
+Switzerland,JEFFERSON 1 - VEVAY,Public Question #2,,1,,No,96,0,33,63
+Switzerland,JEFFERSON 1 - VEVAY,Straight Party,,1,REP,Republican Party,82,0,37,45
+Switzerland,JEFFERSON 1 - VEVAY,Straight Party,,1,DEM,Democratic Party,45,0,15,30
+Switzerland,JEFFERSON 1 - VEVAY,Straight Party,,1,LBT,Libertarian Party,2,0,0,2
+Switzerland,JEFFERSON 1 - VEVAY,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Switzerland,JEFFERSON 1 - VEVAY,Secretary of State,,1,REP,Max Engling,167,0,69,98
+Switzerland,JEFFERSON 1 - VEVAY,Secretary of State,,1,DEM,Beau Bayh,122,0,32,90
+Switzerland,JEFFERSON 1 - VEVAY,Secretary of State,,1,LBT,Lauri A. Shillings,6,0,1,5
+Switzerland,JEFFERSON 1 - VEVAY,Secretary of State,,1,LIN,Greg Ballard,4,0,2,2
+Switzerland,JEFFERSON 1 - VEVAY,Auditor of State,,1,REP,Elise Nieshalla,174,0,71,103
+Switzerland,JEFFERSON 1 - VEVAY,Auditor of State,,1,DEM,Jessica Bailey,105,0,25,80
+Switzerland,JEFFERSON 1 - VEVAY,Auditor of State,,1,LBT,John Schick,11,0,5,6
+Switzerland,JEFFERSON 1 - VEVAY,Treasurer of State,,1,REP,Daniel Elliott,196,0,80,116
+Switzerland,JEFFERSON 1 - VEVAY,Treasurer of State,,1,DEM,Coumba Kebe,96,0,22,74
+Switzerland,JEFFERSON 1 - VEVAY,U.S. House,9,1,REP,Erin Houchin,191,0,80,111
+Switzerland,JEFFERSON 1 - VEVAY,U.S. House,9,1,DEM,Brad A. Meyer,100,0,23,77
+Switzerland,JEFFERSON 1 - VEVAY,U.S. House,9,1,LBT,Tonya L. Hudson,8,0,4,4
+Switzerland,JEFFERSON 1 - VEVAY,State Senate,43,1,REP,Randall D. Maxwell,201,0,84,117
+Switzerland,JEFFERSON 1 - VEVAY,State Senate,43,1,DEM,Byron E. Holland,97,0,22,75
+Switzerland,JEFFERSON 1 - VEVAY,State House,68,1,REP,Garrett R. Bascom,200,0,83,117
+Switzerland,JEFFERSON 1 - VEVAY,State House,68,1,DEM,Hunter B Collins,94,0,23,71
+Switzerland,JEFFERSON 1 - VEVAY,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,REP,Michelle K. Hicks,122,0,53,69
+Switzerland,JEFFERSON 1 - VEVAY,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,DEM,W. Gregory (GREG) Coy,187,0,54,133
+Switzerland,JEFFERSON 1 - VEVAY,Prosecuting Attorney 91st Judicial Circuit,,1,REP,Ryan Marshall,220,0,79,141
+Switzerland,JEFFERSON 1 - VEVAY,County Circuit Court Clerk,,1,REP,Karin S Dutkiewicz,203,0,84,119
+Switzerland,JEFFERSON 1 - VEVAY,County Auditor,,1,REP,Gayle Sullivan,252,0,92,160
+Switzerland,JEFFERSON 1 - VEVAY,County Sheriff,,1,REP,Clinton Earls,254,0,92,162
+Switzerland,JEFFERSON 1 - VEVAY,County Assessor,,1,REP,David M Weitzel,119,0,55,64
+Switzerland,JEFFERSON 1 - VEVAY,County Assessor,,1,DEM,Stacey Mathews,192,0,53,139
+Switzerland,JEFFERSON 1 - VEVAY,County Commissioner District 3,,1,REP,Harold Scranton JR.,183,0,66,117
+Switzerland,JEFFERSON 1 - VEVAY,County Commissioner District 3,,1,DEM,Teresa Bovard Lyons,117,0,38,79
+Switzerland,JEFFERSON 1 - VEVAY,County Council District 1,,1,REP,Gayle A Rayles,200,0,82,118
+Switzerland,JEFFERSON 1 - VEVAY,County Council District 1,,1,DEM,Matthew J Conway,102,0,24,78
+Switzerland,JEFFERSON 1 - VEVAY,Jefferson Township Trustee,,1,REP,Wade Hughes,264,0,96,168
+Switzerland,JEFFERSON 1 - VEVAY,Jefferson Township Board Member,,3,REP,Deborah L (DEBBIE) Hickman,207,0,68,139
+Switzerland,JEFFERSON 1 - VEVAY,Jefferson Township Board Member,,3,REP,Paul Reagan,116,0,45,71
+Switzerland,JEFFERSON 1 - VEVAY,Jefferson Township Board Member,,3,REP,Rita L. Sullivan,216,0,71,145
+Switzerland,JEFFERSON 1 - VEVAY,Jefferson Township Board Member,,3,DEM,Carol Ann Sublett,128,0,32,96
+Switzerland,JEFFERSON 1 - VEVAY,School Board Member Craig,,1,REP,Cliff Meyer,222,0,86,136
+Switzerland,JEFFERSON 1 - VEVAY,School Board Member Jefferson,,1,,Adam D Cole,228,0,78,150
+Switzerland,JEFFERSON 1 - VEVAY,School Board Member Posey,,1,,Jon Bond,182,0,58,124
+Switzerland,JEFFERSON 1 - VEVAY,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,148,0,44,104
+Switzerland,JEFFERSON 1 - VEVAY,Court Of Appeals Judicial Retention - Fourth District,,1,,No,60,0,23,37
+Switzerland,JEFFERSON 1 - VEVAY,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,149,0,46,103
+Switzerland,JEFFERSON 1 - VEVAY,Court Of Appeals Judicial Retention - Fifth District,,1,,No,53,0,20,33
+Switzerland,JEFFERSON 1 - VEVAY,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,149,0,50,99
+Switzerland,JEFFERSON 1 - VEVAY,Retention Of Judge Of The Indiana Tax Court,,1,,No,44,0,15,29
+Switzerland,JEFFERSON 2 - OUTSIDE,Public Question #1,,1,,Yes,117,0,39,78
+Switzerland,JEFFERSON 2 - OUTSIDE,Public Question #1,,1,,No,58,0,20,38
+Switzerland,JEFFERSON 2 - OUTSIDE,Public Question #2,,1,,Yes,116,0,42,74
+Switzerland,JEFFERSON 2 - OUTSIDE,Public Question #2,,1,,No,58,0,18,40
+Switzerland,JEFFERSON 2 - OUTSIDE,Straight Party,,1,REP,Republican Party,64,0,27,37
+Switzerland,JEFFERSON 2 - OUTSIDE,Straight Party,,1,DEM,Democratic Party,21,0,5,16
+Switzerland,JEFFERSON 2 - OUTSIDE,Straight Party,,1,LBT,Libertarian Party,1,0,0,1
+Switzerland,JEFFERSON 2 - OUTSIDE,Straight Party,,1,LIN,Lincoln Party,1,0,0,1
+Switzerland,JEFFERSON 2 - OUTSIDE,Secretary of State,,1,REP,Max Engling,103,0,43,60
+Switzerland,JEFFERSON 2 - OUTSIDE,Secretary of State,,1,DEM,Beau Bayh,89,0,21,68
+Switzerland,JEFFERSON 2 - OUTSIDE,Secretary of State,,1,LBT,Lauri A. Shillings,4,0,3,1
+Switzerland,JEFFERSON 2 - OUTSIDE,Secretary of State,,1,LIN,Greg Ballard,3,0,1,2
+Switzerland,JEFFERSON 2 - OUTSIDE,Auditor of State,,1,REP,Elise Nieshalla,111,0,45,66
+Switzerland,JEFFERSON 2 - OUTSIDE,Auditor of State,,1,DEM,Jessica Bailey,82,0,19,63
+Switzerland,JEFFERSON 2 - OUTSIDE,Auditor of State,,1,LBT,John Schick,3,0,2,1
+Switzerland,JEFFERSON 2 - OUTSIDE,Treasurer of State,,1,REP,Daniel Elliott,120,0,45,75
+Switzerland,JEFFERSON 2 - OUTSIDE,Treasurer of State,,1,DEM,Coumba Kebe,74,0,20,54
+Switzerland,JEFFERSON 2 - OUTSIDE,U.S. House,9,1,REP,Erin Houchin,122,0,48,74
+Switzerland,JEFFERSON 2 - OUTSIDE,U.S. House,9,1,DEM,Brad A. Meyer,80,0,20,60
+Switzerland,JEFFERSON 2 - OUTSIDE,U.S. House,9,1,LBT,Tonya L. Hudson,0,0,0,0
+Switzerland,JEFFERSON 2 - OUTSIDE,State Senate,43,1,REP,Randall D. Maxwell,120,0,44,76
+Switzerland,JEFFERSON 2 - OUTSIDE,State Senate,43,1,DEM,Byron E. Holland,80,0,23,57
+Switzerland,JEFFERSON 2 - OUTSIDE,State House,68,1,REP,Garrett R. Bascom,121,0,49,72
+Switzerland,JEFFERSON 2 - OUTSIDE,State House,68,1,DEM,Hunter B Collins,79,0,18,61
+Switzerland,JEFFERSON 2 - OUTSIDE,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,REP,Michelle K. Hicks,88,0,35,53
+Switzerland,JEFFERSON 2 - OUTSIDE,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,DEM,W. Gregory (GREG) Coy,118,0,34,84
+Switzerland,JEFFERSON 2 - OUTSIDE,Prosecuting Attorney 91st Judicial Circuit,,1,REP,Ryan Marshall,146,0,54,92
+Switzerland,JEFFERSON 2 - OUTSIDE,County Circuit Court Clerk,,1,REP,Karin S Dutkiewicz,127,0,45,82
+Switzerland,JEFFERSON 2 - OUTSIDE,County Auditor,,1,REP,Gayle Sullivan,175,0,62,113
+Switzerland,JEFFERSON 2 - OUTSIDE,County Sheriff,,1,REP,Clinton Earls,177,0,61,116
+Switzerland,JEFFERSON 2 - OUTSIDE,County Assessor,,1,REP,David M Weitzel,68,0,31,37
+Switzerland,JEFFERSON 2 - OUTSIDE,County Assessor,,1,DEM,Stacey Mathews,138,0,38,100
+Switzerland,JEFFERSON 2 - OUTSIDE,County Commissioner District 3,,1,REP,Harold Scranton JR.,118,0,46,72
+Switzerland,JEFFERSON 2 - OUTSIDE,County Commissioner District 3,,1,DEM,Teresa Bovard Lyons,81,0,19,62
+Switzerland,JEFFERSON 2 - OUTSIDE,County Council District 1,,1,REP,Gayle A Rayles,132,0,48,84
+Switzerland,JEFFERSON 2 - OUTSIDE,County Council District 1,,1,DEM,Matthew J Conway,68,0,18,50
+Switzerland,JEFFERSON 2 - OUTSIDE,Jefferson Township Trustee,,1,REP,Wade Hughes,166,0,59,107
+Switzerland,JEFFERSON 2 - OUTSIDE,Jefferson Township Board Member,,3,REP,Deborah L (DEBBIE) Hickman,107,0,36,71
+Switzerland,JEFFERSON 2 - OUTSIDE,Jefferson Township Board Member,,3,REP,Paul Reagan,70,0,20,50
+Switzerland,JEFFERSON 2 - OUTSIDE,Jefferson Township Board Member,,3,REP,Rita L. Sullivan,142,0,46,96
+Switzerland,JEFFERSON 2 - OUTSIDE,Jefferson Township Board Member,,3,DEM,Carol Ann Sublett,88,0,22,66
+Switzerland,JEFFERSON 2 - OUTSIDE,School Board Member Craig,,1,REP,Cliff Meyer,150,0,56,94
+Switzerland,JEFFERSON 2 - OUTSIDE,School Board Member Jefferson,,1,,Adam D Cole,149,0,48,101
+Switzerland,JEFFERSON 2 - OUTSIDE,School Board Member Posey,,1,,Jon Bond,121,0,38,83
+Switzerland,JEFFERSON 2 - OUTSIDE,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,100,0,36,64
+Switzerland,JEFFERSON 2 - OUTSIDE,Court Of Appeals Judicial Retention - Fourth District,,1,,No,51,0,20,31
+Switzerland,JEFFERSON 2 - OUTSIDE,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,96,0,33,63
+Switzerland,JEFFERSON 2 - OUTSIDE,Court Of Appeals Judicial Retention - Fifth District,,1,,No,49,0,20,29
+Switzerland,JEFFERSON 2 - OUTSIDE,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,89,0,31,58
+Switzerland,JEFFERSON 2 - OUTSIDE,Retention Of Judge Of The Indiana Tax Court,,1,,No,50,0,19,31
+Switzerland,JEFFERSON 2 - VEVAY,Public Question #1,,1,,Yes,105,0,48,57
+Switzerland,JEFFERSON 2 - VEVAY,Public Question #1,,1,,No,58,0,25,33
+Switzerland,JEFFERSON 2 - VEVAY,Public Question #2,,1,,Yes,109,0,51,58
+Switzerland,JEFFERSON 2 - VEVAY,Public Question #2,,1,,No,58,0,21,37
+Switzerland,JEFFERSON 2 - VEVAY,Straight Party,,1,REP,Republican Party,39,0,19,20
+Switzerland,JEFFERSON 2 - VEVAY,Straight Party,,1,DEM,Democratic Party,40,0,12,28
+Switzerland,JEFFERSON 2 - VEVAY,Straight Party,,1,LBT,Libertarian Party,2,0,2,0
+Switzerland,JEFFERSON 2 - VEVAY,Straight Party,,1,LIN,Lincoln Party,2,0,2,0
+Switzerland,JEFFERSON 2 - VEVAY,Secretary of State,,1,REP,Max Engling,73,0,35,38
+Switzerland,JEFFERSON 2 - VEVAY,Secretary of State,,1,DEM,Beau Bayh,97,0,33,64
+Switzerland,JEFFERSON 2 - VEVAY,Secretary of State,,1,LBT,Lauri A. Shillings,7,0,5,2
+Switzerland,JEFFERSON 2 - VEVAY,Secretary of State,,1,LIN,Greg Ballard,3,0,3,0
+Switzerland,JEFFERSON 2 - VEVAY,Auditor of State,,1,REP,Elise Nieshalla,81,0,36,45
+Switzerland,JEFFERSON 2 - VEVAY,Auditor of State,,1,DEM,Jessica Bailey,87,0,32,55
+Switzerland,JEFFERSON 2 - VEVAY,Auditor of State,,1,LBT,John Schick,5,0,4,1
+Switzerland,JEFFERSON 2 - VEVAY,Treasurer of State,,1,REP,Daniel Elliott,99,0,51,48
+Switzerland,JEFFERSON 2 - VEVAY,Treasurer of State,,1,DEM,Coumba Kebe,77,0,24,53
+Switzerland,JEFFERSON 2 - VEVAY,U.S. House,9,1,REP,Erin Houchin,95,0,44,51
+Switzerland,JEFFERSON 2 - VEVAY,U.S. House,9,1,DEM,Brad A. Meyer,82,0,30,52
+Switzerland,JEFFERSON 2 - VEVAY,U.S. House,9,1,LBT,Tonya L. Hudson,2,0,1,1
+Switzerland,JEFFERSON 2 - VEVAY,State Senate,43,1,REP,Randall D. Maxwell,94,0,47,47
+Switzerland,JEFFERSON 2 - VEVAY,State Senate,43,1,DEM,Byron E. Holland,84,0,28,56
+Switzerland,JEFFERSON 2 - VEVAY,State House,68,1,REP,Garrett R. Bascom,95,0,45,50
+Switzerland,JEFFERSON 2 - VEVAY,State House,68,1,DEM,Hunter B Collins,82,0,29,53
+Switzerland,JEFFERSON 2 - VEVAY,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,REP,Michelle K. Hicks,59,0,31,28
+Switzerland,JEFFERSON 2 - VEVAY,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,DEM,W. Gregory (GREG) Coy,125,0,48,77
+Switzerland,JEFFERSON 2 - VEVAY,Prosecuting Attorney 91st Judicial Circuit,,1,REP,Ryan Marshall,122,0,56,66
+Switzerland,JEFFERSON 2 - VEVAY,County Circuit Court Clerk,,1,REP,Karin S Dutkiewicz,107,0,48,59
+Switzerland,JEFFERSON 2 - VEVAY,County Auditor,,1,REP,Gayle Sullivan,132,0,59,73
+Switzerland,JEFFERSON 2 - VEVAY,County Sheriff,,1,REP,Clinton Earls,131,0,63,68
+Switzerland,JEFFERSON 2 - VEVAY,County Assessor,,1,REP,David M Weitzel,60,0,31,29
+Switzerland,JEFFERSON 2 - VEVAY,County Assessor,,1,DEM,Stacey Mathews,121,0,47,74
+Switzerland,JEFFERSON 2 - VEVAY,County Commissioner District 3,,1,REP,Harold Scranton JR.,81,0,37,44
+Switzerland,JEFFERSON 2 - VEVAY,County Commissioner District 3,,1,DEM,Teresa Bovard Lyons,99,0,39,60
+Switzerland,JEFFERSON 2 - VEVAY,County Council District 1,,1,REP,Gayle A Rayles,92,0,43,49
+Switzerland,JEFFERSON 2 - VEVAY,County Council District 1,,1,DEM,Matthew J Conway,90,0,35,55
+Switzerland,JEFFERSON 2 - VEVAY,Jefferson Township Trustee,,1,REP,Wade Hughes,143,0,66,77
+Switzerland,JEFFERSON 2 - VEVAY,Jefferson Township Board Member,,3,REP,Deborah L (DEBBIE) Hickman,90,0,45,45
+Switzerland,JEFFERSON 2 - VEVAY,Jefferson Township Board Member,,3,REP,Paul Reagan,63,0,32,31
+Switzerland,JEFFERSON 2 - VEVAY,Jefferson Township Board Member,,3,REP,Rita L. Sullivan,96,0,45,51
+Switzerland,JEFFERSON 2 - VEVAY,Jefferson Township Board Member,,3,DEM,Carol Ann Sublett,83,0,28,55
+Switzerland,JEFFERSON 2 - VEVAY,School Board Member Craig,,1,REP,Cliff Meyer,110,0,55,55
+Switzerland,JEFFERSON 2 - VEVAY,School Board Member Jefferson,,1,,Adam D Cole,115,0,50,65
+Switzerland,JEFFERSON 2 - VEVAY,School Board Member Posey,,1,,Jon Bond,104,0,47,57
+Switzerland,JEFFERSON 2 - VEVAY,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,76,0,36,40
+Switzerland,JEFFERSON 2 - VEVAY,Court Of Appeals Judicial Retention - Fourth District,,1,,No,47,0,19,28
+Switzerland,JEFFERSON 2 - VEVAY,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,70,0,36,34
+Switzerland,JEFFERSON 2 - VEVAY,Court Of Appeals Judicial Retention - Fifth District,,1,,No,43,0,18,25
+Switzerland,JEFFERSON 2 - VEVAY,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,73,0,37,36
+Switzerland,JEFFERSON 2 - VEVAY,Retention Of Judge Of The Indiana Tax Court,,1,,No,40,0,15,25
+Switzerland,JEFFERSON 3,Public Question #1,,1,,Yes,150,0,56,94
+Switzerland,JEFFERSON 3,Public Question #1,,1,,No,67,0,25,42
+Switzerland,JEFFERSON 3,Public Question #2,,1,,Yes,142,0,49,93
+Switzerland,JEFFERSON 3,Public Question #2,,1,,No,72,0,32,40
+Switzerland,JEFFERSON 3,Straight Party,,1,REP,Republican Party,85,0,42,43
+Switzerland,JEFFERSON 3,Straight Party,,1,DEM,Democratic Party,35,0,10,25
+Switzerland,JEFFERSON 3,Straight Party,,1,LBT,Libertarian Party,1,0,0,1
+Switzerland,JEFFERSON 3,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Switzerland,JEFFERSON 3,Secretary of State,,1,REP,Max Engling,144,0,65,79
+Switzerland,JEFFERSON 3,Secretary of State,,1,DEM,Beau Bayh,87,0,21,66
+Switzerland,JEFFERSON 3,Secretary of State,,1,LBT,Lauri A. Shillings,3,0,0,3
+Switzerland,JEFFERSON 3,Secretary of State,,1,LIN,Greg Ballard,3,0,0,3
+Switzerland,JEFFERSON 3,Auditor of State,,1,REP,Elise Nieshalla,152,0,67,85
+Switzerland,JEFFERSON 3,Auditor of State,,1,DEM,Jessica Bailey,76,0,17,59
+Switzerland,JEFFERSON 3,Auditor of State,,1,LBT,John Schick,6,0,2,4
+Switzerland,JEFFERSON 3,Treasurer of State,,1,REP,Daniel Elliott,166,0,69,97
+Switzerland,JEFFERSON 3,Treasurer of State,,1,DEM,Coumba Kebe,69,0,17,52
+Switzerland,JEFFERSON 3,U.S. House,9,1,REP,Erin Houchin,157,0,69,88
+Switzerland,JEFFERSON 3,U.S. House,9,1,DEM,Brad A. Meyer,76,0,18,58
+Switzerland,JEFFERSON 3,U.S. House,9,1,LBT,Tonya L. Hudson,2,0,0,2
+Switzerland,JEFFERSON 3,State Senate,43,1,REP,Randall D. Maxwell,165,0,67,98
+Switzerland,JEFFERSON 3,State Senate,43,1,DEM,Byron E. Holland,73,0,19,54
+Switzerland,JEFFERSON 3,State House,68,1,REP,Garrett R. Bascom,165,0,69,96
+Switzerland,JEFFERSON 3,State House,68,1,DEM,Hunter B Collins,72,0,18,54
+Switzerland,JEFFERSON 3,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,REP,Michelle K. Hicks,116,0,50,66
+Switzerland,JEFFERSON 3,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,DEM,W. Gregory (GREG) Coy,125,0,37,88
+Switzerland,JEFFERSON 3,Prosecuting Attorney 91st Judicial Circuit,,1,REP,Ryan Marshall,189,0,77,112
+Switzerland,JEFFERSON 3,County Circuit Court Clerk,,1,REP,Karin S Dutkiewicz,178,0,74,104
+Switzerland,JEFFERSON 3,County Auditor,,1,REP,Gayle Sullivan,199,0,75,124
+Switzerland,JEFFERSON 3,County Sheriff,,1,REP,Clinton Earls,199,0,77,122
+Switzerland,JEFFERSON 3,County Assessor,,1,REP,David M Weitzel,112,0,54,58
+Switzerland,JEFFERSON 3,County Assessor,,1,DEM,Stacey Mathews,130,0,33,97
+Switzerland,JEFFERSON 3,County Commissioner District 3,,1,REP,Harold Scranton JR.,157,0,68,89
+Switzerland,JEFFERSON 3,County Commissioner District 3,,1,DEM,Teresa Bovard Lyons,80,0,19,61
+Switzerland,JEFFERSON 3,County Council District 2,,1,REP,Chris Jaworski,140,0,63,77
+Switzerland,JEFFERSON 3,County Council District 2,,1,DEM,Vicky L Hinman,97,0,23,74
+Switzerland,JEFFERSON 3,Jefferson Township Trustee,,1,REP,Wade Hughes,195,0,76,119
+Switzerland,JEFFERSON 3,Jefferson Township Board Member,,3,REP,Deborah L (DEBBIE) Hickman,137,0,53,84
+Switzerland,JEFFERSON 3,Jefferson Township Board Member,,3,REP,Paul Reagan,85,0,40,45
+Switzerland,JEFFERSON 3,Jefferson Township Board Member,,3,REP,Rita L. Sullivan,149,0,46,103
+Switzerland,JEFFERSON 3,Jefferson Township Board Member,,3,DEM,Carol Ann Sublett,100,0,29,71
+Switzerland,JEFFERSON 3,School Board Member Craig,,1,REP,Cliff Meyer,173,0,70,103
+Switzerland,JEFFERSON 3,School Board Member Jefferson,,1,,Adam D Cole,171,0,59,112
+Switzerland,JEFFERSON 3,School Board Member Posey,,1,,Jon Bond,136,0,52,84
+Switzerland,JEFFERSON 3,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,119,0,42,77
+Switzerland,JEFFERSON 3,Court Of Appeals Judicial Retention - Fourth District,,1,,No,58,0,20,38
+Switzerland,JEFFERSON 3,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,109,0,43,66
+Switzerland,JEFFERSON 3,Court Of Appeals Judicial Retention - Fifth District,,1,,No,61,0,20,41
+Switzerland,JEFFERSON 3,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,117,0,45,72
+Switzerland,JEFFERSON 3,Retention Of Judge Of The Indiana Tax Court,,1,,No,59,0,19,40
+Switzerland,PLEASANT 1,Public Question #1,,1,,Yes,61,0,26,35
+Switzerland,PLEASANT 1,Public Question #1,,1,,No,32,0,12,20
+Switzerland,PLEASANT 1,Public Question #2,,1,,Yes,53,0,25,28
+Switzerland,PLEASANT 1,Public Question #2,,1,,No,43,0,14,29
+Switzerland,PLEASANT 1,Straight Party,,1,REP,Republican Party,45,0,20,25
+Switzerland,PLEASANT 1,Straight Party,,1,DEM,Democratic Party,14,0,3,11
+Switzerland,PLEASANT 1,Straight Party,,1,LBT,Libertarian Party,1,0,0,1
+Switzerland,PLEASANT 1,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Switzerland,PLEASANT 1,Secretary of State,,1,REP,Max Engling,72,0,31,41
+Switzerland,PLEASANT 1,Secretary of State,,1,DEM,Beau Bayh,29,0,9,20
+Switzerland,PLEASANT 1,Secretary of State,,1,LBT,Lauri A. Shillings,4,0,1,3
+Switzerland,PLEASANT 1,Secretary of State,,1,LIN,Greg Ballard,2,0,1,1
+Switzerland,PLEASANT 1,Auditor of State,,1,REP,Elise Nieshalla,73,0,32,41
+Switzerland,PLEASANT 1,Auditor of State,,1,DEM,Jessica Bailey,28,0,9,19
+Switzerland,PLEASANT 1,Auditor of State,,1,LBT,John Schick,3,0,0,3
+Switzerland,PLEASANT 1,Treasurer of State,,1,REP,Daniel Elliott,78,0,33,45
+Switzerland,PLEASANT 1,Treasurer of State,,1,DEM,Coumba Kebe,27,0,8,19
+Switzerland,PLEASANT 1,U.S. House,9,1,REP,Erin Houchin,78,0,33,45
+Switzerland,PLEASANT 1,U.S. House,9,1,DEM,Brad A. Meyer,28,0,9,19
+Switzerland,PLEASANT 1,U.S. House,9,1,LBT,Tonya L. Hudson,2,0,1,1
+Switzerland,PLEASANT 1,State Senate,43,1,REP,Randall D. Maxwell,78,0,33,45
+Switzerland,PLEASANT 1,State Senate,43,1,DEM,Byron E. Holland,31,0,10,21
+Switzerland,PLEASANT 1,State House,68,1,REP,Garrett R. Bascom,78,0,33,45
+Switzerland,PLEASANT 1,State House,68,1,DEM,Hunter B Collins,30,0,10,20
+Switzerland,PLEASANT 1,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,REP,Michelle K. Hicks,67,0,30,37
+Switzerland,PLEASANT 1,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,DEM,W. Gregory (GREG) Coy,42,0,13,29
+Switzerland,PLEASANT 1,Prosecuting Attorney 91st Judicial Circuit,,1,REP,Ryan Marshall,92,0,38,54
+Switzerland,PLEASANT 1,County Circuit Court Clerk,,1,REP,Karin S Dutkiewicz,85,0,37,48
+Switzerland,PLEASANT 1,County Auditor,,1,REP,Gayle Sullivan,93,0,40,53
+Switzerland,PLEASANT 1,County Sheriff,,1,REP,Clinton Earls,94,0,39,55
+Switzerland,PLEASANT 1,County Assessor,,1,REP,David M Weitzel,55,0,22,33
+Switzerland,PLEASANT 1,County Assessor,,1,DEM,Stacey Mathews,54,0,21,33
+Switzerland,PLEASANT 1,County Commissioner District 3,,1,REP,Harold Scranton JR.,69,0,31,38
+Switzerland,PLEASANT 1,County Commissioner District 3,,1,DEM,Teresa Bovard Lyons,40,0,12,28
+Switzerland,PLEASANT 1,County Council District 3,,1,REP,Travis (TJ) Richards,94,0,40,54
+Switzerland,PLEASANT 1,Pleasant Township Trustee,,1,REP,Karen Hall,95,0,39,56
+Switzerland,PLEASANT 1,Pleasant Township Board Member,,3,REP,Donald Morton,67,0,27,40
+Switzerland,PLEASANT 1,Pleasant Township Board Member,,3,REP,Jim Phipps,62,0,22,40
+Switzerland,PLEASANT 1,Pleasant Township Board Member,,3,REP,Robert Dale Richards,56,0,23,33
+Switzerland,PLEASANT 1,Pleasant Township Board Member,,3,DEM,David E Christman,39,0,13,26
+Switzerland,PLEASANT 1,School Board Member Craig,,1,REP,Cliff Meyer,82,0,36,46
+Switzerland,PLEASANT 1,School Board Member Jefferson,,1,,Adam D Cole,76,0,34,42
+Switzerland,PLEASANT 1,School Board Member Posey,,1,,Jon Bond,65,0,30,35
+Switzerland,PLEASANT 1,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,53,0,27,26
+Switzerland,PLEASANT 1,Court Of Appeals Judicial Retention - Fourth District,,1,,No,30,0,10,20
+Switzerland,PLEASANT 1,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,54,0,29,25
+Switzerland,PLEASANT 1,Court Of Appeals Judicial Retention - Fifth District,,1,,No,28,0,8,20
+Switzerland,PLEASANT 1,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,55,0,29,26
+Switzerland,PLEASANT 1,Retention Of Judge Of The Indiana Tax Court,,1,,No,26,0,7,19
+Switzerland,PLEASANT 2,Public Question #1,,1,,Yes,117,0,50,67
+Switzerland,PLEASANT 2,Public Question #1,,1,,No,63,0,21,42
+Switzerland,PLEASANT 2,Public Question #2,,1,,Yes,116,0,47,69
+Switzerland,PLEASANT 2,Public Question #2,,1,,No,62,0,23,39
+Switzerland,PLEASANT 2,Straight Party,,1,REP,Republican Party,72,0,35,37
+Switzerland,PLEASANT 2,Straight Party,,1,DEM,Democratic Party,9,0,3,6
+Switzerland,PLEASANT 2,Straight Party,,1,LBT,Libertarian Party,2,0,2,0
+Switzerland,PLEASANT 2,Straight Party,,1,LIN,Lincoln Party,1,0,1,0
+Switzerland,PLEASANT 2,Secretary of State,,1,REP,Max Engling,134,0,58,76
+Switzerland,PLEASANT 2,Secretary of State,,1,DEM,Beau Bayh,47,0,16,31
+Switzerland,PLEASANT 2,Secretary of State,,1,LBT,Lauri A. Shillings,6,0,1,5
+Switzerland,PLEASANT 2,Secretary of State,,1,LIN,Greg Ballard,3,0,1,2
+Switzerland,PLEASANT 2,Auditor of State,,1,REP,Elise Nieshalla,142,0,57,85
+Switzerland,PLEASANT 2,Auditor of State,,1,DEM,Jessica Bailey,40,0,13,27
+Switzerland,PLEASANT 2,Auditor of State,,1,LBT,John Schick,6,0,4,2
+Switzerland,PLEASANT 2,Treasurer of State,,1,REP,Daniel Elliott,151,0,61,90
+Switzerland,PLEASANT 2,Treasurer of State,,1,DEM,Coumba Kebe,36,0,13,23
+Switzerland,PLEASANT 2,U.S. House,9,1,REP,Erin Houchin,148,0,61,87
+Switzerland,PLEASANT 2,U.S. House,9,1,DEM,Brad A. Meyer,37,0,14,23
+Switzerland,PLEASANT 2,U.S. House,9,1,LBT,Tonya L. Hudson,8,0,3,5
+Switzerland,PLEASANT 2,State Senate,43,1,REP,Randall D. Maxwell,148,0,59,89
+Switzerland,PLEASANT 2,State Senate,43,1,DEM,Byron E. Holland,41,0,15,26
+Switzerland,PLEASANT 2,State House,68,1,REP,Garrett R. Bascom,149,0,61,88
+Switzerland,PLEASANT 2,State House,68,1,DEM,Hunter B Collins,40,0,15,25
+Switzerland,PLEASANT 2,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,REP,Michelle K. Hicks,119,0,50,69
+Switzerland,PLEASANT 2,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,DEM,W. Gregory (GREG) Coy,81,0,28,53
+Switzerland,PLEASANT 2,Prosecuting Attorney 91st Judicial Circuit,,1,REP,Ryan Marshall,165,0,69,96
+Switzerland,PLEASANT 2,County Circuit Court Clerk,,1,REP,Karin S Dutkiewicz,150,0,64,86
+Switzerland,PLEASANT 2,County Auditor,,1,REP,Gayle Sullivan,164,0,68,96
+Switzerland,PLEASANT 2,County Sheriff,,1,REP,Clinton Earls,172,0,68,104
+Switzerland,PLEASANT 2,County Assessor,,1,REP,David M Weitzel,88,0,37,51
+Switzerland,PLEASANT 2,County Assessor,,1,DEM,Stacey Mathews,109,0,38,71
+Switzerland,PLEASANT 2,County Commissioner District 3,,1,REP,Harold Scranton JR.,142,0,56,86
+Switzerland,PLEASANT 2,County Commissioner District 3,,1,DEM,Teresa Bovard Lyons,53,0,19,34
+Switzerland,PLEASANT 2,County Council District 3,,1,REP,Travis (TJ) Richards,162,0,64,98
+Switzerland,PLEASANT 2,Pleasant Township Trustee,,1,REP,Karen Hall,173,0,66,107
+Switzerland,PLEASANT 2,Pleasant Township Board Member,,3,REP,Donald Morton,145,0,57,88
+Switzerland,PLEASANT 2,Pleasant Township Board Member,,3,REP,Jim Phipps,83,0,33,50
+Switzerland,PLEASANT 2,Pleasant Township Board Member,,3,REP,Robert Dale Richards,92,0,37,55
+Switzerland,PLEASANT 2,Pleasant Township Board Member,,3,DEM,David E Christman,87,0,28,59
+Switzerland,PLEASANT 2,School Board Member Craig,,1,REP,Cliff Meyer,150,0,62,88
+Switzerland,PLEASANT 2,School Board Member Jefferson,,1,,Adam D Cole,136,0,50,86
+Switzerland,PLEASANT 2,School Board Member Posey,,1,,Jon Bond,111,0,42,69
+Switzerland,PLEASANT 2,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,93,0,40,53
+Switzerland,PLEASANT 2,Court Of Appeals Judicial Retention - Fourth District,,1,,No,46,0,16,30
+Switzerland,PLEASANT 2,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,99,0,44,55
+Switzerland,PLEASANT 2,Court Of Appeals Judicial Retention - Fifth District,,1,,No,38,0,11,27
+Switzerland,PLEASANT 2,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,98,0,41,57
+Switzerland,PLEASANT 2,Retention Of Judge Of The Indiana Tax Court,,1,,No,36,0,12,24
+Switzerland,POSEY 1 - OUTSIDE,Public Question #1,,1,,Yes,55,0,31,24
+Switzerland,POSEY 1 - OUTSIDE,Public Question #1,,1,,No,24,0,9,15
+Switzerland,POSEY 1 - OUTSIDE,Public Question #2,,1,,Yes,53,0,27,26
+Switzerland,POSEY 1 - OUTSIDE,Public Question #2,,1,,No,25,0,10,15
+Switzerland,POSEY 1 - OUTSIDE,Straight Party,,1,REP,Republican Party,40,0,25,15
+Switzerland,POSEY 1 - OUTSIDE,Straight Party,,1,DEM,Democratic Party,15,0,8,7
+Switzerland,POSEY 1 - OUTSIDE,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Switzerland,POSEY 1 - OUTSIDE,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Switzerland,POSEY 1 - OUTSIDE,Secretary of State,,1,REP,Max Engling,61,0,29,32
+Switzerland,POSEY 1 - OUTSIDE,Secretary of State,,1,DEM,Beau Bayh,21,0,10,11
+Switzerland,POSEY 1 - OUTSIDE,Secretary of State,,1,LBT,Lauri A. Shillings,0,0,0,0
+Switzerland,POSEY 1 - OUTSIDE,Secretary of State,,1,LIN,Greg Ballard,1,0,0,1
+Switzerland,POSEY 1 - OUTSIDE,Auditor of State,,1,REP,Elise Nieshalla,61,0,29,32
+Switzerland,POSEY 1 - OUTSIDE,Auditor of State,,1,DEM,Jessica Bailey,23,0,11,12
+Switzerland,POSEY 1 - OUTSIDE,Auditor of State,,1,LBT,John Schick,0,0,0,0
+Switzerland,POSEY 1 - OUTSIDE,Treasurer of State,,1,REP,Daniel Elliott,61,0,29,32
+Switzerland,POSEY 1 - OUTSIDE,Treasurer of State,,1,DEM,Coumba Kebe,21,0,10,11
+Switzerland,POSEY 1 - OUTSIDE,U.S. House,9,1,REP,Erin Houchin,65,0,32,33
+Switzerland,POSEY 1 - OUTSIDE,U.S. House,9,1,DEM,Brad A. Meyer,18,0,8,10
+Switzerland,POSEY 1 - OUTSIDE,U.S. House,9,1,LBT,Tonya L. Hudson,1,0,1,0
+Switzerland,POSEY 1 - OUTSIDE,State Senate,43,1,REP,Randall D. Maxwell,64,0,31,33
+Switzerland,POSEY 1 - OUTSIDE,State Senate,43,1,DEM,Byron E. Holland,20,0,10,10
+Switzerland,POSEY 1 - OUTSIDE,State House,68,1,REP,Garrett R. Bascom,65,0,31,34
+Switzerland,POSEY 1 - OUTSIDE,State House,68,1,DEM,Hunter B Collins,18,0,9,9
+Switzerland,POSEY 1 - OUTSIDE,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,REP,Michelle K. Hicks,52,0,26,26
+Switzerland,POSEY 1 - OUTSIDE,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,DEM,W. Gregory (GREG) Coy,33,0,15,18
+Switzerland,POSEY 1 - OUTSIDE,Prosecuting Attorney 91st Judicial Circuit,,1,REP,Ryan Marshall,65,0,34,31
+Switzerland,POSEY 1 - OUTSIDE,County Circuit Court Clerk,,1,REP,Karin S Dutkiewicz,67,0,34,33
+Switzerland,POSEY 1 - OUTSIDE,County Auditor,,1,REP,Gayle Sullivan,64,0,33,31
+Switzerland,POSEY 1 - OUTSIDE,County Sheriff,,1,REP,Clinton Earls,66,0,35,31
+Switzerland,POSEY 1 - OUTSIDE,County Assessor,,1,REP,David M Weitzel,51,0,28,23
+Switzerland,POSEY 1 - OUTSIDE,County Assessor,,1,DEM,Stacey Mathews,32,0,12,20
+Switzerland,POSEY 1 - OUTSIDE,County Commissioner District 3,,1,REP,Harold Scranton JR.,58,0,30,28
+Switzerland,POSEY 1 - OUTSIDE,County Commissioner District 3,,1,DEM,Teresa Bovard Lyons,27,0,11,16
+Switzerland,POSEY 1 - OUTSIDE,County Council District 2,,1,REP,Chris Jaworski,60,0,29,31
+Switzerland,POSEY 1 - OUTSIDE,County Council District 2,,1,DEM,Vicky L Hinman,24,0,11,13
+Switzerland,POSEY 1 - OUTSIDE,Posey Township Trustee,,1,REP,Joey Rider,70,0,35,35
+Switzerland,POSEY 1 - OUTSIDE,Posey Township Board Member,,3,REP,Jill A Hutcherson,61,0,29,32
+Switzerland,POSEY 1 - OUTSIDE,Posey Township Board Member,,3,REP,Carol Poling,39,0,14,25
+Switzerland,POSEY 1 - OUTSIDE,Posey Township Board Member,,3,REP,Linda Smith,41,0,15,26
+Switzerland,POSEY 1 - OUTSIDE,School Board Member Craig,,1,REP,Cliff Meyer,62,0,33,29
+Switzerland,POSEY 1 - OUTSIDE,School Board Member Jefferson,,1,,Adam D Cole,53,0,28,25
+Switzerland,POSEY 1 - OUTSIDE,School Board Member Posey,,1,,Jon Bond,60,0,29,31
+Switzerland,POSEY 1 - OUTSIDE,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,47,0,26,21
+Switzerland,POSEY 1 - OUTSIDE,Court Of Appeals Judicial Retention - Fourth District,,1,,No,12,0,8,4
+Switzerland,POSEY 1 - OUTSIDE,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,50,0,29,21
+Switzerland,POSEY 1 - OUTSIDE,Court Of Appeals Judicial Retention - Fifth District,,1,,No,10,0,7,3
+Switzerland,POSEY 1 - OUTSIDE,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,49,0,29,20
+Switzerland,POSEY 1 - OUTSIDE,Retention Of Judge Of The Indiana Tax Court,,1,,No,12,0,7,5
+Switzerland,POSEY 1 - PATRIOT,Public Question #1,,1,,Yes,25,0,6,19
+Switzerland,POSEY 1 - PATRIOT,Public Question #1,,1,,No,11,0,2,9
+Switzerland,POSEY 1 - PATRIOT,Public Question #2,,1,,Yes,22,0,5,17
+Switzerland,POSEY 1 - PATRIOT,Public Question #2,,1,,No,13,0,3,10
+Switzerland,POSEY 1 - PATRIOT,Straight Party,,1,REP,Republican Party,27,0,8,19
+Switzerland,POSEY 1 - PATRIOT,Straight Party,,1,DEM,Democratic Party,5,0,1,4
+Switzerland,POSEY 1 - PATRIOT,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Switzerland,POSEY 1 - PATRIOT,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Switzerland,POSEY 1 - PATRIOT,Secretary of State,,1,REP,Max Engling,27,0,7,20
+Switzerland,POSEY 1 - PATRIOT,Secretary of State,,1,DEM,Beau Bayh,15,0,1,14
+Switzerland,POSEY 1 - PATRIOT,Secretary of State,,1,LBT,Lauri A. Shillings,0,0,0,0
+Switzerland,POSEY 1 - PATRIOT,Secretary of State,,1,LIN,Greg Ballard,0,0,0,0
+Switzerland,POSEY 1 - PATRIOT,Auditor of State,,1,REP,Elise Nieshalla,28,0,6,22
+Switzerland,POSEY 1 - PATRIOT,Auditor of State,,1,DEM,Jessica Bailey,13,0,1,12
+Switzerland,POSEY 1 - PATRIOT,Auditor of State,,1,LBT,John Schick,1,0,1,0
+Switzerland,POSEY 1 - PATRIOT,Treasurer of State,,1,REP,Daniel Elliott,30,0,8,22
+Switzerland,POSEY 1 - PATRIOT,Treasurer of State,,1,DEM,Coumba Kebe,13,0,1,12
+Switzerland,POSEY 1 - PATRIOT,U.S. House,9,1,REP,Erin Houchin,29,0,7,22
+Switzerland,POSEY 1 - PATRIOT,U.S. House,9,1,DEM,Brad A. Meyer,13,0,1,12
+Switzerland,POSEY 1 - PATRIOT,U.S. House,9,1,LBT,Tonya L. Hudson,0,0,0,0
+Switzerland,POSEY 1 - PATRIOT,State Senate,43,1,REP,Randall D. Maxwell,30,0,8,22
+Switzerland,POSEY 1 - PATRIOT,State Senate,43,1,DEM,Byron E. Holland,13,0,1,12
+Switzerland,POSEY 1 - PATRIOT,State House,68,1,REP,Garrett R. Bascom,30,0,8,22
+Switzerland,POSEY 1 - PATRIOT,State House,68,1,DEM,Hunter B Collins,13,0,1,12
+Switzerland,POSEY 1 - PATRIOT,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,REP,Michelle K. Hicks,22,0,6,16
+Switzerland,POSEY 1 - PATRIOT,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,DEM,W. Gregory (GREG) Coy,21,0,3,18
+Switzerland,POSEY 1 - PATRIOT,Prosecuting Attorney 91st Judicial Circuit,,1,REP,Ryan Marshall,34,0,8,26
+Switzerland,POSEY 1 - PATRIOT,County Circuit Court Clerk,,1,REP,Karin S Dutkiewicz,31,0,8,23
+Switzerland,POSEY 1 - PATRIOT,County Auditor,,1,REP,Gayle Sullivan,35,0,8,27
+Switzerland,POSEY 1 - PATRIOT,County Sheriff,,1,REP,Clinton Earls,34,0,8,26
+Switzerland,POSEY 1 - PATRIOT,County Assessor,,1,REP,David M Weitzel,28,0,7,21
+Switzerland,POSEY 1 - PATRIOT,County Assessor,,1,DEM,Stacey Mathews,15,0,2,13
+Switzerland,POSEY 1 - PATRIOT,County Commissioner District 3,,1,REP,Harold Scranton JR.,26,0,7,19
+Switzerland,POSEY 1 - PATRIOT,County Commissioner District 3,,1,DEM,Teresa Bovard Lyons,17,0,2,15
+Switzerland,POSEY 1 - PATRIOT,County Council District 2,,1,REP,Chris Jaworski,29,0,8,21
+Switzerland,POSEY 1 - PATRIOT,County Council District 2,,1,DEM,Vicky L Hinman,13,0,1,12
+Switzerland,POSEY 1 - PATRIOT,Posey Township Trustee,,1,REP,Joey Rider,36,0,8,28
+Switzerland,POSEY 1 - PATRIOT,Posey Township Board Member,,3,REP,Jill A Hutcherson,33,0,9,24
+Switzerland,POSEY 1 - PATRIOT,Posey Township Board Member,,3,REP,Carol Poling,22,0,6,16
+Switzerland,POSEY 1 - PATRIOT,Posey Township Board Member,,3,REP,Linda Smith,22,0,6,16
+Switzerland,POSEY 1 - PATRIOT,School Board Member Craig,,1,REP,Cliff Meyer,28,0,7,21
+Switzerland,POSEY 1 - PATRIOT,School Board Member Jefferson,,1,,Adam D Cole,22,0,4,18
+Switzerland,POSEY 1 - PATRIOT,School Board Member Posey,,1,,Jon Bond,25,0,5,20
+Switzerland,POSEY 1 - PATRIOT,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,24,0,4,20
+Switzerland,POSEY 1 - PATRIOT,Court Of Appeals Judicial Retention - Fourth District,,1,,No,8,0,2,6
+Switzerland,POSEY 1 - PATRIOT,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,21,0,5,16
+Switzerland,POSEY 1 - PATRIOT,Court Of Appeals Judicial Retention - Fifth District,,1,,No,7,0,1,6
+Switzerland,POSEY 1 - PATRIOT,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,21,0,5,16
+Switzerland,POSEY 1 - PATRIOT,Retention Of Judge Of The Indiana Tax Court,,1,,No,7,0,1,6
+Switzerland,POSEY 2,Public Question #1,,1,,Yes,149,0,60,89
+Switzerland,POSEY 2,Public Question #1,,1,,No,61,0,20,41
+Switzerland,POSEY 2,Public Question #2,,1,,Yes,136,0,50,86
+Switzerland,POSEY 2,Public Question #2,,1,,No,74,0,26,48
+Switzerland,POSEY 2,Straight Party,,1,REP,Republican Party,98,0,34,64
+Switzerland,POSEY 2,Straight Party,,1,DEM,Democratic Party,35,0,12,23
+Switzerland,POSEY 2,Straight Party,,1,LBT,Libertarian Party,3,0,1,2
+Switzerland,POSEY 2,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Switzerland,POSEY 2,Secretary of State,,1,REP,Max Engling,149,0,52,97
+Switzerland,POSEY 2,Secretary of State,,1,DEM,Beau Bayh,71,0,23,48
+Switzerland,POSEY 2,Secretary of State,,1,LBT,Lauri A. Shillings,6,0,2,4
+Switzerland,POSEY 2,Secretary of State,,1,LIN,Greg Ballard,1,0,0,1
+Switzerland,POSEY 2,Auditor of State,,1,REP,Elise Nieshalla,155,0,55,100
+Switzerland,POSEY 2,Auditor of State,,1,DEM,Jessica Bailey,66,0,22,44
+Switzerland,POSEY 2,Auditor of State,,1,LBT,John Schick,5,0,1,4
+Switzerland,POSEY 2,Treasurer of State,,1,REP,Daniel Elliott,161,0,58,103
+Switzerland,POSEY 2,Treasurer of State,,1,DEM,Coumba Kebe,66,0,21,45
+Switzerland,POSEY 2,U.S. House,9,1,REP,Erin Houchin,160,0,57,103
+Switzerland,POSEY 2,U.S. House,9,1,DEM,Brad A. Meyer,63,0,22,41
+Switzerland,POSEY 2,U.S. House,9,1,LBT,Tonya L. Hudson,4,0,0,4
+Switzerland,POSEY 2,State Senate,43,1,REP,Randall D. Maxwell,162,0,56,106
+Switzerland,POSEY 2,State Senate,43,1,DEM,Byron E. Holland,64,0,24,40
+Switzerland,POSEY 2,State House,68,1,REP,Garrett R. Bascom,164,0,60,104
+Switzerland,POSEY 2,State House,68,1,DEM,Hunter B Collins,62,0,19,43
+Switzerland,POSEY 2,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,REP,Michelle K. Hicks,128,0,43,85
+Switzerland,POSEY 2,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,DEM,W. Gregory (GREG) Coy,107,0,41,66
+Switzerland,POSEY 2,Prosecuting Attorney 91st Judicial Circuit,,1,REP,Ryan Marshall,174,0,64,110
+Switzerland,POSEY 2,County Circuit Court Clerk,,1,REP,Karin S Dutkiewicz,169,0,62,107
+Switzerland,POSEY 2,County Auditor,,1,REP,Gayle Sullivan,173,0,66,107
+Switzerland,POSEY 2,County Sheriff,,1,REP,Clinton Earls,175,0,66,109
+Switzerland,POSEY 2,County Assessor,,1,REP,David M Weitzel,133,0,43,90
+Switzerland,POSEY 2,County Assessor,,1,DEM,Stacey Mathews,101,0,39,62
+Switzerland,POSEY 2,County Commissioner District 3,,1,REP,Harold Scranton JR.,156,0,58,98
+Switzerland,POSEY 2,County Commissioner District 3,,1,DEM,Teresa Bovard Lyons,76,0,24,52
+Switzerland,POSEY 2,County Council District 4,,1,REP,Samuel Girod,120,0,46,74
+Switzerland,POSEY 2,County Council District 4,,1,DEM,Patrick S Jones,113,0,35,78
+Switzerland,POSEY 2,Posey Township Trustee,,1,REP,Joey Rider,174,0,65,109
+Switzerland,POSEY 2,Posey Township Board Member,,3,REP,Jill A Hutcherson,137,0,49,88
+Switzerland,POSEY 2,Posey Township Board Member,,3,REP,Carol Poling,115,0,38,77
+Switzerland,POSEY 2,Posey Township Board Member,,3,REP,Linda Smith,95,0,31,64
+Switzerland,POSEY 2,School Board Member Craig,,1,REP,Cliff Meyer,157,0,59,98
+Switzerland,POSEY 2,School Board Member Jefferson,,1,,Adam D Cole,138,0,50,88
+Switzerland,POSEY 2,School Board Member Posey,,1,,Jon Bond,138,0,43,95
+Switzerland,POSEY 2,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,104,0,39,65
+Switzerland,POSEY 2,Court Of Appeals Judicial Retention - Fourth District,,1,,No,81,0,30,51
+Switzerland,POSEY 2,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,100,0,34,66
+Switzerland,POSEY 2,Court Of Appeals Judicial Retention - Fifth District,,1,,No,77,0,30,47
+Switzerland,POSEY 2,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,106,0,38,68
+Switzerland,POSEY 2,Retention Of Judge Of The Indiana Tax Court,,1,,No,68,0,26,42
+Switzerland,YORK,Public Question #1,,1,,Yes,164,0,64,100
+Switzerland,YORK,Public Question #1,,1,,No,64,0,28,36
+Switzerland,YORK,Public Question #2,,1,,Yes,163,0,65,98
+Switzerland,YORK,Public Question #2,,1,,No,63,0,27,36
+Switzerland,YORK,Straight Party,,1,REP,Republican Party,113,0,53,60
+Switzerland,YORK,Straight Party,,1,DEM,Democratic Party,38,0,11,27
+Switzerland,YORK,Straight Party,,1,LBT,Libertarian Party,1,0,0,1
+Switzerland,YORK,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Switzerland,YORK,Secretary of State,,1,REP,Max Engling,166,0,78,88
+Switzerland,YORK,Secretary of State,,1,DEM,Beau Bayh,72,0,25,47
+Switzerland,YORK,Secretary of State,,1,LBT,Lauri A. Shillings,2,0,0,2
+Switzerland,YORK,Secretary of State,,1,LIN,Greg Ballard,2,0,0,2
+Switzerland,YORK,Auditor of State,,1,REP,Elise Nieshalla,166,0,78,88
+Switzerland,YORK,Auditor of State,,1,DEM,Jessica Bailey,70,0,23,47
+Switzerland,YORK,Auditor of State,,1,LBT,John Schick,7,0,2,5
+Switzerland,YORK,Treasurer of State,,1,REP,Daniel Elliott,177,0,80,97
+Switzerland,YORK,Treasurer of State,,1,DEM,Coumba Kebe,64,0,22,42
+Switzerland,YORK,U.S. House,9,1,REP,Erin Houchin,173,0,81,92
+Switzerland,YORK,U.S. House,9,1,DEM,Brad A. Meyer,70,0,23,47
+Switzerland,YORK,U.S. House,9,1,LBT,Tonya L. Hudson,3,0,0,3
+Switzerland,YORK,State Senate,43,1,REP,Randall D. Maxwell,170,0,81,89
+Switzerland,YORK,State Senate,43,1,DEM,Byron E. Holland,72,0,23,49
+Switzerland,YORK,State House,68,1,REP,Garrett R. Bascom,172,0,79,93
+Switzerland,YORK,State House,68,1,DEM,Hunter B Collins,69,0,24,45
+Switzerland,YORK,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,REP,Michelle K. Hicks,140,0,64,76
+Switzerland,YORK,Judge Of The Switzerland Circuit Court 91st Judicial Circuit,,1,DEM,W. Gregory (GREG) Coy,106,0,39,67
+Switzerland,YORK,Prosecuting Attorney 91st Judicial Circuit,,1,REP,Ryan Marshall,191,0,85,106
+Switzerland,YORK,County Circuit Court Clerk,,1,REP,Karin S Dutkiewicz,181,0,83,98
+Switzerland,YORK,County Auditor,,1,REP,Gayle Sullivan,200,0,88,112
+Switzerland,YORK,County Sheriff,,1,REP,Clinton Earls,202,0,90,112
+Switzerland,YORK,County Assessor,,1,REP,David M Weitzel,144,0,67,77
+Switzerland,YORK,County Assessor,,1,DEM,Stacey Mathews,104,0,38,66
+Switzerland,YORK,County Commissioner District 3,,1,REP,Harold Scranton JR.,167,0,79,88
+Switzerland,YORK,County Commissioner District 3,,1,DEM,Teresa Bovard Lyons,79,0,26,53
+Switzerland,YORK,County Council District 2,,1,REP,Chris Jaworski,158,0,71,87
+Switzerland,YORK,County Council District 2,,1,DEM,Vicky L Hinman,86,0,33,53
+Switzerland,YORK,York Township Trustee,,1,REP,Erin Deck,204,0,91,113
+Switzerland,YORK,York Township Board Member,,3,REP,Scott Gregory,148,0,68,80
+Switzerland,YORK,York Township Board Member,,3,REP,Shannon M Jackson,118,0,54,64
+Switzerland,YORK,York Township Board Member,,3,DEM,Larry G Turner,91,0,34,57
+Switzerland,YORK,School Board Member Craig,,1,REP,Cliff Meyer,176,0,84,92
+Switzerland,YORK,School Board Member Jefferson,,1,,Adam D Cole,156,0,71,85
+Switzerland,YORK,School Board Member Posey,,1,,Jon Bond,138,0,60,78
+Switzerland,YORK,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,121,0,51,70
+Switzerland,YORK,Court Of Appeals Judicial Retention - Fourth District,,1,,No,61,0,33,28
+Switzerland,YORK,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,121,0,54,67
+Switzerland,YORK,Court Of Appeals Judicial Retention - Fifth District,,1,,No,53,0,27,26
+Switzerland,YORK,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,129,0,57,72
+Switzerland,YORK,Retention Of Judge Of The Indiana Tax Court,,1,,No,45,0,22,23
+Switzerland,FED9,Straight Party,,1,REP,Republican Party,0,0,0,0
+Switzerland,FED9,Straight Party,,1,DEM,Democratic Party,0,0,0,0
+Switzerland,FED9,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Switzerland,FED9,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Switzerland,FED9,U.S. House,9,1,REP,Erin Houchin,0,0,0,0
+Switzerland,FED9,U.S. House,9,1,DEM,Brad A. Meyer,0,0,0,0
+Switzerland,FED9,U.S. House,9,1,LBT,Tonya L. Hudson,0,0,0,0

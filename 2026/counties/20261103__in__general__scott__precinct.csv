@@ -1,0 +1,699 @@
+county,precinct,office,district,seats,party,candidate,votes,early_voting,election_day,absentee
+Scott,Finley 1,Ballots Cast,,,,,501,,,
+Scott,Jennings 2,Ballots Cast,,,,,228,,,
+Scott,Jennings 3,Registered Voters,,,,,915,,,
+Scott,Jennings 4,Registered Voters,,,,,1131,,,
+Scott,Jennings 5,Registered Voters,,,,,710,,,
+Scott,Johnson 1,Ballots Cast,,,,,634,,,
+Scott,Lexington 3,Ballots Cast,,,,,69,,,
+Scott,Vienna 1,Registered Voters,,,,,1474,,,
+Scott,Vienna 1,Ballots Cast,,,,,589,,,
+Scott,Vienna 2,Ballots Cast,,,,,334,,,
+Scott,Vienna 4,Registered Voters,,,,,1340,,,
+Scott,Finley 1,Public Question-Right to Bail,,1,,Yes,280,,150,130
+Scott,Finley 1,Public Question-Right to Bail,,1,,No,179,,93,86
+Scott,Finley 1,Public Question-Judge Residence,,1,,Yes,291,,156,135
+Scott,Finley 1,Public Question-Judge Residence,,1,,No,158,,82,76
+Scott,Finley 1,Secretary of State,,1,REP,Max Engling,319,,174,145
+Scott,Finley 1,Secretary of State,,1,DEM,Beau Bayh,149,,75,74
+Scott,Finley 1,Secretary of State,,1,LBT,Lauri A. Shillings,12,,9,3
+Scott,Finley 1,Secretary of State,,1,LIN,GREG BALLARD,3,,3,0
+Scott,Finley 1,Secretary of State,,1,,Write-In,0,,0,0
+Scott,Finley 1,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,322,,177,145
+Scott,Finley 1,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,141,,70,61
+Scott,Finley 1,State Comptroller Auditor of State,,1,LBT,John Schick,12,,9,3
+Scott,Finley 1,Treasurer of State,,1,REP,Daniel Elliott,339,,188,151
+Scott,Finley 1,Treasurer of State,,1,DEM,Coumba Kebe,134,,69,65
+Scott,Finley 1,U.S. House,9,1,REP,Erin Houchin,345,,185,160
+Scott,Finley 1,U.S. House,9,1,DEM,Brad A. Meyer,137,,70,57
+Scott,Finley 1,U.S. House,9,1,LBT,Tonya L. Hudson,8,,8,0
+Scott,Finley 1,U.S. House,9,1,,Write-In,1,,1,0
+Scott,Finley 1,State Senate,43,1,REP,Randall D. Maxwell,340,,191,149
+Scott,Finley 1,State Senate,43,1,DEM,Byron E. Holland,143,,69,64
+Scott,Finley 1,State House,69,1,REP,Jim Lucas,327,,180,147
+Scott,Finley 1,State House,69,1,DEM,Chris Bowen,143,,68,75
+Scott,Finley 1,State House,69,1,IND,Tyler J. Henkle,18,,16,2
+Scott,Finley 1,Prosecuting Atty 6th Judicial Circuit,,1,REP,Chris A. Owens,394,,218,176
+Scott,Finley 1,County Auditor,,1,REP,Kristi Richie Johnson,383,,218,165
+Scott,Finley 1,County Sheriff,,1,REP,Scott Zellers,321,,178,143
+Scott,Finley 1,County Sheriff,,1,DEM,Joe Guarneri,170,,88,82
+Scott,Finley 1,County Assessor,,1,DEM,Jennifer Lucas Binkley,267,,137,130
+Scott,Finley 1,County Commissioner District 3,,1,REP,Greg A. Prince,385,,211,174
+Scott,Finley 1,County Council Member District 3,,1,REP,John M Collins,399,,223,176
+Scott,Finley 1,Finley Township Trustee,,1,REP,Rachael N Hardin,376,,210,196
+Scott,Finley 1,Finley Township Board Member,,3,REP,Tiffany Dawn Arnold,265,,149,116
+Scott,Finley 1,Finley Township Board Member,,3,DEM,Billy M. Comer,214,,112,102
+Scott,Finley 1,Finley Township Board Member,,3,DEM,Jean M Robbins,146,,67,79
+Scott,Finley 1,Scott Co SB District 2 Lexington Twp,,1,,Brandon Shields,283,,160,123
+Scott,Finley 1,Scott Co SB District 2-ViennaTwp,,1,,Write-In,114,,56,58
+Scott,Finley 1,Court of Appeals District 4-DeBoer,,1,,Yes,265,,141,124
+Scott,Finley 1,Court of Appeals District 4-DeBoer,,1,,No,107,,53,54
+Scott,Finley 1,Court of Appeals District 5-Felix,,1,,Yes,255,,135,120
+Scott,Finley 1,Court of Appeals District 5-Felix,,1,,No,113,,57,56
+Scott,Finley 1,in diana Tax Court-McAdam,,1,,Yes,251,,136,115
+Scott,Finley 1,in diana Tax Court-McAdam,,1,,No,116,,55,61
+Scott,Jennings 1,Public Question-Right to Bail,,1,,Yes,111,,84,27
+Scott,Jennings 1,Public Question-Right to Bail,,1,,No,97,,63,34
+Scott,Jennings 1,Public Question-Judge Residence,,1,,Yes,123,,87,36
+Scott,Jennings 1,Public Question-Judge Residence,,1,,No,85,,60,25
+Scott,Jennings 1,Secretary of State,,1,REP,Max Engling,120,,85,35
+Scott,Jennings 1,Secretary of State,,1,DEM,Beau Bayh,84,,56,28
+Scott,Jennings 1,Secretary of State,,1,LBT,Lauri A. Shillings,11,,9,2
+Scott,Jennings 1,Secretary of State,,1,LIN,GREG BALLARD,1,,,
+Scott,Jennings 1,Secretary of State,,1,,Write-In,0,,0,0
+Scott,Jennings 1,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,123,,90,33
+Scott,Jennings 1,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,80,,50,30
+Scott,Jennings 1,State Comptroller Auditor of State,,1,LBT,John Schick,10,,8,2
+Scott,Jennings 1,Treasurer of State,,1,REP,Daniel Elliott,142,,103,29
+Scott,Jennings 1,Treasurer of State,,1,DEM,Coumba Kebe,65,,43,22
+Scott,Jennings 1,U.S. House,9,1,REP,Erin Houchin,142,,101,41
+Scott,Jennings 1,U.S. House,9,1,DEM,Brad A. Meyer,71,,44,27
+Scott,Jennings 1,U.S. House,9,1,LBT,Tonya L. Hudson,8,,7,1
+Scott,Jennings 1,U.S. House,9,1,,Write-In,0,,0,0
+Scott,Jennings 1,State Senate,43,1,REP,Randall D. Maxwell,125,,91,34
+Scott,Jennings 1,State Senate,43,1,DEM,Byron E. Holland,92,,61,31
+Scott,Jennings 1,State House,69,1,REP,Jim Lucas,127,,92,35
+Scott,Jennings 1,State House,69,1,DEM,Chris Bowen,79,,49,30
+Scott,Jennings 1,State House,69,1,IND,Tyler J. Henkle,10,,8,2
+Scott,Jennings 1,Prosecuting Atty 6th Judicial Circuit,,1,REP,Chris A. Owens,161,,121,41
+Scott,Jennings 1,County Auditor,,1,REP,Kristi Richie Johnson,169,,124,45
+Scott,Jennings 1,County Sheriff,,1,REP,Scott Zellers,105,,77,28
+Scott,Jennings 1,County Sheriff,,1,DEM,Joe Guarneri,120,,78,42
+Scott,Jennings 1,County Assessor,,1,DEM,Jennifer Lucas Binkley,123,,87,36
+Scott,Jennings 1,County Commissioner District 3,,1,REP,Greg A. Prince,160,,117,43
+Scott,Jennings 1,County Council Member District 1,,1,REP,Scott McCoskey,98,,70,28
+Scott,Jennings 1,County Council Member District 1,,1,DEM,Raleigh Campbell Jr.,125,,83,42
+Scott,Jennings 1,Jennings Township Trustee,,1,DEM,Steve Sadler,146,,102,44
+Scott,Jennings 1,Jennings Township Board Member,,3,REP,Yvonne Dowd,82,,61,21
+Scott,Jennings 1,Jennings Township Board Member,,3,REP,Ronnie Howard,93,,70,23
+Scott,Jennings 1,Jennings Township Board Member,,3,DEM,Mahala (Haley) Baker,103,,72,31
+Scott,Jennings 1,Jennings Township Board Member,,3,DEM,Iva Gasaway,94,,58,36
+Scott,Jennings 1,Jennings Township Board Member,,3,DEM,Virgil Johnson,83,,57,26
+Scott,Jennings 1,Scott Co SB District 1 Jennings Twp,,2,DEM,Kathy R. Morris,104,,70,34
+Scott,Jennings 1,Scott Co SB District 1 Jennings Twp,,2,,Ryan Joseph Payne,125,,94,31
+Scott,Jennings 1,Court of Appeals District 4-DeBoer,,1,,Yes,116,,85,31
+Scott,Jennings 1,Court of Appeals District 4-DeBoer,,1,,No,61,,46,15
+Scott,Jennings 1,Court of Appeals District 5-Felix,,1,,Yes,115,,87,28
+Scott,Jennings 1,Court of Appeals District 5-Felix,,1,,No,59,,42,17
+Scott,Jennings 1,in diana Tax Court-McAdam,,1,,Yes,112,,86,26
+Scott,Jennings 1,in diana Tax Court-McAdam,,1,,No,61,,43,18
+Scott,Jennings 2,Public Question-Right to Bail,,1,,Yes,118,,80,38
+Scott,Jennings 2,Public Question-Right to Bail,,1,,No,86,,52,34
+Scott,Jennings 2,Public Question-Judge Residence,,1,,Yes,127,,80,47
+Scott,Jennings 2,Public Question-Judge Residence,,1,,No,73,,47,26
+Scott,Jennings 2,Secretary of State,,1,REP,Max Engling,95,,70,25
+Scott,Jennings 2,Secretary of State,,1,DEM,Beau Bayh,114,,59,55
+Scott,Jennings 2,Secretary of State,,1,LBT,Lauri A. Shillings,6,,6,0
+Scott,Jennings 2,Secretary of State,,1,LIN,GREG BALLARD,3,,1,2
+Scott,Jennings 2,Secretary of State,,1,,Write-In,1,,0,1
+Scott,Jennings 2,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,106,,80,26
+Scott,Jennings 2,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,106,,54,52
+Scott,Jennings 2,State Comptroller Auditor of State,,1,LBT,John Schick,6,,4,2
+Scott,Jennings 2,Treasurer of State,,1,REP,Daniel Elliott,121,,91,30
+Scott,Jennings 2,Treasurer of State,,1,DEM,Coumba Kebe,91,,44,47
+Scott,Jennings 2,U.S. House,9,1,REP,Erin Houchin,123,,92,31
+Scott,Jennings 2,U.S. House,9,1,DEM,Brad A. Meyer,95,,45,50
+Scott,Jennings 2,U.S. House,9,1,LBT,Tonya L. Hudson,4,,4,0
+Scott,Jennings 2,U.S. House,9,1,,Write-In,0,,0,0
+Scott,Jennings 2,State Senate,43,1,REP,Randall D. Maxwell,106,,78,28
+Scott,Jennings 2,State Senate,43,1,DEM,Byron E. Holland,113,,61,52
+Scott,Jennings 2,State House,69,1,REP,Jim Lucas,107,,80,27
+Scott,Jennings 2,State House,69,1,DEM,Chris Bowen,95,,43,52
+Scott,Jennings 2,State House,69,1,IND,Tyler J. Henkle,11,,9,2
+Scott,Jennings 2,Prosecuting Atty 6th Judicial Circuit,,1,REP,Chris A. Owens,153,,106,47
+Scott,Jennings 2,County Auditor,,1,REP,Kristi Richie Johnson,148,,100,48
+Scott,Jennings 2,County Sheriff,,1,REP,Scott Zellers,98,,71,27
+Scott,Jennings 2,County Sheriff,,1,DEM,Joe Guarneri,128,,71,57
+Scott,Jennings 2,County Assessor,,1,DEM,Jennifer Lucas Binkley,139,,77,62
+Scott,Jennings 2,County Commissioner District 3,,1,REP,Greg A. Prince,152,,103,49
+Scott,Jennings 2,County Council Member District 1,,1,REP,Scott McCoskey,89,,67,22
+Scott,Jennings 2,County Council Member District 1,,1,DEM,Raleigh Campbell Jr.,137,,74,63
+Scott,Jennings 2,Jennings Township Trustee,,1,DEM,Steve Sadler,159,,90,69
+Scott,Jennings 2,Jennings Township Board Member,,3,REP,Yvonne Dowd,64,,45,19
+Scott,Jennings 2,Jennings Township Board Member,,3,REP,Ronnie Howard,79,,54,25
+Scott,Jennings 2,Jennings Township Board Member,,3,DEM,Mahala (Haley) Baker,124,,68,56
+Scott,Jennings 2,Jennings Township Board Member,,3,DEM,Iva Gasaway,100,,51,49
+Scott,Jennings 2,Jennings Township Board Member,,3,DEM,Virgil Johnson,84,,48,36
+Scott,Jennings 2,Scott Co SB District 1 Jennings Twp,,2,DEM,Kathy R. Morris,119,,72,47
+Scott,Jennings 2,Scott Co SB District 1 Jennings Twp,,2,,Ryan Joseph Payne,114,,77,37
+Scott,Jennings 2,Court of Appeals District 4-DeBoer,,1,,Yes,113,,70,43
+Scott,Jennings 2,Court of Appeals District 4-DeBoer,,1,,No,58,,43,15
+Scott,Jennings 2,Court of Appeals District 5-Felix,,1,,Yes,103,,65,38
+Scott,Jennings 2,Court of Appeals District 5-Felix,,1,,No,67,,47,20
+Scott,Jennings 2,in diana Tax Court-McAdam,,1,,Yes,108,,71,37
+Scott,Jennings 2,in diana Tax Court-McAdam,,1,,No,62,,42,20
+Scott,Jennings 3,Public Question-Right to Bail,,1,,Yes,141,,99,42
+Scott,Jennings 3,Public Question-Right to Bail,,1,,No,91,,68,23
+Scott,Jennings 3,Public Question-Judge Residence,,1,,Yes,157,,117,40
+Scott,Jennings 3,Public Question-Judge Residence,,1,,No,81,,53,28
+Scott,Jennings 3,Secretary of State,,1,REP,Max Engling,130,,97,33
+Scott,Jennings 3,Secretary of State,,1,DEM,Beau Bayh,101,,62,39
+Scott,Jennings 3,Secretary of State,,1,LBT,Lauri A. Shillings,8,,6,2
+Scott,Jennings 3,Secretary of State,,1,LIN,GREG BALLARD,5,,4,1
+Scott,Jennings 3,Secretary of State,,1,,Write-In,0,,0,0
+Scott,Jennings 3,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,134,,100,34
+Scott,Jennings 3,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,101,,63,38
+Scott,Jennings 3,State Comptroller Auditor of State,,1,LBT,John Schick,7,,6,1
+Scott,Jennings 3,Treasurer of State,,1,REP,Daniel Elliott,150,,116,34
+Scott,Jennings 3,Treasurer of State,,1,DEM,Coumba Kebe,88,,52,36
+Scott,Jennings 3,U.S. House,9,1,REP,Erin Houchin,155,,119,36
+Scott,Jennings 3,U.S. House,9,1,DEM,Brad A. Meyer,88,,53,35
+Scott,Jennings 3,U.S. House,9,1,LBT,Tonya L. Hudson,9,,7,2
+Scott,Jennings 3,U.S. House,9,1,,Write-In,0,,0,0
+Scott,Jennings 3,State Senate,43,1,REP,Randall D. Maxwell,143,,108,35
+Scott,Jennings 3,State Senate,43,1,DEM,Byron E. Holland,105,,65,40
+Scott,Jennings 3,State House,69,1,REP,Jim Lucas,142,,107,35
+Scott,Jennings 3,State House,69,1,DEM,Chris Bowen,96,,59,37
+Scott,Jennings 3,State House,69,1,IND,Tyler J. Henkle,11,,9,2
+Scott,Jennings 3,Prosecuting Atty 6th Judicial Circuit,,1,REP,Chris A. Owens,173,,130,43
+Scott,Jennings 3,County Auditor,,1,REP,Kristi Richie Johnson,172,,133,39
+Scott,Jennings 3,County Sheriff,,1,REP,Scott Zellers,130,,102,28
+Scott,Jennings 3,County Sheriff,,1,DEM,Joe Guarneri,125,,79,46
+Scott,Jennings 3,County Assessor,,1,DEM,Jennifer Lucas Binkley,140,,94,46
+Scott,Jennings 3,County Commissioner District 3,,1,REP,Greg A. Prince,170,,132,38
+Scott,Jennings 3,County Council Member District 1,,1,REP,Scott McCoskey,115,,91,24
+Scott,Jennings 3,County Council Member District 1,,1,DEM,Raleigh Campbell Jr.,138,,85,53
+Scott,Jennings 3,Jennings Township Trustee,,1,DEM,Steve Sadler,161,,110,51
+Scott,Jennings 3,Jennings Township Board Member,,3,REP,Yvonne Dowd,86,,66,20
+Scott,Jennings 3,Jennings Township Board Member,,3,REP,Ronnie Howard,103,,81,22
+Scott,Jennings 3,Jennings Township Board Member,,3,DEM,Mahala (Haley) Baker,106,,65,41
+Scott,Jennings 3,Jennings Township Board Member,,3,DEM,Iva Gasaway,102,,63,39
+Scott,Jennings 3,Jennings Township Board Member,,3,DEM,Virgil Johnson,75,,55,20
+Scott,Jennings 3,Scott Co SB District 1 Jennings Twp,,2,DEM,Kathy R. Morris,129,,90,39
+Scott,Jennings 3,Scott Co SB District 1 Jennings Twp,,2,,Ryan Joseph Payne,140,,103,37
+Scott,Jennings 3,Court of Appeals District 4-DeBoer,,1,,Yes,123,,87,36
+Scott,Jennings 3,Court of Appeals District 4-DeBoer,,1,,No,78,,59,19
+Scott,Jennings 3,Court of Appeals District 5-Felix,,1,,Yes,131,,96,35
+Scott,Jennings 3,Court of Appeals District 5-Felix,,1,,No,68,,48,20
+Scott,Jennings 3,in diana Tax Court-McAdam,,1,,Yes,131,,94,37
+Scott,Jennings 3,in diana Tax Court-McAdam,,1,,No,71,,53,18
+Scott,Jennings 4,Public Question-Right to Bail,,1,,Yes,281,,175,106
+Scott,Jennings 4,Public Question-Right to Bail,,1,,No,148,,100,48
+Scott,Jennings 4,Public Question-Judge Residence,,1,,Yes,275,,174,101
+Scott,Jennings 4,Public Question-Judge Residence,,1,,No,160,,103,57
+Scott,Jennings 4,Secretary of State,,1,REP,Max Engling,255,,167,78
+Scott,Jennings 4,Secretary of State,,1,DEM,Beau Bayh,182,,93,89
+Scott,Jennings 4,Secretary of State,,1,LBT,Lauri A. Shillings,17,,17,0
+Scott,Jennings 4,Secretary of State,,1,LIN,GREG BALLARD,2,,2,
+Scott,Jennings 4,Secretary of State,,1,,Write-In,0,,0,0
+Scott,Jennings 4,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,269,,174,95
+Scott,Jennings 4,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,170,,94,76
+Scott,Jennings 4,State Comptroller Auditor of State,,1,LBT,John Schick,11,,9,2
+Scott,Jennings 4,Treasurer of State,,1,REP,Daniel Elliott,297,,192,105
+Scott,Jennings 4,Treasurer of State,,1,DEM,Coumba Kebe,146,,79,67
+Scott,Jennings 4,U.S. House,9,1,REP,Erin Houchin,315,,206,109
+Scott,Jennings 4,U.S. House,9,1,DEM,Brad A. Meyer,142,,74,68
+Scott,Jennings 4,U.S. House,9,1,LBT,Tonya L. Hudson,9,,9,0
+Scott,Jennings 4,U.S. House,9,1,,Write-In,0,,0,0
+Scott,Jennings 4,State Senate,43,1,REP,Randall D. Maxwell,278,,181,97
+Scott,Jennings 4,State Senate,43,1,DEM,Byron E. Holland,181,,103,78
+Scott,Jennings 4,State House,69,1,REP,Jim Lucas,290,,188,102
+Scott,Jennings 4,State House,69,1,DEM,Chris Bowen,154,,83,71
+Scott,Jennings 4,State House,69,1,IND,Tyler J. Henkle,19,,13,6
+Scott,Jennings 4,Prosecuting Atty 6th Judicial Circuit,,1,REP,Chris A. Owens,358,,234,124
+Scott,Jennings 4,County Auditor,,1,REP,Kristi Richie Johnson,357,,235,122
+Scott,Jennings 4,County Sheriff,,1,REP,Scott Zellers,226,,147,79
+Scott,Jennings 4,County Sheriff,,1,DEM,Joe Guarneri,262,,154,108
+Scott,Jennings 4,County Assessor,,1,DEM,Jennifer Lucas Binkley,288,,177,111
+Scott,Jennings 4,County Commissioner District 3,,1,REP,Greg A. Prince,353,,229,124
+Scott,Jennings 4,County Council Member District 1,,1,REP,Scott McCoskey,236,,152,84
+Scott,Jennings 4,County Council Member District 1,,1,DEM,Raleigh Campbell Jr.,246,,148,98
+Scott,Jennings 4,Jennings Township Trustee,,1,DEM,Steve Sadler,334,,210,124
+Scott,Jennings 4,Jennings Township Board Member,,3,REP,Yvonne Dowd,188,,120,68
+Scott,Jennings 4,Jennings Township Board Member,,3,REP,Ronnie Howard,223,,155,68
+Scott,Jennings 4,Jennings Township Board Member,,3,DEM,Mahala (Haley) Baker,220,,124,96
+Scott,Jennings 4,Jennings Township Board Member,,3,DEM,Iva Gasaway,201,,112,89
+Scott,Jennings 4,Jennings Township Board Member,,3,DEM,Virgil Johnson,149,,81,68
+Scott,Jennings 4,Scott Co SB District 1 Jennings Twp,,2,DEM,Kathy R. Morris,215,,125,90
+Scott,Jennings 4,Scott Co SB District 1 Jennings Twp,,2,,Ryan Joseph Payne,291,,195,96
+Scott,Jennings 4,Court of Appeals District 4-DeBoer,,1,,Yes,243,,161,82
+Scott,Jennings 4,Court of Appeals District 4-DeBoer,,1,,No,133,,82,51
+Scott,Jennings 4,Court of Appeals District 5-Felix,,1,,Yes,234,,154,80
+Scott,Jennings 4,Court of Appeals District 5-Felix,,1,,No,136,,83,53
+Scott,Jennings 4,in diana Tax Court-McAdam,,1,,Yes,238,,157,81
+Scott,Jennings 4,in diana Tax Court-McAdam,,1,,No,128,,79,49
+Scott,Jennings 5,Public Question-Right to Bail,,1,,Yes,134,,96,38
+Scott,Jennings 5,Public Question-Right to Bail,,1,,No,105,,70,35
+Scott,Jennings 5,Public Question-Right to Bail,,1,,CVE FOR,0,,,
+Scott,Jennings 5,Public Question-Judge Residence,,1,,Yes,150,,113,37
+Scott,Jennings 5,Public Question-Judge Residence,,1,,No,90,,54,36
+Scott,Jennings 5,Secretary of State,,1,REP,Max Engling,118,,92,26
+Scott,Jennings 5,Secretary of State,,1,DEM,Beau Bayh,117,,69,48
+Scott,Jennings 5,Secretary of State,,1,LBT,Lauri A. Shillings,9,,8,1
+Scott,Jennings 5,Secretary of State,,1,LIN,GREG BALLARD,3,,2,1
+Scott,Jennings 5,Secretary of State,,1,,Write-In,0,,0,0
+Scott,Jennings 5,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,118,,88,30
+Scott,Jennings 5,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,102,,64,38
+Scott,Jennings 5,State Comptroller Auditor of State,,1,LBT,John Schick,15,,14,1
+Scott,Jennings 5,Treasurer of State,,1,REP,Daniel Elliott,148,,114,34
+Scott,Jennings 5,Treasurer of State,,1,DEM,Coumba Kebe,85,,52,33
+Scott,Jennings 5,U.S. House,9,1,REP,Erin Houchin,157,,114,43
+Scott,Jennings 5,U.S. House,9,1,DEM,Brad A. Meyer,81,,48,33
+Scott,Jennings 5,U.S. House,9,1,LBT,Tonya L. Hudson,14,,12,2
+Scott,Jennings 5,U.S. House,9,1,,Write-In,1,,0,1
+Scott,Jennings 5,State Senate,43,1,REP,Randall D. Maxwell,136,,102,34
+Scott,Jennings 5,State Senate,43,1,DEM,Byron E. Holland,117,,73,44
+Scott,Jennings 5,State House,69,1,REP,Jim Lucas,129,,97,32
+Scott,Jennings 5,State House,69,1,DEM,Chris Bowen,98,,60,38
+Scott,Jennings 5,State House,69,1,IND,Tyler J. Henkle,16,,13,3
+Scott,Jennings 5,Prosecuting Atty 6th Judicial Circuit,,1,REP,Chris A. Owens,192,,137,55
+Scott,Jennings 5,County Auditor,,1,REP,Kristi Richie Johnson,183,,132,51
+Scott,Jennings 5,County Sheriff,,1,REP,Scott Zellers,90,,71,19
+Scott,Jennings 5,County Sheriff,,1,DEM,Joe Guarneri,170,,107,63
+Scott,Jennings 5,County Assessor,,1,DEM,Jennifer Lucas Binkley,177,,119,58
+Scott,Jennings 5,County Commissioner District 3,,1,REP,Greg A. Prince,184,,134,50
+Scott,Jennings 5,County Council Member District 1,,1,REP,Scott McCoskey,113,,93,20
+Scott,Jennings 5,County Council Member District 1,,1,DEM,Raleigh Campbell Jr.,144,,84,60
+Scott,Jennings 5,Jennings Township Trustee,,1,DEM,Steve Sadler,189,,125,64
+Scott,Jennings 5,Jennings Township Board Member,,3,REP,Yvonne Dowd,87,,58,29
+Scott,Jennings 5,Jennings Township Board Member,,3,REP,Ronnie Howard,122,,84,38
+Scott,Jennings 5,Jennings Township Board Member,,3,DEM,Mahala (Haley) Baker,117,,63,54
+Scott,Jennings 5,Jennings Township Board Member,,3,DEM,Iva Gasaway,113,,71,42
+Scott,Jennings 5,Jennings Township Board Member,,3,DEM,Virgil Johnson,71,,50,21
+Scott,Jennings 5,Scott Co SB District 1 Jennings Twp,,2,DEM,Kathy R. Morris,131,,85,46
+Scott,Jennings 5,Scott Co SB District 1 Jennings Twp,,2,,Ryan Joseph Payne,157,,116,41
+Scott,Jennings 5,Court of Appeals District 4-DeBoer,,1,,Yes,129,,97,32
+Scott,Jennings 5,Court of Appeals District 4-DeBoer,,1,,No,66,,43,23
+Scott,Jennings 5,Court of Appeals District 5-Felix,,1,,Yes,128,,94,34
+Scott,Jennings 5,Court of Appeals District 5-Felix,,1,,No,67,,45,22
+Scott,Jennings 5,in diana Tax Court-McAdam,,1,,Yes,128,,97,31
+Scott,Jennings 5,in diana Tax Court-McAdam,,1,,No,68,,42,26
+Scott,Johnson 1,Public Question-Right to Bail,,1,,Yes,353,,193,160
+Scott,Johnson 1,Public Question-Right to Bail,,1,,No,212,,129,83
+Scott,Johnson 1,Public Question-Judge Residence,,1,,Yes,366,,198,168
+Scott,Johnson 1,Public Question-Judge Residence,,1,,No,205,,123,82
+Scott,Johnson 1,Secretary of State,,1,REP,Max Engling,305,,190,115
+Scott,Johnson 1,Secretary of State,,1,DEM,Beau Bayh,245,,110,135
+Scott,Johnson 1,Secretary of State,,1,LBT,Lauri A. Shillings,26,,17,9
+Scott,Johnson 1,Secretary of State,,1,LIN,GREG BALLARD,11,,9,2
+Scott,Johnson 1,Secretary of State,,1,,Write-In,0,,0,0
+Scott,Johnson 1,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,335,,198,137
+Scott,Johnson 1,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,219,,103,116
+Scott,Johnson 1,State Comptroller Auditor of State,,1,LBT,John Schick,33,,24,9
+Scott,Johnson 1,Treasurer of State,,1,REP,Daniel Elliott,392,,239,153
+Scott,Johnson 1,Treasurer of State,,1,DEM,Coumba Kebe,185,,82,103
+Scott,Johnson 1,U.S. House,9,1,REP,Erin Houchin,392,,234,158
+Scott,Johnson 1,U.S. House,9,1,DEM,Brad A. Meyer,195,,89,106
+Scott,Johnson 1,U.S. House,9,1,LBT,Tonya L. Hudson,19,,12,7
+Scott,Johnson 1,U.S. House,9,1,,Write-In,0,,0,0
+Scott,Johnson 1,State Senate,43,1,REP,Randall D. Maxwell,362,,219,143
+Scott,Johnson 1,State Senate,43,1,DEM,Byron E. Holland,228,,109,119
+Scott,Johnson 1,State House,69,1,REP,Jim Lucas,362,,223,139
+Scott,Johnson 1,State House,69,1,DEM,Chris Bowen,209,,94,115
+Scott,Johnson 1,State House,69,1,IND,Tyler J. Henkle,24,,17,7
+Scott,Johnson 1,Prosecuting Atty 6th Judicial Circuit,,1,REP,Chris A. Owens,462,,272,190
+Scott,Johnson 1,County Auditor,,1,REP,Kristi Richie Johnson,456,,279,177
+Scott,Johnson 1,County Sheriff,,1,REP,Scott Zellers,315,,185,130
+Scott,Johnson 1,County Sheriff,,1,DEM,Joe Guarneri,305,,160,145
+Scott,Johnson 1,County Assessor,,1,DEM,Jennifer Lucas Binkley,378,,205,173
+Scott,Johnson 1,County Commissioner District 3,,1,REP,Greg A. Prince,438,,267,171
+Scott,Johnson 1,County Council Member District 2,,1,REP,John M Miller Jr,307,,179,128
+Scott,Johnson 1,County Council Member District 2,,1,DEM,David G. Barrett,297,,157,140
+Scott,Johnson 1,Johnson Township Trustee,,1,DEM,Robbie L Combs,386,,212,174
+Scott,Johnson 1,Johnson Township Board Member,,3,DEM,Glenda Buckner,235,,127,108
+Scott,Johnson 1,Johnson Township Board Member,,3,DEM,Lonnie J Combs,269,,155,114
+Scott,Johnson 1,Johnson Township Board Member,,3,DEM,Peggy S Toppe,227,,130,97
+Scott,Johnson 1,Scott Co SB District 2 Lexington Twp,,1,,Brandon Shields,376,,220,156
+Scott,Johnson 1,Scott Co SB District 2-ViennaTwp,,1,,Write-In,84,,52,32
+Scott,Johnson 1,Court of Appeals District 4-DeBoer,,1,,Yes,299,,175,124
+Scott,Johnson 1,Court of Appeals District 4-DeBoer,,1,,No,168,,95,73
+Scott,Johnson 1,Court of Appeals District 5-Felix,,1,,Yes,294,,171,123
+Scott,Johnson 1,Court of Appeals District 5-Felix,,1,,No,164,,92,72
+Scott,Johnson 1,in diana Tax Court-McAdam,,1,,Yes,306,,182,124
+Scott,Johnson 1,in diana Tax Court-McAdam,,1,,No,159,,87,72
+Scott,Lexington 1,Public Question-Right to Bail,,1,,Yes,256,,124,132
+Scott,Lexington 1,Public Question-Right to Bail,,1,,No,151,,76,75
+Scott,Lexington 1,Public Question-Judge Residence,,1,,Yes,282,,136,146
+Scott,Lexington 1,Public Question-Judge Residence,,1,,No,122,,61,61
+Scott,Lexington 1,Secretary of State,,1,REP,Max Engling,266,,133,133
+Scott,Lexington 1,Secretary of State,,1,DEM,Beau Bayh,159,,69,90
+Scott,Lexington 1,Secretary of State,,1,LBT,Lauri A. Shillings,14,,6,8
+Scott,Lexington 1,Secretary of State,,1,LIN,GREG BALLARD,11,,8,3
+Scott,Lexington 1,Secretary of State,,1,,Write-In,0,,,
+Scott,Lexington 1,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,279,,139,140
+Scott,Lexington 1,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,144,,60,84
+Scott,Lexington 1,State Comptroller Auditor of State,,1,LBT,John Schick,22,,15,7
+Scott,Lexington 1,Treasurer of State,,1,REP,Daniel Elliott,313,,157,156
+Scott,Lexington 1,Treasurer of State,,1,DEM,Coumba Kebe,127,,58,69
+Scott,Lexington 1,U.S. House,9,1,REP,Erin Houchin,301,,154,147
+Scott,Lexington 1,U.S. House,9,1,DEM,Brad A. Meyer,136,,54,82
+Scott,Lexington 1,U.S. House,9,1,LBT,Tonya L. Hudson,12,,7,5
+Scott,Lexington 1,U.S. House,9,1,,Write-In,0,,0,0
+Scott,Lexington 1,State Senate,43,1,REP,Randall D. Maxwell,299,,150,149
+Scott,Lexington 1,State Senate,43,1,DEM,Byron E. Holland,149,,64,85
+Scott,Lexington 1,State House,66,1,REP,Zach Payne,301,,152,149
+Scott,Lexington 1,State House,66,1,DEM,Ryan Price,145,,62,83
+Scott,Lexington 1,Prosecuting Atty 6th Judicial Circuit,,1,REP,Chris A. Owens,356,,175,181
+Scott,Lexington 1,County Auditor,,1,REP,Kristi Richie Johnson,343,,170,173
+Scott,Lexington 1,County Sheriff,,1,REP,Scott Zellers,255,,124,131
+Scott,Lexington 1,County Sheriff,,1,DEM,Joe Guarneri,201,,93,108
+Scott,Lexington 1,County Assessor,,1,DEM,Jennifer Lucas Binkley,240,,111,129
+Scott,Lexington 1,County Commissioner District 3,,1,REP,Greg A. Prince,348,,170,178
+Scott,Lexington 1,County Council Member District 2,,1,REP,John M Miller Jr,263,,128,135
+Scott,Lexington 1,County Council Member District 2,,1,DEM,David G. Barrett,186,,87,99
+Scott,Lexington 1,Lexington Township Trustee,,1,REP,Danny Basham,351,,179,172
+Scott,Lexington 1,Lexington Township Board Member,,3,REP,Aaron Bressler,222,,105,117
+Scott,Lexington 1,Lexington Township Board Member,,3,REP,Tammy Lowe Caudell,153,,72,81
+Scott,Lexington 1,Lexington Township Board Member,,3,REP,Mike Higgins,200,,98,102
+Scott,Lexington 1,Scott Co SB District 2 Lexington Twp,,1,,Brandon Shields,288,,148,140
+Scott,Lexington 1,Scott Co SB District 2-ViennaTwp,,1,,Write-In,52,,30,22
+Scott,Lexington 1,Court of Appeals District 4-DeBoer,,1,,Yes,238,,110,128
+Scott,Lexington 1,Court of Appeals District 4-DeBoer,,1,,No,91,,52,40
+Scott,Lexington 1,Court of Appeals District 5-Felix,,1,,Yes,237,,109,128
+Scott,Lexington 1,Court of Appeals District 5-Felix,,1,,No,94,,54,40
+Scott,Lexington 1,in diana Tax Court-McAdam,,1,,Yes,239,,109,130
+Scott,Lexington 1,in diana Tax Court-McAdam,,1,,No,93,,55,38
+Scott,Lexington 2,Public Question-Right to Bail,,1,,Yes,222,,113,109
+Scott,Lexington 2,Public Question-Right to Bail,,1,,No,133,,59,74
+Scott,Lexington 2,Public Question-Judge Residence,,1,,Yes,229,,107,122
+Scott,Lexington 2,Public Question-Judge Residence,,1,,No,127,,65,62
+Scott,Lexington 2,Secretary of State,,1,REP,Max Engling,219,,111,108
+Scott,Lexington 2,Secretary of State,,1,DEM,Beau Bayh,137,,55,82
+Scott,Lexington 2,Secretary of State,,1,LBT,Lauri A. Shillings,8,,5,3
+Scott,Lexington 2,Secretary of State,,1,LIN,GREG BALLARD,11,,7,4
+Scott,Lexington 2,Secretary of State,,1,,Write-In,0,,0,0
+Scott,Lexington 2,Secretary of State,,1,,MO TESPOR P05 os,0,,0,0
+Scott,Lexington 2,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,226,,116,110
+Scott,Lexington 2,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,134,,57,77
+Scott,Lexington 2,State Comptroller Auditor of State,,1,LBT,John Schick,10,,4,6
+Scott,Lexington 2,Treasurer of State,,1,REP,Daniel Elliott,248,,130,118
+Scott,Lexington 2,Treasurer of State,,1,DEM,Coumba Kebe,114,,42,72
+Scott,Lexington 2,U.S. House,9,1,REP,Erin Houchin,255,,133,122
+Scott,Lexington 2,U.S. House,9,1,DEM,Brad A. Meyer,120,,45,75
+Scott,Lexington 2,U.S. House,9,1,LBT,Tonya L. Hudson,8,,6,2
+Scott,Lexington 2,U.S. House,9,1,,Write-In,0,,0,0
+Scott,Lexington 2,State Senate,43,1,REP,Randall D. Maxwell,244,,127,117
+Scott,Lexington 2,State Senate,43,1,DEM,Byron E. Holland,130,,53,77
+Scott,Lexington 2,State House,66,1,REP,Zach Payne,251,,127,124
+Scott,Lexington 2,State House,66,1,DEM,Ryan Price,126,,54,72
+Scott,Lexington 2,Prosecuting Atty 6th Judicial Circuit,,1,REP,Chris A. Owens,294,,146,148
+Scott,Lexington 2,County Auditor,,1,REP,Kristi Richie Johnson,281,,143,138
+Scott,Lexington 2,County Sheriff,,1,REP,Scott Zellers,199,,103,96
+Scott,Lexington 2,County Sheriff,,1,DEM,Joe Guarneri,189,,82,107
+Scott,Lexington 2,County Assessor,,1,DEM,Jennifer Lucas Binkley,237,,117,120
+Scott,Lexington 2,County Commissioner District 3,,1,REP,Greg A. Prince,289,,144,145
+Scott,Lexington 2,County Council Member District 2,,1,REP,John M Miller Jr,203,,90,113
+Scott,Lexington 2,County Council Member District 2,,1,DEM,David G. Barrett,176,,94,82
+Scott,Lexington 2,Lexington Township Trustee,,1,REP,Danny Basham,298,,147,151
+Scott,Lexington 2,Lexington Township Board Member,,3,REP,Aaron Bressler,190,,95,95
+Scott,Lexington 2,Lexington Township Board Member,,3,REP,Tammy Lowe Caudell,162,,79,83
+Scott,Lexington 2,Lexington Township Board Member,,3,REP,Mike Higgins,176,,85,91
+Scott,Lexington 2,Scott Co SB District 2 Lexington Twp,,1,,Brandon Shields,256,,130,126
+Scott,Lexington 2,Scott Co SB District 2-ViennaTwp,,1,,Write-In,72,,39,33
+Scott,Lexington 2,Court of Appeals District 4-DeBoer,,1,,Yes,182,,83,99
+Scott,Lexington 2,Court of Appeals District 4-DeBoer,,1,,No,127,,65,62
+Scott,Lexington 2,Court of Appeals District 5-Felix,,1,,Yes,179,,84,95
+Scott,Lexington 2,Court of Appeals District 5-Felix,,1,,No,126,,62,64
+Scott,Lexington 2,in diana Tax Court-McAdam,,1,,Yes,190,,88,102
+Scott,Lexington 2,in diana Tax Court-McAdam,,1,,No,120,,61,59
+Scott,Lexington 3,Public Question-Right to Bail,,1,,Yes,37,,23,14
+Scott,Lexington 3,Public Question-Right to Bail,,1,,No,25,,19,6
+Scott,Lexington 3,Public Question-Judge Residence,,1,,Yes,31,,24,7
+Scott,Lexington 3,Public Question-Judge Residence,,1,,No,30,,20,10
+Scott,Lexington 3,Secretary of State,,1,REP,Max Engling,36,,29,7
+Scott,Lexington 3,Secretary of State,,1,DEM,Beau Bayh,23,,14,9
+Scott,Lexington 3,Secretary of State,,1,LBT,Lauri A. Shillings,5,,4,1
+Scott,Lexington 3,Secretary of State,,1,LIN,GREG BALLARD,1,,0,1
+Scott,Lexington 3,Secretary of State,,1,,Write-In,0,,,
+Scott,Lexington 3,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,34,,27,7
+Scott,Lexington 3,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,21,,14,7
+Scott,Lexington 3,State Comptroller Auditor of State,,1,LBT,John Schick,7,,5,2
+Scott,Lexington 3,Treasurer of State,,1,REP,Daniel Elliott,45,,34,11
+Scott,Lexington 3,Treasurer of State,,1,DEM,Coumba Kebe,17,,13,4
+Scott,Lexington 3,U.S. House,9,1,REP,Erin Houchin,46,,32,14
+Scott,Lexington 3,U.S. House,9,1,DEM,Brad A. Meyer,17,,12,5
+Scott,Lexington 3,U.S. House,9,1,LBT,Tonya L. Hudson,3,,3,0
+Scott,Lexington 3,U.S. House,9,1,,Write-In,0,,0,0
+Scott,Lexington 3,State Senate,43,1,REP,Randall D. Maxwell,46,,34,12
+Scott,Lexington 3,State Senate,43,1,DEM,Byron E. Holland,19,,13,6
+Scott,Lexington 3,State House,66,1,REP,Zach Payne,48,,33,5
+Scott,Lexington 3,State House,66,1,DEM,Ryan Price,17,,14,3
+Scott,Lexington 3,Prosecuting Atty 6th Judicial Circuit,,1,REP,Chris A. Owens,48,,34,14
+Scott,Lexington 3,County Auditor,,1,REP,Kristi Richie Johnson,47,,35,12
+Scott,Lexington 3,County Sheriff,,1,REP,Scott Zellers,40,,31,9
+Scott,Lexington 3,County Sheriff,,1,DEM,Joe Guarneri,28,,15,13
+Scott,Lexington 3,County Assessor,,1,DEM,Jennifer Lucas Binkley,42,,29,3
+Scott,Lexington 3,County Commissioner District 3,,1,REP,Greg A. Prince,53,,37,16
+Scott,Lexington 3,County Council Member District 2,,1,REP,John M Miller Jr,36,,27,9
+Scott,Lexington 3,County Council Member District 2,,1,DEM,David G. Barrett,28,,19,9
+Scott,Lexington 3,Lexington Township Trustee,,1,REP,Danny Basham,55,,40,15
+Scott,Lexington 3,Lexington Township Board Member,,3,REP,Aaron Bressler,33,,21,12
+Scott,Lexington 3,Lexington Township Board Member,,3,REP,Tammy Lowe Caudell,32,,21,11
+Scott,Lexington 3,Lexington Township Board Member,,3,REP,Mike Higgins,33,,21,12
+Scott,Lexington 3,Scott Co SB District 2 Lexington Twp,,1,,Brandon Shields,42,,32,10
+Scott,Lexington 3,Scott Co SB District 2-ViennaTwp,,1,,Write-In,13,,7,6
+Scott,Lexington 3,Court of Appeals District 4-DeBoer,,1,,Yes,31,,24,7
+Scott,Lexington 3,Court of Appeals District 4-DeBoer,,1,,No,20,,11,9
+Scott,Lexington 3,Court of Appeals District 5-Felix,,1,,Yes,31,,24,7
+Scott,Lexington 3,Court of Appeals District 5-Felix,,1,,No,20,,11,9
+Scott,Lexington 3,in diana Tax Court-McAdam,,1,,Yes,32,,25,7
+Scott,Lexington 3,in diana Tax Court-McAdam,,1,,No,19,,10,9
+Scott,Vienna 1,Public Question-Right to Bail,,1,,Yes,346,,197,149
+Scott,Vienna 1,Public Question-Right to Bail,,1,,No,185,,99,86
+Scott,Vienna 1,Public Question-Judge Residence,,1,,Yes,332,,183,149
+Scott,Vienna 1,Public Question-Judge Residence,,1,,No,204,,119,85
+Scott,Vienna 1,Secretary of State,,1,REP,Max Engling,334,,203,131
+Scott,Vienna 1,Secretary of State,,1,DEM,Beau Bayh,206,,93,113
+Scott,Vienna 1,Secretary of State,,1,LBT,Lauri A. Shillings,18,,14,4
+Scott,Vienna 1,Secretary of State,,1,LIN,GREG BALLARD,9,,8,1
+Scott,Vienna 1,Secretary of State,,1,,Write-In,2,,0,2
+Scott,Vienna 1,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,339,,208,131
+Scott,Vienna 1,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,191,,83,108
+Scott,Vienna 1,State Comptroller Auditor of State,,1,LBT,John Schick,18,,15,3
+Scott,Vienna 1,Treasurer of State,,1,REP,Daniel Elliott,371,,231,140
+Scott,Vienna 1,Treasurer of State,,1,DEM,Coumba Kebe,178,,77,101
+Scott,Vienna 1,U.S. House,9,1,REP,Erin Houchin,376,,230,176
+Scott,Vienna 1,U.S. House,9,1,DEM,Brad A. Meyer,188,,81,107
+Scott,Vienna 1,U.S. House,9,1,LBT,Tonya L. Hudson,14,,12,2
+Scott,Vienna 1,U.S. House,9,1,,Write-In,0,,0,0
+Scott,Vienna 1,State Senate,43,1,REP,Randall D. Maxwell,371,,226,145
+Scott,Vienna 1,State Senate,43,1,DEM,Byron E. Holland,197,,88,109
+Scott,Vienna 1,State House,66,1,REP,Zach Payne,376,,235,141
+Scott,Vienna 1,State House,66,1,DEM,Ryan Price,191,,81,110
+Scott,Vienna 1,Prosecuting Atty 6th Judicial Circuit,,1,REP,Chris A. Owens,437,,261,176
+Scott,Vienna 1,County Auditor,,1,REP,Kristi Richie Johnson,433,,265,168
+Scott,Vienna 1,County Sheriff,,1,REP,Scott Zellers,342,,216,126
+Scott,Vienna 1,County Sheriff,,1,DEM,Joe Guarneri,241,,108,133
+Scott,Vienna 1,County Assessor,,1,DEM,Jennifer Lucas Binkley,332,,176,156
+Scott,Vienna 1,County Commissioner District 3,,1,REP,Greg A. Prince,432,,260,172
+Scott,Vienna 1,County Council Member District 3,,1,REP,John M Collins,428,,261,167
+Scott,Vienna 1,Vienna Township Trustee,,1,REP,Randy Richey,428,,264,164
+Scott,Vienna 1,Vienna Township Board Member,,3,REP,Jason Applegate,301,,189,112
+Scott,Vienna 1,Vienna Township Board Member,,3,REP,Patty Clancy,220,,128,92
+Scott,Vienna 1,Vienna Township Board Member,,3,DEM,Mark Hays,223,,117,106
+Scott,Vienna 1,Scott Co SB District 2 Lexington Twp,,1,,Brandon Shields,330,,207,123
+Scott,Vienna 1,Scott Co SB District 2-ViennaTwp,,1,,Write-In,124,,62,62
+Scott,Vienna 1,Court of Appeals District 4-DeBoer,,1,,Yes,274,,158,116
+Scott,Vienna 1,Court of Appeals District 4-DeBoer,,1,,No,149,,86,63
+Scott,Vienna 1,Court of Appeals District 5-Felix,,1,,Yes,262,,156,106
+Scott,Vienna 1,Court of Appeals District 5-Felix,,1,,No,152,,85,67
+Scott,Vienna 1,in diana Tax Court-McAdam,,1,,Yes,277,,165,112
+Scott,Vienna 1,in diana Tax Court-McAdam,,1,,No,149,,80,69
+Scott,Vienna 2,Public Question-Right to Bail,,1,,Yes,177,,115,62
+Scott,Vienna 2,Public Question-Right to Bail,,1,,No,118,,69,49
+Scott,Vienna 2,Public Question-Judge Residence,,1,,Yes,191,,114,77
+Scott,Vienna 2,Public Question-Judge Residence,,1,,No,105,,70,35
+Scott,Vienna 2,Secretary of State,,1,REP,Max Engling,138,,92,46
+Scott,Vienna 2,Secretary of State,,1,DEM,Beau Bayh,157,,92,65
+Scott,Vienna 2,Secretary of State,,1,LBT,Lauri A. Shillings,13,,11,2
+Scott,Vienna 2,Secretary of State,,1,LIN,GREG BALLARD,4,,1,3
+Scott,Vienna 2,Secretary of State,,1,,Write-In,0,,0,0
+Scott,Vienna 2,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,138,,90,48
+Scott,Vienna 2,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,152,,88,64
+Scott,Vienna 2,State Comptroller Auditor of State,,1,LBT,John Schick,13,,10,3
+Scott,Vienna 2,Treasurer of State,,1,REP,Daniel Elliott,162,,102,60
+Scott,Vienna 2,Treasurer of State,,1,DEM,Coumba Kebe,136,,81,55
+Scott,Vienna 2,U.S. House,9,1,REP,Erin Houchin,175,,110,65
+Scott,Vienna 2,U.S. House,9,1,DEM,Brad A. Meyer,132,,76,56
+Scott,Vienna 2,U.S. House,9,1,LBT,Tonya L. Hudson,11,,11,0
+Scott,Vienna 2,U.S. House,9,1,,Write-In,1,,1,0
+Scott,Vienna 2,State Senate,43,1,REP,Randall D. Maxwell,153,,101,52
+Scott,Vienna 2,State Senate,43,1,DEM,Byron E. Holland,156,,91,65
+Scott,Vienna 2,State House,66,1,REP,Zach Payne,163,,107,56
+Scott,Vienna 2,State House,66,1,DEM,Ryan Price,149,,89,60
+Scott,Vienna 2,Prosecuting Atty 6th Judicial Circuit,,1,REP,Chris A. Owens,219,,138,81
+Scott,Vienna 2,County Auditor,,1,REP,Kristi Richie Johnson,209,,126,83
+Scott,Vienna 2,County Sheriff,,1,REP,Scott Zellers,194,,113,81
+Scott,Vienna 2,County Sheriff,,1,DEM,Joe Guarneri,134,,87,47
+Scott,Vienna 2,County Assessor,,1,DEM,Jennifer Lucas Binkley,208,,132,76
+Scott,Vienna 2,County Commissioner District 3,,1,REP,Greg A. Prince,219,,136,83
+Scott,Vienna 2,County Council Member District 4,,1,REP,James (J.R.) Ward,145,,91,54
+Scott,Vienna 2,County Council Member District 4,,1,DEM,James D. Coomer,172,,105,67
+Scott,Vienna 2,Vienna Township Trustee,,1,REP,Randy Richey,215,,134,81
+Scott,Vienna 2,Vienna Township Board Member,,3,REP,Jason Applegate,142,,90,42
+Scott,Vienna 2,Vienna Township Board Member,,3,REP,Patty Clancy,96,,61,35
+Scott,Vienna 2,Vienna Township Board Member,,3,DEM,Mark Hays,144,,85,59
+Scott,Vienna 2,Scott Co SB District 2 Lexington Twp,,1,,Brandon Shields,196,,132,64
+Scott,Vienna 2,Scott Co SB District 2-ViennaTwp,,1,,Write-In,66,,31,35
+Scott,Vienna 2,Court of Appeals District 4-DeBoer,,1,,Yes,157,,95,62
+Scott,Vienna 2,Court of Appeals District 4-DeBoer,,1,,No,80,,56,24
+Scott,Vienna 2,Court of Appeals District 5-Felix,,1,,Yes,153,,92,61
+Scott,Vienna 2,Court of Appeals District 5-Felix,,1,,No,82,,56,26
+Scott,Vienna 2,in diana Tax Court-McAdam,,1,,Yes,162,,96,66
+Scott,Vienna 2,in diana Tax Court-McAdam,,1,,No,78,,55,23
+Scott,Vienna 3,Public Question-Right to Bail,,1,,Yes,150,,91,53
+Scott,Vienna 3,Public Question-Right to Bail,,1,,No,109,,63,46
+Scott,Vienna 3,Public Question-Judge Residence,,1,,Yes,176,,102,74
+Scott,Vienna 3,Public Question-Judge Residence,,1,,No,84,,53,31
+Scott,Vienna 3,Secretary of State,,1,REP,Max Engling,128,,86,42
+Scott,Vienna 3,Secretary of State,,1,DEM,Beau Bayh,137,,66,71
+Scott,Vienna 3,Secretary of State,,1,LBT,Lauri A. Shillings,8,,8,0
+Scott,Vienna 3,Secretary of State,,1,LIN,GREG BALLARD,2,,1,1
+Scott,Vienna 3,Secretary of State,,1,,Write-In,0,,0,0
+Scott,Vienna 3,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,139,,88,51
+Scott,Vienna 3,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,125,,63,62
+Scott,Vienna 3,State Comptroller Auditor of State,,1,LBT,John Schick,11,,10,1
+Scott,Vienna 3,Treasurer of State,,1,REP,Daniel Elliott,153,,95,58
+Scott,Vienna 3,Treasurer of State,,1,DEM,Coumba Kebe,112,,59,53
+Scott,Vienna 3,U.S. House,9,1,REP,Erin Houchin,158,,99,59
+Scott,Vienna 3,U.S. House,9,1,DEM,Brad A. Meyer,113,,58,55
+Scott,Vienna 3,U.S. House,9,1,LBT,Tonya L. Hudson,7,,5,2
+Scott,Vienna 3,U.S. House,9,1,,Write-In,1,,1,0
+Scott,Vienna 3,State Senate,43,1,REP,Randall D. Maxwell,147,,96,51
+Scott,Vienna 3,State Senate,43,1,DEM,Byron E. Holland,126,,63,63
+Scott,Vienna 3,State House,66,1,REP,Zach Payne,160,,98,62
+Scott,Vienna 3,State House,66,1,DEM,Ryan Price,117,,63,54
+Scott,Vienna 3,Prosecuting Atty 6th Judicial Circuit,,1,REP,Chris A. Owens,199,,120,79
+Scott,Vienna 3,County Auditor,,1,REP,Kristi Richie Johnson,198,,119,79
+Scott,Vienna 3,County Sheriff,,1,REP,Scott Zellers,137,,89,48
+Scott,Vienna 3,County Sheriff,,1,DEM,Joe Guarneri,145,,76,69
+Scott,Vienna 3,County Assessor,,1,DEM,Jennifer Lucas Binkley,171,,101,70
+Scott,Vienna 3,County Commissioner District 3,,1,REP,Greg A. Prince,188,,113,75
+Scott,Vienna 3,County Council Member District 3,,1,REP,John M Collins,199,,125,74
+Scott,Vienna 3,Vienna Township Trustee,,1,REP,Randy Richey,199,,121,78
+Scott,Vienna 3,Vienna Township Board Member,,3,REP,Jason Applegate,127,,79,48
+Scott,Vienna 3,Vienna Township Board Member,,3,REP,Patty Clancy,82,,55,27
+Scott,Vienna 3,Vienna Township Board Member,,3,DEM,Mark Hays,135,,80,55
+Scott,Vienna 3,Scott Co SB District 2 Lexington Twp,,1,,Brandon Shields,173,,104,69
+Scott,Vienna 3,Scott Co SB District 2-ViennaTwp,,1,,Write-In,42,,20,22
+Scott,Vienna 3,Court of Appeals District 4-DeBoer,,1,,Yes,145,,83,62
+Scott,Vienna 3,Court of Appeals District 4-DeBoer,,1,,No,70,,45,25
+Scott,Vienna 3,Court of Appeals District 5-Felix,,1,,Yes,128,,72,56
+Scott,Vienna 3,Court of Appeals District 5-Felix,,1,,No,81,,54,27
+Scott,Vienna 3,in diana Tax Court-McAdam,,1,,Yes,137,,78,59
+Scott,Vienna 3,in diana Tax Court-McAdam,,1,,No,75,,49,26
+Scott,Vienna 4,Public Question-Right to Bail,,1,,Yes,237,,136,101
+Scott,Vienna 4,Public Question-Right to Bail,,1,,No,141,,87,54
+Scott,Vienna 4,Public Question-Judge Residence,,1,,Yes,239,,134,105
+Scott,Vienna 4,Public Question-Judge Residence,,1,,No,148,,94,54
+Scott,Vienna 4,Secretary of State,,1,REP,Max Engling,205,,131,74
+Scott,Vienna 4,Secretary of State,,1,DEM,Beau Bayh,187,,94,93
+Scott,Vienna 4,Secretary of State,,1,LBT,Lauri A. Shillings,12,,9,3
+Scott,Vienna 4,Secretary of State,,1,LIN,GREG BALLARD,8,,6,5
+Scott,Vienna 4,Secretary of State,,1,,Write-In,0,,0,0
+Scott,Vienna 4,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,218,,138,80
+Scott,Vienna 4,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,170,,91,79
+Scott,Vienna 4,State Comptroller Auditor of State,,1,LBT,John Schick,17,,8,9
+Scott,Vienna 4,Treasurer of State,,1,REP,Daniel Elliott,245,,152,93
+Scott,Vienna 4,Treasurer of State,,1,DEM,Coumba Kebe,156,,85,71
+Scott,Vienna 4,U.S. House,9,1,REP,Erin Houchin,257,,158,99
+Scott,Vienna 4,U.S. House,9,1,DEM,Brad A. Meyer,154,,80,74
+Scott,Vienna 4,U.S. House,9,1,LBT,Tonya L. Hudson,9,,6,3
+Scott,Vienna 4,U.S. House,9,1,,Write-In,1,,1,0
+Scott,Vienna 4,State Senate,43,1,REP,Randall D. Maxwell,230,,143,87
+Scott,Vienna 4,State Senate,43,1,DEM,Byron E. Holland,182,,95,87
+Scott,Vienna 4,State House,66,1,REP,Zach Payne,247,,153,94
+Scott,Vienna 4,State House,66,1,DEM,Ryan Price,166,,88,78
+Scott,Vienna 4,Prosecuting Atty 6th Judicial Circuit,,1,REP,Chris A. Owens,302,,189,113
+Scott,Vienna 4,County Auditor,,1,REP,Kristi Richie Johnson,284,,173,111
+Scott,Vienna 4,County Sheriff,,1,REP,Scott Zellers,233,,137,96
+Scott,Vienna 4,County Sheriff,,1,DEM,Joe Guarneri,194,,111,83
+Scott,Vienna 4,County Assessor,,1,DEM,Jennifer Lucas Binkley,258,,152,106
+Scott,Vienna 4,County Commissioner District 3,,1,REP,Greg A. Prince,298,,180,118
+Scott,Vienna 4,County Council Member District 4,,1,REP,James (J.R.) Ward,193,,115,78
+Scott,Vienna 4,County Council Member District 4,,1,DEM,James D. Coomer,222,,124,98
+Scott,Vienna 4,Vienna Township Trustee,,1,REP,Randy Richey,274,,170,104
+Scott,Vienna 4,Vienna Township Board Member,,3,REP,Jason Applegate,179,,116,63
+Scott,Vienna 4,Vienna Township Board Member,,3,REP,Patty Clancy,109,,68,41
+Scott,Vienna 4,Vienna Township Board Member,,3,DEM,Mark Hays,178,,100,78
+Scott,Vienna 4,Scott Co SB District 2 Lexington Twp,,1,,Brandon Shields,241,,156,85
+Scott,Vienna 4,Scott Co SB District 2-ViennaTwp,,1,,Write-In,88,,50,38
+Scott,Vienna 4,Court of Appeals District 4-DeBoer,,1,,Yes,210,,132,78
+Scott,Vienna 4,Court of Appeals District 4-DeBoer,,1,,No,99,,62,37
+Scott,Vienna 4,Court of Appeals District 5-Felix,,1,,Yes,206,,132,74
+Scott,Vienna 4,Court of Appeals District 5-Felix,,1,,No,100,,60,40
+Scott,Vienna 4,in diana Tax Court-McAdam,,1,,Yes,212,,136,76
+Scott,Vienna 4,in diana Tax Court-McAdam,,1,,No,95,,57,38
+Scott,Vienna 5,Public Question-Right to Bail,,1,,Yes,342,,177,165
+Scott,Vienna 5,Public Question-Right to Bail,,1,,No,210,,122,88
+Scott,Vienna 5,Public Question-Judge Residence,,1,,Yes,356,,187,169
+Scott,Vienna 5,Public Question-Judge Residence,,1,,No,198,,107,91
+Scott,Vienna 5,Secretary of State,,1,REP,Max Engling,313,,182,131
+Scott,Vienna 5,Secretary of State,,1,DEM,Beau Bayh,259,,118,141
+Scott,Vienna 5,Secretary of State,,1,LBT,Lauri A. Shillings,10,,7,3
+Scott,Vienna 5,Secretary of State,,1,LIN,GREG BALLARD,4,,4,0
+Scott,Vienna 5,Secretary of State,,1,,Write-In,1,,1,0
+Scott,Vienna 5,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,337,,191,146
+Scott,Vienna 5,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,221,,103,118
+Scott,Vienna 5,State Comptroller Auditor of State,,1,LBT,John Schick,18,,12,6
+Scott,Vienna 5,Treasurer of State,,1,REP,Daniel Elliott,362,,211,151
+Scott,Vienna 5,Treasurer of State,,1,DEM,Coumba Kebe,206,,93,113
+Scott,Vienna 5,U.S. House,9,1,REP,Erin Houchin,379,,217,162
+Scott,Vienna 5,U.S. House,9,1,DEM,Brad A. Meyer,205,,92,113
+Scott,Vienna 5,U.S. House,9,1,LBT,Tonya L. Hudson,7,,4,3
+Scott,Vienna 5,U.S. House,9,1,,Write-In,2,,1,1
+Scott,Vienna 5,State Senate,43,1,REP,Randall D. Maxwell,350,,201,149
+Scott,Vienna 5,State Senate,43,1,DEM,Byron E. Holland,230,,109,121
+Scott,Vienna 5,State House,66,1,REP,Zach Payne,364,,212,152
+Scott,Vienna 5,State House,66,1,DEM,Ryan Price,228,,101,127
+Scott,Vienna 5,Prosecuting Atty 6th Judicial Circuit,,1,REP,Chris A. Owens,441,,250,191
+Scott,Vienna 5,County Auditor,,1,REP,Kristi Richie Johnson,423,,246,177
+Scott,Vienna 5,County Sheriff,,1,REP,Scott Zellers,354,,200,154
+Scott,Vienna 5,County Sheriff,,1,DEM,Joe Guarneri,251,,117,134
+Scott,Vienna 5,County Assessor,,1,DEM,Jennifer Lucas Binkley,373,,197,176
+Scott,Vienna 5,County Commissioner District 3,,1,REP,Greg A. Prince,434,,247,187
+Scott,Vienna 5,County Council Member District 4,,1,REP,James (J.R.) Ward,279,,159,120
+Scott,Vienna 5,County Council Member District 4,,1,DEM,James D. Coomer,311,,154,157
+Scott,Vienna 5,Vienna Township Trustee,,1,REP,Randy Richey,407,,241,166
+Scott,Vienna 5,Vienna Township Board Member,,3,REP,Jason Applegate,278,,146,132
+Scott,Vienna 5,Vienna Township Board Member,,3,REP,Patty Clancy,235,,137,98
+Scott,Vienna 5,Vienna Township Board Member,,3,DEM,Mark Hays,244,,125,119
+Scott,Vienna 5,Scott Co SB District 2 Lexington Twp,,1,,Brandon Shields,361,,215,146
+Scott,Vienna 5,Scott Co SB District 2-ViennaTwp,,1,,Write-In,132,,69,63
+Scott,Vienna 5,Court of Appeals District 4-DeBoer,,1,,Yes,311,,182,129
+Scott,Vienna 5,Court of Appeals District 4-DeBoer,,1,,No,144,,76,68
+Scott,Vienna 5,Court of Appeals District 5-Felix,,1,,Yes,301,,181,120
+Scott,Vienna 5,Court of Appeals District 5-Felix,,1,,No,147,,76,72
+Scott,Vienna 5,in diana Tax Court-McAdam,,1,,Yes,316,,184,132
+Scott,Vienna 5,in diana Tax Court-McAdam,,1,,No,142,,76,66
+Scott,Vienna 6,Public Question-Right to Bail,,1,,Yes,279,,157,122
+Scott,Vienna 6,Public Question-Right to Bail,,1,,No,152,,81,71
+Scott,Vienna 6,Public Question-Judge Residence,,1,,Yes,268,,148,120
+Scott,Vienna 6,Public Question-Judge Residence,,1,,No,163,,90,73
+Scott,Vienna 6,Secretary of State,,1,REP,Max Engling,259,,173,86
+Scott,Vienna 6,Secretary of State,,1,DEM,Beau Bayh,175,,68,107
+Scott,Vienna 6,Secretary of State,,1,LBT,Lauri A. Shillings,10,,7,3
+Scott,Vienna 6,Secretary of State,,1,LIN,GREG BALLARD,7,,3,4
+Scott,Vienna 6,Secretary of State,,1,,Write-In,1,,1,0
+Scott,Vienna 6,State Comptroller Auditor of State,,1,REP,Elise Nieshalla,273,,181,92
+Scott,Vienna 6,State Comptroller Auditor of State,,1,DEM,Jessica Bailey,156,,56,100
+Scott,Vienna 6,State Comptroller Auditor of State,,1,LBT,John Schick,18,,13,5
+Scott,Vienna 6,Treasurer of State,,1,REP,Daniel Elliott,300,,191,109
+Scott,Vienna 6,Treasurer of State,,1,DEM,Coumba Kebe,139,,55,84
+Scott,Vienna 6,U.S. House,9,1,REP,Erin Houchin,309,,196,113
+Scott,Vienna 6,U.S. House,9,1,DEM,Brad A. Meyer,147,,54,93
+Scott,Vienna 6,U.S. House,9,1,LBT,Tonya L. Hudson,9,,6,3
+Scott,Vienna 6,U.S. House,9,1,,Write-In,1,,0,1
+Scott,Vienna 6,State Senate,43,1,REP,Randall D. Maxwell,297,,192,105
+Scott,Vienna 6,State Senate,43,1,DEM,Byron E. Holland,159,,59,100
+Scott,Vienna 6,State House,66,1,REP,Zach Payne,305,,195,110
+Scott,Vienna 6,State House,66,1,DEM,Ryan Price,155,,58,97
+Scott,Vienna 6,Prosecuting Atty 6th Judicial Circuit,,1,REP,Chris A. Owens,360,,211,149
+Scott,Vienna 6,County Auditor,,1,REP,Kristi Richie Johnson,333,,202,131
+Scott,Vienna 6,County Sheriff,,1,REP,Scott Zellers,275,,167,108
+Scott,Vienna 6,County Sheriff,,1,DEM,Joe Guarneri,197,,90,107
+Scott,Vienna 6,County Assessor,,1,DEM,Jennifer Lucas Binkley,275,,142,133
+Scott,Vienna 6,County Commissioner District 3,,1,REP,Greg A. Prince,337,,208,129
+Scott,Vienna 6,County Council Member District 3,,1,REP,John M Collins,339,,206,133
+Scott,Vienna 6,Vienna Township Trustee,,1,REP,Randy Richey,329,,200,129
+Scott,Vienna 6,Vienna Township Board Member,,3,REP,Jason Applegate,245,,149,96
+Scott,Vienna 6,Vienna Township Board Member,,3,REP,Patty Clancy,188,,105,83
+Scott,Vienna 6,Vienna Township Board Member,,3,DEM,Mark Hays,195,,80,115
+Scott,Vienna 6,Scott Co SB District 2 Lexington Twp,,1,,Brandon Shields,278,,167,111
+Scott,Vienna 6,Scott Co SB District 2-ViennaTwp,,1,,Write-In,137,,80,57
+Scott,Vienna 6,Court of Appeals District 4-DeBoer,,1,,Yes,239,,138,101
+Scott,Vienna 6,Court of Appeals District 4-DeBoer,,1,,No,108,,58,50
+Scott,Vienna 6,Court of Appeals District 5-Felix,,1,,Yes,232,,135,97
+Scott,Vienna 6,Court of Appeals District 5-Felix,,1,,No,111,,57,54
+Scott,Vienna 6,in diana Tax Court-McAdam,,1,,Yes,245,,142,103
+Scott,Vienna 6,in diana Tax Court-McAdam,,1,,No,101,,50,51

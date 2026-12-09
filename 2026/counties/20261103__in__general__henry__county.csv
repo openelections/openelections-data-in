@@ -1,0 +1,181 @@
+county,office,district,seats,party,candidate,votes,early_voting,election_day,absentee
+Henry,Registered Voters,,,,,31632,,,
+Henry,Ballots Cast,,,,,13001,,9284,3717
+Henry,Public Question #1,,1,,Yes,7585,,5573,2012
+Henry,Public Question #1,,1,,No,4871,,3415,1456
+Henry,Public Question #2,,1,,Yes,7927,,5746,2181
+Henry,Public Question #2,,1,,No,4546,,3250,1296
+Henry,Straight Party,,1,REP,Republican Party,4151,,3218,933
+Henry,Straight Party,,1,DEM,Democratic Party,1904,,1100,804
+Henry,Straight Party,,1,LBT,Libertarian Party,21,,16,5
+Henry,Straight Party,,1,LIN,Lincoln Party,13,,10,3
+Henry,Secretary of State,,1,REP,Max Engling,6958,,5412,1546
+Henry,Secretary of State,,1,DEM,Beau Bayh,5069,,3127,1942
+Henry,Secretary of State,,1,LBT,Lauri A. Shillings,255,,212,43
+Henry,Secretary of State,,1,LIN,Greg Ballard,576,,441,135
+Henry,Secretary of State,,1,,Brandon Venditti-Isley,1,,1,0
+Henry,Secretary of State,,1,,Wes Brown,1,,1,0
+Henry,Secretary of State,,1,,Andrew Delano,3,,3,0
+Henry,Secretary of State,,1,,Write-In,3,,3,0
+Henry,Auditor of State,,1,REP,Elise Nieshalla,7877,,6080,1797
+Henry,Auditor of State,,1,DEM,Jessica Bailey,4414,,2670,1744
+Henry,Auditor of State,,1,LBT,John Schick,473,,381,92
+Henry,Treasurer of State,,1,REP,Daniel Elliott,8605,,6634,1971
+Henry,Treasurer of State,,1,DEM,Coumba Kebe,4185,,2522,1663
+Henry,U.S. House,6,1,REP,Jefferson Shreve,8270,,6401,1869
+Henry,U.S. House,6,1,DEM,Cynthia (Cinde) Wirth,4497,,2730,1767
+Henry,U.S. House,6,1,,Max Engling,1,,1,0
+Henry,U.S. House,6,1,,Frank Brooks II,1,,1,0
+Henry,U.S. House,6,1,,Cortney Raines,1,,1,0
+Henry,U.S. House,6,1,,Ralph Hecht,1,,1,0
+Henry,U.S. House,6,1,,Wes Brown,1,,1,0
+Henry,U.S. House,6,1,,Big Chungus,1,,1,0
+Henry,U.S. House,6,1,,John Cena,1,,1,0
+Henry,U.S. House,6,1,,JD Knight,1,,1,0
+Henry,U.S. House,6,1,,John Pryor,1,,1,0
+Henry,U.S. House,6,1,,NA,1,,1,0
+Henry,U.S. House,6,1,,Kim Harry,1,,1,0
+Henry,U.S. House,6,1,,Jason Roberts,1,,1,0
+Henry,U.S. House,6,1,,Neither,1,,1,0
+Henry,U.S. House,6,1,,Nicholas Lockhart,1,,1,0
+Henry,U.S. House,6,1,,Mickey Mouse,1,,0,1
+Henry,U.S. House,6,1,,Greg Jarrett,1,,1,0
+Henry,U.S. House,6,1,,Aaron Davis,1,,1,0
+Henry,U.S. House,6,1,,Shelby Short,1,,1,0
+Henry,U.S. House,6,1,,Sebastion Crider,1,,1,0
+Henry,U.S. House,6,1,,Chris Ferris,1,,1,0
+Henry,U.S. House,6,1,,Joe Schmoe,1,,1,0
+Henry,U.S. House,6,1,,Amber Boyd,1,,1,0
+Henry,U.S. House,6,1,,Ty Webb,1,,1,0
+Henry,U.S. House,6,1,,Bugs Bunny,1,,1,0
+Henry,U.S. House,6,1,,Write-In,0,,0,0
+Henry,State Senate,27,1,REP,Jeff Raatz,8304,,6409,1895
+Henry,State Senate,27,1,DEM,Ronald Itnyre,4505,,2758,1747
+Henry,State House,33,1,REP,John (J.D.) Prescott,139,,122,17
+Henry,State House,33,1,DEM,John E Bartlett,91,,52,39
+Henry,State House,54,1,REP,Cory Criswell,8057,,6201,1856
+Henry,State House,54,1,DEM,Nan Polk,4344,,2646,1698
+Henry,State House,56,1,REP,Randy Retter,161,,141,20
+Henry,State House,56,1,DEM,Thomas Scott Rockwell,41,,27,14
+Henry,Prosecuting Attorney,,1,REP,Christi Brock,10584,,7961,2623
+Henry,Prosecuting Attorney,,1,DEM,NO Candidate Filed,0,,0,0
+Henry,County Clerk,,1,REP,Rachel A. Parham,10616,,8015,2601
+Henry,County Clerk,,1,DEM,NO Candidate Filed,0,,0,0
+Henry,County Auditor,,1,REP,Kellie Pierce,10627,,8034,2593
+Henry,County Auditor,,1,DEM,NO Candidate Filed,0,,0,0
+Henry,County Recorder,,1,REP,Miranda M. Madison,10672,,8058,2614
+Henry,County Recorder,,1,DEM,NO Candidate Filed,0,,0,0
+Henry,County Treasurer,,1,REP,Lisa R. Loveless,10657,,8037,2620
+Henry,County Treasurer,,1,DEM,NO Candidate Filed,0,,0,0
+Henry,County Sheriff,,1,REP,James (Jim) Nicholson,8543,,6523,2020
+Henry,County Sheriff,,1,DEM,David Bockover,4313,,2678,1635
+Henry,County Assessor,,1,REP,Billy (Bill) Lupchurch JR,10621,,8018,2603
+Henry,County Assessor,,1,DEM,NO Candidate Filed,0,,0,0
+Henry,Commissioner Northern District,,1,REP,Steve Dugger,10452,,7909,2543
+Henry,Commissioner Northern District,,1,DEM,NO Candidate Filed,0,,0,0
+Henry,County Council District 1,,1,REP,Clint E. Weaver,3152,,2149,1003
+Henry,County Council District 1,,1,DEM,NO Candidate Filed,0,,0,0
+Henry,County Council District 2,,1,REP,Mike Regner,1925,,1450,475
+Henry,County Council District 2,,1,DEM,NO Candidate Filed,0,,0,0
+Henry,County Council District 3,,1,REP,Shannon Thom,2180,,1758,422
+Henry,County Council District 3,,1,DEM,Angela Mahaffey,1043,,674,369
+Henry,County Council District 4,,1,REP,Joe Blackburn,2725,,2213,512
+Henry,County Council District 4,,1,DEM,NO Candidate Filed,0,,0,0
+Henry,Blue River Twp Trustee,,1,REP,Jeffrey (Jeff) Dean Murray,306,,258,48
+Henry,Blue River Twp Trustee,,1,DEM,NO Candidate Filed,0,,0,0
+Henry,Blue River Twp Board,,3,REP,Donalda Brown,249,,207,42
+Henry,Blue River Twp Board,,3,REP,Todd L. Brown,278,,232,46
+Henry,Blue River Twp Board,,3,REP,Andrea Johnson,277,,232,45
+Henry,Blue River Twp Board,,3,DEM,NO Candidate Filed,0,,0,0
+Henry,Dudley Twp Trustee,,1,REP,Linda Chew,305,,266,39
+Henry,Dudley Twp Trustee,,1,DEM,NO Candidate Filed,0,,0,0
+Henry,Dudley Twp Board,,3,REP,Julie Bowman,289,,258,31
+Henry,Dudley Twp Board,,3,REP,Dewey J. Hillman,252,,225,27
+Henry,Dudley Twp Board,,3,REP,Kameron Warman,255,,227,28
+Henry,Dudley Twp Board,,3,DEM,NO Candidate Filed,0,,0,0
+Henry,Fallcreek Twp Trustee,,1,REP,Joseph (Joey) Cooper,1037,,834,203
+Henry,Fallcreek Twp Trustee,,1,DEM,NO Candidate Filed,0,,0,0
+Henry,Fallcreek Twp Board,,3,REP,Angela M. Beck,855,,673,182
+Henry,Fallcreek Twp Board,,3,REP,Marty Dulworth,892,,710,182
+Henry,Fallcreek Twp Board,,3,REP,Kyle M. Hall,818,,659,159
+Henry,Fallcreek Twp Board,,3,DEM,Tim Mahaffey,411,,288,123
+Henry,Franklin Twp Trustee,,1,REP,Debra Barnes,293,,242,51
+Henry,Franklin Twp Trustee,,1,DEM,NO Candidate Filed,0,,0,0
+Henry,Franklin Twp Board,,3,REP,Diana Engle,258,,220,38
+Henry,Franklin Twp Board,,3,REP,Shari A. Green,246,,207,39
+Henry,Franklin Twp Board,,3,REP,Bradley V. Jones,258,,218,40
+Henry,Franklin Twp Board,,3,DEM,NO Candidate Filed,0,,0,0
+Henry,Greensboro Twp Trustee,,1,REP,NO Candidate Filed,0,,0,0
+Henry,Greensboro Twp Trustee,,1,DEM,Dakota Clark,292,,192,100
+Henry,Greensboro Twp Board,,3,REP,Debi J. Ware,363,,267,96
+Henry,Greensboro Twp Board,,3,DEM,Mary B. Pribble,202,,124,78
+Henry,Harrison Twp Trustee,,1,REP,Seth Dugger,396,,325,71
+Henry,Harrison Twp Trustee,,1,DEM,NO Candidate Filed,0,,0,0
+Henry,Harrison Twp Board,,3,REP,Wendy L. Butterfield,356,,291,65
+Henry,Harrison Twp Board,,3,REP,Joshua Ryan Fridley,332,,278,54
+Henry,Harrison Twp Board,,3,DEM,NO Candidate Filed,0,,0,0
+Henry,Henry Twp Trustee,,1,REP,Travis Lyall,3228,,2314,914
+Henry,Henry Twp Trustee,,1,DEM,KJ Kurt Sorrell,2459,,1439,1020
+Henry,Henry Twp Board,,3,REP,Brian L. Atkinson,3243,,2347,896
+Henry,Henry Twp Board,,3,REP,Micah Mattingly,3262,,2346,916
+Henry,Henry Twp Board,,3,REP,Richard Neal,3226,,2332,894
+Henry,Henry Twp Board,,3,DEM,Mary B. Nicholson-Tait,2599,,1596,1003
+Henry,Jefferson Twp Trustee,,1,REP,Melinda Grounds,403,,325,78
+Henry,Jefferson Twp Trustee,,1,DEM,NO Candidate Filed,0,,0,0
+Henry,Jefferson Twp Board,,3,REP,Rusty D. Conner,354,,283,71
+Henry,Jefferson Twp Board,,3,REP,Judy Shaw,335,,277,58
+Henry,Jefferson Twp Board,,3,REP,Shelly Shaw,329,,270,59
+Henry,Jefferson Twp Board,,3,DEM,NO Candidate Filed,0,,0,0
+Henry,Liberty Twp Trustee,,1,REP,NO Candidate Filed,0,,0,0
+Henry,Liberty Twp Trustee,,1,DEM,Melinda J. Goolsby,255,,194,61
+Henry,Prairie Twp Trustee,,1,REP,"Richard B, Graham",721,,556,165
+Henry,Prairie Twp Trustee,,1,DEM,Aleece Raw,300,,201,99
+Henry,Prairie Twp Board,,3,REP,Kris Lamar,754,,593,161
+Henry,Prairie Twp Board,,3,DEM,Raul Pinon,512,,369,143
+Henry,Spiceland Twp Trustee,,1,REP,Donna Tauber,539,,402,137
+Henry,Spiceland Twp Trustee,,1,DEM,NO Candidate Filed,0,,0,0
+Henry,Spiceland Twp Board,,3,REP,Abby Davis,442,,328,114
+Henry,Spiceland Twp Board,,3,REP,Keith A. Isaacs,455,,335,120
+Henry,Spiceland Twp Board,,3,REP,Phyllis Roland,482,,355,127
+Henry,Spiceland Twp Board,,3,DEM,Sam Goodwin,192,,125,67
+Henry,Wayne Twp Trustee,,1,REP,Susan K. Vanhoy,935,,736,199
+Henry,Wayne Twp Trustee,,1,DEM,NO Candidate Filed,0,,0,0
+Henry,Wayne Twp Board,,3,REP,Stephen A. Hibbert,775,,611,164
+Henry,Wayne Twp Board,,3,REP,Bradley W. Overman,786,,615,171
+Henry,Wayne Twp Board,,3,REP,Jeffrey A. Vanhoy,801,,628,173
+Henry,Wayne Twp Board,,3,DEM,NO Candidate Filed,0,,0,0
+Henry,Knightstown Clerk-Treasurer,,1,REP,Barton Joe Whitesitt,391,,336,55
+Henry,Knightstown Clerk-Treasurer,,1,DEM,NO Candidate Filed,0,,0,0
+Henry,Knightstown Town Council,,2,REP,Guy Louks,350,,300,50
+Henry,Knightstown Town Council,,2,REP,David A. Mattix,369,,319,50
+Henry,Knightstown Town Council,,2,DEM,NO Candidate Filed,0,,0,0
+Henry,Middletown Town Council,,2,REP,Dan Fountain,318,,256,62
+Henry,Middletown Town Council,,2,REP,Katie Simpson,330,,274,56
+Henry,Middletown Town Council,,2,DEM,NO Candidate Filed,0,,0,0
+Henry,Spiceland Town Council,,2,REP,Darrin Jacobs,194,,143,51
+Henry,Spiceland Town Council,,2,REP,Amelia Teague,191,,142,49
+Henry,Spiceland Town Council,,2,DEM,NO Candidate Filed,0,,0,0
+Henry,Blue River School,,2,REP,Rich King,757,,611,146
+Henry,Blue River School,,2,REP,Katharine N. (Nikki) Koontz,812,,629,183
+Henry,Blue River School,,2,,Ashley Beavers,590,,442,148
+Henry,Cab School Greensboro Twp,,1,,Thomas J. Schaetzle,1203,,897,306
+Henry,Cab School Ripley Twp,,1,,Wade Beatty,729,,576,153
+Henry,Cab School Ripley Twp,,1,,Laura Lane Wall,581,,403,178
+Henry,Cab School Wayne Twp,,1,REP,Cynthia (Suzee) Neal,1249,,957,292
+Henry,Nettlecreek School At-Large,,2,REP,Marcie Houghton,135,,121,14
+Henry,Nettlecreek School At-Large,,2,,Shaun Lieberman,107,,91,16
+Henry,Nettlecreek School District B,,1,REP,Cody Sankey,154,,139,15
+Henry,New Castle School Inside,,1,REP,Seth Lee,4370,,3117,1253
+Henry,New Castle School Outside,,1,REP,Josh Estelle,3096,,2176,920
+Henry,New Castle School Outside,,1,REP,Kenon Gray,1906,,1313,593
+Henry,South Henry School At-Large,,1,REP,Jeremiah Cummings,721,,568,153
+Henry,South Henry School At-Large,,1,,Jason Marshall,538,,415,123
+Henry,South Henry School Dudley Twp,,2,,Arther W. Claar,927,,750,177
+Henry,South Henry School Dudley Twp,,2,,Debra Hicks,976,,772,204
+Henry,Union School At-Large,,1,REP,Christina Marie Ogden,178,,146,32
+Henry,Retain DeBoer Court of Appeals,,1,,Yes,8234,,6049,2185
+Henry,Retain DeBoer Court of Appeals,,1,,No,3214,,2271,943
+Henry,Retain Felix Court of Appeals,,1,,Yes,8081,,5978,2103
+Henry,Retain Felix Court of Appeals,,1,,No,3222,,2253,969
+Henry,Retain McAdam Court of Appeals,,1,,Yes,8114,,5994,2120
+Henry,Retain McAdam Court of Appeals,,1,,No,3200,,2237,963

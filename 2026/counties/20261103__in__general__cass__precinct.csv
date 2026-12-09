@@ -1,0 +1,1844 @@
+county,precinct,office,district,seats,party,candidate,votes,early_voting,election_day,absentee
+Cass,Adams,Registered Voters,,,,,562,,,
+Cass,Bethlehem,Registered Voters,,,,,466,,,
+Cass,Boone - County,Registered Voters,,,,,431,,,
+Cass,Boone - RC,Registered Voters,,,,,504,,,
+Cass,Clay,Registered Voters,,,,,1765,,,
+Cass,Clay City,Registered Voters,,,,,160,,,
+Cass,Clinton,Registered Voters,,,,,385,,,
+Cass,Deer Creek East,Registered Voters,,,,,378,,,
+Cass,Deer Creek West,Registered Voters,,,,,210,,,
+Cass,Eel East,Registered Voters,,,,,443,,,
+Cass,Eel North,Registered Voters,,,,,7,,,
+Cass,Eel West,Registered Voters,,,,,262,,,
+Cass,Galveston,Registered Voters,,,,,894,,,
+Cass,Harrison,Registered Voters,,,,,538,,,
+Cass,Jackson,Registered Voters,,,,,1139,,,
+Cass,Jefferson,Registered Voters,,,,,925,,,
+Cass,Logansport 01,Registered Voters,,,,,1444,,,
+Cass,Logansport 02,Registered Voters,,,,,1850,,,
+Cass,Logansport 03,Registered Voters,,,,,920,,,
+Cass,Logansport 04,Registered Voters,,,,,478,,,
+Cass,Logansport 05,Registered Voters,,,,,1839,,,
+Cass,Logansport 06,Registered Voters,,,,,1436,,,
+Cass,Logansport 07,Registered Voters,,,,,800,,,
+Cass,Miami - Lewis Cass,Registered Voters,,,,,544,,,
+Cass,Miami - Logan,Registered Voters,,,,,422,,,
+Cass,Noble - Logan,Registered Voters,,,,,405,,,
+Cass,Noble - Pioneer,Registered Voters,,,,,785,,,
+Cass,Noble City,Registered Voters,,,,,113,,,
+Cass,Noble North,Registered Voters,,,,,6,,,
+Cass,Tipton I,Registered Voters,,,,,907,,,
+Cass,Tipton II - County,Registered Voters,,,,,164,,,
+Cass,Tipton II - Walton,Registered Voters,,,,,656,,,
+Cass,Washington - Lewis Cass,Registered Voters,,,,,791,,,
+Cass,Washington - Logan,Registered Voters,,,,,171,,,
+Cass,Washington City - 1,Registered Voters,,,,,1,,,
+Cass,Washington City - Lewis Cass,Registered Voters,,,,,1,,,
+Cass,Washington South,Registered Voters,,,,,30,,,
+Cass,Adams,Ballots Cast,,,,,220,,,
+Cass,Bethlehem,Ballots Cast,,,,,189,,,
+Cass,Boone - County,Ballots Cast,,,,,199,,,
+Cass,Boone - RC,Ballots Cast,,,,,220,,,
+Cass,Clay,Ballots Cast,,,,,914,,,
+Cass,Clay City,Ballots Cast,,,,,27,,,
+Cass,Clinton,Ballots Cast,,,,,141,,,
+Cass,Deer Creek East,Ballots Cast,,,,,192,,,
+Cass,Deer Creek West,Ballots Cast,,,,,91,,,
+Cass,Eel East,Ballots Cast,,,,,214,,,
+Cass,Eel North,Ballots Cast,,,,,5,,,
+Cass,Eel West,Ballots Cast,,,,,88,,,
+Cass,Federal Only,Ballots Cast,,,,,0,,,
+Cass,Galveston,Ballots Cast,,,,,380,,,
+Cass,Harrison,Ballots Cast,,,,,256,,,
+Cass,Jackson,Ballots Cast,,,,,610,,,
+Cass,Jefferson,Ballots Cast,,,,,430,,,
+Cass,Logansport 01,Ballots Cast,,,,,473,,,
+Cass,Logansport 02,Ballots Cast,,,,,627,,,
+Cass,Logansport 03,Ballots Cast,,,,,211,,,
+Cass,Logansport 04,Ballots Cast,,,,,135,,,
+Cass,Logansport 05,Ballots Cast,,,,,667,,,
+Cass,Logansport 06,Ballots Cast,,,,,721,,,
+Cass,Logansport 07,Ballots Cast,,,,,341,,,
+Cass,Miami - Lewis Cass,Ballots Cast,,,,,244,,,
+Cass,Miami - Logan,Ballots Cast,,,,,222,,,
+Cass,Noble - Logan,Ballots Cast,,,,,165,,,
+Cass,Noble - Pioneer,Ballots Cast,,,,,368,,,
+Cass,Noble City,Ballots Cast,,,,,71,,,
+Cass,Noble North,Ballots Cast,,,,,0,,,
+Cass,Tipton I,Ballots Cast,,,,,437,,,
+Cass,Tipton II - County,Ballots Cast,,,,,96,,,
+Cass,Tipton II - Walton,Ballots Cast,,,,,293,,,
+Cass,Washington - Lewis Cass,Ballots Cast,,,,,351,,,
+Cass,Washington - Logan,Ballots Cast,,,,,89,,,
+Cass,Washington City - 1,Ballots Cast,,,,,1,,,
+Cass,Washington City - Lewis Cass,Ballots Cast,,,,,0,,,
+Cass,Washington City - Logan,Ballots Cast,,,,,0,,,
+Cass,Washington South,Ballots Cast,,,,,14,,,
+Cass,Adams,Public Question #1,,1,,Yes,135,68,66,1
+Cass,Adams,Public Question #1,,1,,No,70,33,36,1
+Cass,Adams,Public Question #2,,1,,Yes,154,72,80,2
+Cass,Adams,Public Question #2,,1,,No,49,28,21,0
+Cass,Adams,Straight Party,,1,REP,Republican Party,100,53,47,0
+Cass,Adams,Straight Party,,1,DEM,Democratic Party,34,16,17,1
+Cass,Adams,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Cass,Adams,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Adams,Secretary of State,,1,REP,Max Engling,138,70,68,0
+Cass,Adams,Secretary of State,,1,DEM,Beau Bayh,67,32,33,2
+Cass,Adams,Secretary of State,,1,LBT,Lauri A. Shillings,5,2,3,0
+Cass,Adams,Secretary of State,,1,LIN,Greg Ballard,5,3,2,0
+Cass,Adams,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Adams,Auditor of State,,1,REP,Elise Nieshalla,152,77,75,0
+Cass,Adams,Auditor of State,,1,DEM,Jessica Bailey,57,28,27,2
+Cass,Adams,Auditor of State,,1,LBT,John Schick,8,3,5,0
+Cass,Adams,Treasurer of State,,1,REP,Daniel Elliott,160,79,81,0
+Cass,Adams,Treasurer of State,,1,DEM,Coumba Kebe,56,28,26,2
+Cass,Adams,U.S. House,2,1,REP,Rudy Yakym,154,77,77,0
+Cass,Adams,U.S. House,2,1,DEM,Jamee Decio,52,27,23,2
+Cass,Adams,U.S. House,2,1,LBT,William Eric Henry,10,3,7,0
+Cass,Adams,State House,23,1,REP,Ethan Manning,161,79,82,0
+Cass,Adams,State House,23,1,DEM,Austin D. Meives,52,26,24,2
+Cass,Adams,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,183,91,91,1
+Cass,Adams,County Recorder,,1,REP,Beth Liming,190,95,94,1
+Cass,Adams,County Sheriff,,1,REP,Ryan Preston,165,88,77,0
+Cass,Adams,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",54,21,31,2
+Cass,Adams,County Assessor,,1,REP,Craig Handy,181,90,90,1
+Cass,Adams,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,183,91,91,1
+Cass,Adams,Cass County Council Member District 1,,1,REP,David (DAVE) Redweik,182,91,90,1
+Cass,Adams,Adams Township Trustee,,1,,No Candidate Filed,0,0,0,0
+Cass,Adams,Adams Township Board Member,,1,,No Candidate Filed,0,0,0,0
+Cass,Adams,Caston School Board District 1,,1,,Blain A Hizer,169,83,85,1
+Cass,Adams,Caston School Board District 5,,1,,Beth Howard,182,85,96,1
+Cass,Adams,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,131,60,70,1
+Cass,Adams,Court Of Appeals Judicial Retention - Fourth District,,1,,No,52,33,19,0
+Cass,Adams,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,123,59,63,1
+Cass,Adams,Court Of Appeals Judicial Retention - Fifth District,,1,,No,53,32,21,0
+Cass,Adams,Court Of Appeals Judicial Retention - Second District,,1,,Yes,133,64,68,1
+Cass,Adams,Court Of Appeals Judicial Retention - Second District,,1,,No,47,29,18,0
+Cass,Adams,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,126,59,66,1
+Cass,Adams,Retention Of Judge Of The Indiana Tax Court,,1,,No,52,31,21,0
+Cass,Bethlehem,Public Question #1,,1,,Yes,115,56,53,6
+Cass,Bethlehem,Public Question #1,,1,,No,64,20,33,11
+Cass,Bethlehem,Public Question #2,,1,,Yes,116,52,56,8
+Cass,Bethlehem,Public Question #2,,1,,No,63,24,31,8
+Cass,Bethlehem,Straight Party,,1,REP,Republican Party,74,35,36,3
+Cass,Bethlehem,Straight Party,,1,DEM,Democratic Party,18,9,8,1
+Cass,Bethlehem,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Cass,Bethlehem,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Bethlehem,Secretary of State,,1,REP,Max Engling,109,46,56,7
+Cass,Bethlehem,Secretary of State,,1,DEM,Beau Bayh,58,25,26,7
+Cass,Bethlehem,Secretary of State,,1,LBT,Lauri A. Shillings,6,2,2,2
+Cass,Bethlehem,Secretary of State,,1,LIN,Greg Ballard,13,5,7,1
+Cass,Bethlehem,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Bethlehem,Auditor of State,,1,REP,Elise Nieshalla,137,57,68,12
+Cass,Bethlehem,Auditor of State,,1,DEM,Jessica Bailey,38,16,17,5
+Cass,Bethlehem,Auditor of State,,1,LBT,John Schick,9,4,5,0
+Cass,Bethlehem,Treasurer of State,,1,REP,Daniel Elliott,152,63,76,13
+Cass,Bethlehem,Treasurer of State,,1,DEM,Coumba Kebe,34,13,17,4
+Cass,Bethlehem,U.S. House,2,1,REP,Rudy Yakym,135,58,66,11
+Cass,Bethlehem,U.S. House,2,1,DEM,Jamee Decio,38,17,16,5
+Cass,Bethlehem,U.S. House,2,1,LBT,William Eric Henry,11,3,7,1
+Cass,Bethlehem,State House,23,1,REP,Ethan Manning,141,57,74,10
+Cass,Bethlehem,State House,23,1,DEM,Austin D. Meives,42,18,17,7
+Cass,Bethlehem,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,154,66,76,12
+Cass,Bethlehem,County Recorder,,1,REP,Beth Liming,165,68,83,14
+Cass,Bethlehem,County Sheriff,,1,REP,Ryan Preston,136,58,66,12
+Cass,Bethlehem,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",50,19,26,5
+Cass,Bethlehem,County Assessor,,1,REP,Craig Handy,158,69,77,12
+Cass,Bethlehem,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,156,65,79,12
+Cass,Bethlehem,Cass County Council Member District 1,,1,REP,David (DAVE) Redweik,163,70,80,13
+Cass,Bethlehem,Bethlehem Township Trustee,,1,,No Candidate Filed,0,0,0,0
+Cass,Bethlehem,Bethlehem Township Board Member,,1,,No Candidate Filed,0,0,0,0
+Cass,Bethlehem,Caston School Board District 1,,1,,Blain A Hizer,150,63,75,12
+Cass,Bethlehem,Caston School Board District 5,,1,,Beth Howard,145,60,70,15
+Cass,Bethlehem,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,112,48,55,9
+Cass,Bethlehem,Court Of Appeals Judicial Retention - Fourth District,,1,,No,47,19,25,3
+Cass,Bethlehem,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,110,48,51,11
+Cass,Bethlehem,Court Of Appeals Judicial Retention - Fifth District,,1,,No,47,18,28,1
+Cass,Bethlehem,Court Of Appeals Judicial Retention - Second District,,1,,Yes,111,45,55,11
+Cass,Bethlehem,Court Of Appeals Judicial Retention - Second District,,1,,No,48,20,27,1
+Cass,Bethlehem,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,108,47,51,10
+Cass,Bethlehem,Retention Of Judge Of The Indiana Tax Court,,1,,No,51,18,31,2
+Cass,Boone - RC,Public Question #1,,1,,Yes,146,80,64,2
+Cass,Boone - RC,Public Question #1,,1,,No,64,32,32,0
+Cass,Boone - RC,Public Question #2,,1,,Yes,138,74,62,2
+Cass,Boone - RC,Public Question #2,,1,,No,71,38,33,0
+Cass,Boone - RC,Straight Party,,1,REP,Republican Party,80,35,45,0
+Cass,Boone - RC,Straight Party,,1,DEM,Democratic Party,24,20,4,0
+Cass,Boone - RC,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Cass,Boone - RC,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Boone - RC,Secretary of State,,1,REP,Max Engling,134,60,73,1
+Cass,Boone - RC,Secretary of State,,1,DEM,Beau Bayh,69,51,17,1
+Cass,Boone - RC,Secretary of State,,1,LBT,Lauri A. Shillings,5,2,3,0
+Cass,Boone - RC,Secretary of State,,1,LIN,Greg Ballard,4,1,3,0
+Cass,Boone - RC,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Boone - RC,Auditor of State,,1,REP,Elise Nieshalla,151,68,82,1
+Cass,Boone - RC,Auditor of State,,1,DEM,Jessica Bailey,59,45,13,1
+Cass,Boone - RC,Auditor of State,,1,LBT,John Schick,5,2,3,0
+Cass,Boone - RC,Treasurer of State,,1,REP,Daniel Elliott,163,74,87,2
+Cass,Boone - RC,Treasurer of State,,1,DEM,Coumba Kebe,51,41,10,0
+Cass,Boone - RC,U.S. House,4,1,REP,Jim Baird,155,71,83,1
+Cass,Boone - RC,U.S. House,4,1,DEM,Drew Cox,58,44,13,1
+Cass,Boone - RC,U.S. House,4,1,,Write-In,0,0,0,0
+Cass,Boone - RC,State House,23,1,REP,Ethan Manning,160,75,84,1
+Cass,Boone - RC,State House,23,1,DEM,Austin D. Meives,52,40,11,1
+Cass,Boone - RC,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,173,85,86,2
+Cass,Boone - RC,County Recorder,,1,REP,Beth Liming,180,88,90,2
+Cass,Boone - RC,County Sheriff,,1,REP,Ryan Preston,133,64,68,1
+Cass,Boone - RC,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",83,53,29,1
+Cass,Boone - RC,County Assessor,,1,REP,Craig Handy,176,88,86,2
+Cass,Boone - RC,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,175,88,85,2
+Cass,Boone - RC,Cass County Council Member District 1,,1,REP,David (DAVE) Redweik,173,86,85,2
+Cass,Boone - RC,Boone Township Trustee,,1,REP,Robert J. Pifer,182,93,87,2
+Cass,Boone - RC,Royal Center Town Council Member Ward 3,,1,,No Candidate Filed,0,0,0,0
+Cass,Boone - RC,Boone Township Board Member,,1,REP,Drew Farrer,136,69,66,1
+Cass,Boone - RC,Boone Township Board Member,,1,REP,William (BILL) Haselby,104,58,45,1
+Cass,Boone - RC,Boone Township Board Member,,1,REP,Susan Vontobel,134,79,53,2
+Cass,Boone - RC,Royal Center Town Council Member At Large,,1,REP,Ryan Funk,139,77,61,1
+Cass,Boone - RC,Royal Center Town Council Member At Large,,1,REP,Brandon Schmaltz,136,75,59,2
+Cass,Boone - RC,Pioneer School Board District 2,,1,REP,Miriam Henry,152,80,71,1
+Cass,Boone - RC,Pioneer School Board District 2,,1,,Bradley Swartzell,64,34,29,1
+Cass,Boone - RC,Pioneer School Board District 4,,1,,Bryce Caudle,169,88,79,2
+Cass,Boone - RC,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,133,72,59,2
+Cass,Boone - RC,Court Of Appeals Judicial Retention - Fourth District,,1,,No,58,31,27,0
+Cass,Boone - RC,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,133,71,60,2
+Cass,Boone - RC,Court Of Appeals Judicial Retention - Fifth District,,1,,No,57,30,27,0
+Cass,Boone - RC,Court Of Appeals Judicial Retention - Second District,,1,,Yes,135,70,63,2
+Cass,Boone - RC,Court Of Appeals Judicial Retention - Second District,,1,,No,53,28,25,0
+Cass,Boone - RC,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,129,67,60,2
+Cass,Boone - RC,Retention Of Judge Of The Indiana Tax Court,,1,,No,55,30,25,0
+Cass,Boone - County,Public Question #1,,1,,Yes,142,65,71,6
+Cass,Boone - County,Public Question #1,,1,,No,51,17,32,2
+Cass,Boone - County,Public Question #2,,1,,Yes,144,66,73,5
+Cass,Boone - County,Public Question #2,,1,,No,47,14,30,3
+Cass,Boone - County,Straight Party,,1,REP,Republican Party,68,24,40,4
+Cass,Boone - County,Straight Party,,1,DEM,Democratic Party,22,12,8,2
+Cass,Boone - County,Straight Party,,1,LBT,Libertarian Party,1,0,1,0
+Cass,Boone - County,Straight Party,,1,LIN,Lincoln Party,1,0,0,1
+Cass,Boone - County,Secretary of State,,1,REP,Max Engling,126,48,74,4
+Cass,Boone - County,Secretary of State,,1,DEM,Beau Bayh,53,30,20,3
+Cass,Boone - County,Secretary of State,,1,LBT,Lauri A. Shillings,7,2,5,0
+Cass,Boone - County,Secretary of State,,1,LIN,Greg Ballard,10,5,5,0
+Cass,Boone - County,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Boone - County,Auditor of State,,1,REP,Elise Nieshalla,135,53,78,4
+Cass,Boone - County,Auditor of State,,1,DEM,Jessica Bailey,50,26,21,3
+Cass,Boone - County,Auditor of State,,1,LBT,John Schick,11,4,6,1
+Cass,Boone - County,Treasurer of State,,1,REP,Daniel Elliott,145,55,86,4
+Cass,Boone - County,Treasurer of State,,1,DEM,Coumba Kebe,47,26,17,4
+Cass,Boone - County,U.S. House,4,1,REP,Jim Baird,139,52,83,4
+Cass,Boone - County,U.S. House,4,1,DEM,Drew Cox,54,30,21,3
+Cass,Boone - County,U.S. House,4,1,,Write-In,0,0,0,0
+Cass,Boone - County,State House,23,1,REP,Ethan Manning,142,53,84,5
+Cass,Boone - County,State House,23,1,DEM,Austin D. Meives,49,26,20,3
+Cass,Boone - County,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,158,65,87,6
+Cass,Boone - County,County Recorder,,1,REP,Beth Liming,168,69,93,6
+Cass,Boone - County,County Sheriff,,1,REP,Ryan Preston,116,41,70,5
+Cass,Boone - County,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",81,43,35,3
+Cass,Boone - County,County Assessor,,1,REP,Craig Handy,161,63,92,6
+Cass,Boone - County,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,159,63,90,6
+Cass,Boone - County,Cass County Council Member District 1,,1,REP,David (DAVE) Redweik,160,66,88,6
+Cass,Boone - County,Boone Township Trustee,,1,REP,Robert J. Pifer,165,69,90,6
+Cass,Boone - County,Boone Township Board Member,,1,REP,Drew Farrer,125,57,62,6
+Cass,Boone - County,Boone Township Board Member,,1,REP,William (BILL) Haselby,106,47,57,2
+Cass,Boone - County,Boone Township Board Member,,1,REP,Susan Vontobel,131,58,70,3
+Cass,Boone - County,Pioneer School Board District 2,,1,REP,Miriam Henry,120,52,63,5
+Cass,Boone - County,Pioneer School Board District 2,,1,,Bradley Swartzell,68,28,38,2
+Cass,Boone - County,Pioneer School Board District 4,,1,,Bryce Caudle,151,63,83,5
+Cass,Boone - County,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,120,52,63,5
+Cass,Boone - County,Court Of Appeals Judicial Retention - Fourth District,,1,,No,49,22,25,2
+Cass,Boone - County,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,121,53,61,7
+Cass,Boone - County,Court Of Appeals Judicial Retention - Fifth District,,1,,No,44,20,24,0
+Cass,Boone - County,Court Of Appeals Judicial Retention - Second District,,1,,Yes,119,53,59,7
+Cass,Boone - County,Court Of Appeals Judicial Retention - Second District,,1,,No,45,19,26,0
+Cass,Boone - County,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,119,52,62,5
+Cass,Boone - County,Retention Of Judge Of The Indiana Tax Court,,1,,No,44,18,24,2
+Cass,Clay City,Public Question #1,,1,,Yes,18,9,8,1
+Cass,Clay City,Public Question #1,,1,,No,7,2,3,2
+Cass,Clay City,Public Question #2,,1,,Yes,16,7,6,3
+Cass,Clay City,Public Question #2,,1,,No,7,4,3,0
+Cass,Clay City,Straight Party,,1,REP,Republican Party,8,1,6,1
+Cass,Clay City,Straight Party,,1,DEM,Democratic Party,7,5,2,0
+Cass,Clay City,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Cass,Clay City,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Clay City,Secretary of State,,1,REP,Max Engling,10,3,6,1
+Cass,Clay City,Secretary of State,,1,DEM,Beau Bayh,14,7,5,2
+Cass,Clay City,Secretary of State,,1,LBT,Lauri A. Shillings,0,0,0,0
+Cass,Clay City,Secretary of State,,1,LIN,Greg Ballard,2,1,1,0
+Cass,Clay City,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Clay City,Auditor of State,,1,REP,Elise Nieshalla,11,2,6,3
+Cass,Clay City,Auditor of State,,1,DEM,Jessica Bailey,15,10,5,0
+Cass,Clay City,Auditor of State,,1,LBT,John Schick,1,0,1,0
+Cass,Clay City,Treasurer of State,,1,REP,Daniel Elliott,12,3,6,3
+Cass,Clay City,Treasurer of State,,1,DEM,Coumba Kebe,15,9,6,0
+Cass,Clay City,U.S. House,2,1,REP,Rudy Yakym,12,3,6,3
+Cass,Clay City,U.S. House,2,1,DEM,Jamee Decio,15,9,6,0
+Cass,Clay City,U.S. House,2,1,LBT,William Eric Henry,0,0,0,0
+Cass,Clay City,State House,23,1,REP,Ethan Manning,13,3,7,3
+Cass,Clay City,State House,23,1,DEM,Austin D. Meives,14,9,5,0
+Cass,Clay City,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,16,5,8,3
+Cass,Clay City,County Recorder,,1,REP,Beth Liming,16,5,8,3
+Cass,Clay City,County Sheriff,,1,REP,Ryan Preston,12,4,7,1
+Cass,Clay City,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",15,8,5,2
+Cass,Clay City,County Assessor,,1,REP,Craig Handy,16,5,8,3
+Cass,Clay City,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,16,5,8,3
+Cass,Clay City,Cass County Council Member District 1,,1,REP,David (DAVE) Redweik,16,5,8,3
+Cass,Clay City,Clay Township Trustee,,1,REP,Jennifer M Nies,15,4,8,3
+Cass,Clay City,Clay Township Trustee,,1,IND,Casey J Hines,7,5,2,0
+Cass,Clay City,Clay Township Board Member,,1,REP,John W. Carson,11,4,5,2
+Cass,Clay City,Clay Township Board Member,,1,REP,Nathan Mcclain,10,4,4,2
+Cass,Clay City,Clay Township Board Member,,1,REP,Thomas K Weatherwax,8,3,3,2
+Cass,Clay City,Logansport School Board District 2,,1,,No Candidate Filed,0,0,0,0
+Cass,Clay City,Logansport School Board District 3,,1,REP,Bill Cuppy,18,6,9,3
+Cass,Clay City,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,16,6,7,3
+Cass,Clay City,Court Of Appeals Judicial Retention - Fourth District,,1,,No,5,4,1,0
+Cass,Clay City,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,16,6,7,3
+Cass,Clay City,Court Of Appeals Judicial Retention - Fifth District,,1,,No,5,4,1,0
+Cass,Clay City,Court Of Appeals Judicial Retention - Second District,,1,,Yes,15,5,7,3
+Cass,Clay City,Court Of Appeals Judicial Retention - Second District,,1,,No,6,5,1,0
+Cass,Clay City,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,16,5,8,3
+Cass,Clay City,Retention Of Judge Of The Indiana Tax Court,,1,,No,6,5,1,0
+Cass,Clay,Public Question #1,,1,,Yes,599,387,201,11
+Cass,Clay,Public Question #1,,1,,No,274,161,101,12
+Cass,Clay,Public Question #2,,1,,Yes,597,371,210,16
+Cass,Clay,Public Question #2,,1,,No,267,172,88,7
+Cass,Clay,Straight Party,,1,REP,Republican Party,333,195,131,7
+Cass,Clay,Straight Party,,1,DEM,Democratic Party,128,85,40,3
+Cass,Clay,Straight Party,,1,LBT,Libertarian Party,2,1,1,0
+Cass,Clay,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Clay,Secretary of State,,1,REP,Max Engling,506,299,194,13
+Cass,Clay,Secretary of State,,1,DEM,Beau Bayh,363,246,104,13
+Cass,Clay,Secretary of State,,1,LBT,Lauri A. Shillings,11,7,4,0
+Cass,Clay,Secretary of State,,1,LIN,Greg Ballard,19,12,7,0
+Cass,Clay,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Clay,Auditor of State,,1,REP,Elise Nieshalla,564,351,199,14
+Cass,Clay,Auditor of State,,1,DEM,Jessica Bailey,295,193,92,10
+Cass,Clay,Auditor of State,,1,LBT,John Schick,30,15,14,1
+Cass,Clay,Treasurer of State,,1,REP,Daniel Elliott,603,366,220,17
+Cass,Clay,Treasurer of State,,1,DEM,Coumba Kebe,284,193,84,7
+Cass,Clay,U.S. House,2,1,REP,Rudy Yakym,558,344,200,14
+Cass,Clay,U.S. House,2,1,DEM,Jamee Decio,295,202,83,10
+Cass,Clay,U.S. House,2,1,LBT,William Eric Henry,40,17,22,1
+Cass,Clay,State House,23,1,REP,Ethan Manning,589,360,212,17
+Cass,Clay,State House,23,1,DEM,Austin D. Meives,308,208,92,8
+Cass,Clay,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,704,427,257,20
+Cass,Clay,County Recorder,,1,REP,Beth Liming,713,430,263,20
+Cass,Clay,County Sheriff,,1,REP,Ryan Preston,571,353,201,17
+Cass,Clay,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",339,221,108,10
+Cass,Clay,County Assessor,,1,REP,Craig Handy,692,417,256,19
+Cass,Clay,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,698,424,255,19
+Cass,Clay,Cass County Council Member District 1,,1,REP,David (DAVE) Redweik,684,412,253,19
+Cass,Clay,Clay Township Trustee,,1,REP,Jennifer M Nies,602,372,213,17
+Cass,Clay,Clay Township Trustee,,1,IND,Casey J Hines,216,138,72,6
+Cass,Clay,Clay Township Board Member,,1,REP,John W. Carson,457,279,163,15
+Cass,Clay,Clay Township Board Member,,1,REP,Nathan Mcclain,431,265,155,11
+Cass,Clay,Clay Township Board Member,,1,REP,Thomas K Weatherwax,469,301,157,11
+Cass,Clay,Logansport School Board District 2,,1,,No Candidate Filed,0,0,0,0
+Cass,Clay,Logansport School Board District 3,,1,REP,Bill Cuppy,686,413,252,21
+Cass,Clay,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,528,319,193,16
+Cass,Clay,Court Of Appeals Judicial Retention - Fourth District,,1,,No,214,135,78,1
+Cass,Clay,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,518,317,188,13
+Cass,Clay,Court Of Appeals Judicial Retention - Fifth District,,1,,No,210,132,74,4
+Cass,Clay,Court Of Appeals Judicial Retention - Second District,,1,,Yes,526,324,186,16
+Cass,Clay,Court Of Appeals Judicial Retention - Second District,,1,,No,200,127,72,1
+Cass,Clay,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,513,312,187,14
+Cass,Clay,Retention Of Judge Of The Indiana Tax Court,,1,,No,200,129,68,3
+Cass,Clinton,Public Question #1,,1,,Yes,99,59,26,14
+Cass,Clinton,Public Question #1,,1,,No,34,21,8,5
+Cass,Clinton,Public Question #2,,1,,Yes,90,48,27,15
+Cass,Clinton,Public Question #2,,1,,No,37,29,6,2
+Cass,Clinton,Straight Party,,1,REP,Republican Party,62,36,20,6
+Cass,Clinton,Straight Party,,1,DEM,Democratic Party,21,12,4,5
+Cass,Clinton,Straight Party,,1,LBT,Libertarian Party,1,1,0,0
+Cass,Clinton,Straight Party,,1,LIN,Lincoln Party,7,0,0,7
+Cass,Clinton,Secretary of State,,1,REP,Max Engling,87,51,27,9
+Cass,Clinton,Secretary of State,,1,DEM,Beau Bayh,39,26,7,6
+Cass,Clinton,Secretary of State,,1,LBT,Lauri A. Shillings,4,2,0,2
+Cass,Clinton,Secretary of State,,1,LIN,Greg Ballard,10,3,0,7
+Cass,Clinton,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Clinton,Auditor of State,,1,REP,Elise Nieshalla,96,59,27,10
+Cass,Clinton,Auditor of State,,1,DEM,Jessica Bailey,31,19,4,8
+Cass,Clinton,Auditor of State,,1,LBT,John Schick,4,3,1,0
+Cass,Clinton,Treasurer of State,,1,REP,Daniel Elliott,100,61,29,10
+Cass,Clinton,Treasurer of State,,1,DEM,Coumba Kebe,31,19,4,8
+Cass,Clinton,U.S. House,4,1,REP,Jim Baird,98,60,29,9
+Cass,Clinton,U.S. House,4,1,DEM,Drew Cox,36,22,5,9
+Cass,Clinton,U.S. House,4,1,,Write-In,0,0,0,0
+Cass,Clinton,State House,23,1,REP,Ethan Manning,99,61,28,10
+Cass,Clinton,State House,23,1,DEM,Austin D. Meives,34,21,5,8
+Cass,Clinton,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,110,69,29,12
+Cass,Clinton,County Recorder,,1,REP,Beth Liming,106,69,27,10
+Cass,Clinton,County Sheriff,,1,REP,Ryan Preston,96,61,26,9
+Cass,Clinton,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",38,21,8,9
+Cass,Clinton,County Assessor,,1,REP,Craig Handy,105,68,28,9
+Cass,Clinton,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,110,70,29,11
+Cass,Clinton,Cass County Council Member District 4,,1,REP,Derek Pullen,105,67,28,10
+Cass,Clinton,Clinton Township Trustee,,1,REP,John Heckard,109,71,27,11
+Cass,Clinton,Clinton Township Board Member,,1,REP,Gary Chambers,102,68,28,6
+Cass,Clinton,Clinton Township Board Member,,1,REP,Tammy Krpan,64,46,16,2
+Cass,Clinton,Clinton Township Board Member,,1,REP,Duane Stuart,64,45,18,1
+Cass,Clinton,Logansport School Board District 2,,1,,No Candidate Filed,0,0,0,0
+Cass,Clinton,Logansport School Board District 3,,1,REP,Bill Cuppy,103,67,29,7
+Cass,Clinton,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,76,50,21,5
+Cass,Clinton,Court Of Appeals Judicial Retention - Fourth District,,1,,No,34,19,10,5
+Cass,Clinton,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,74,48,22,4
+Cass,Clinton,Court Of Appeals Judicial Retention - Fifth District,,1,,No,37,22,9,6
+Cass,Clinton,Court Of Appeals Judicial Retention - Second District,,1,,Yes,75,46,21,8
+Cass,Clinton,Court Of Appeals Judicial Retention - Second District,,1,,No,31,20,9,2
+Cass,Clinton,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,75,45,21,9
+Cass,Clinton,Retention Of Judge Of The Indiana Tax Court,,1,,No,31,22,8,1
+Cass,Deer Creek East,Public Question #1,,1,,Yes,126,63,63,0
+Cass,Deer Creek East,Public Question #1,,1,,No,53,22,29,2
+Cass,Deer Creek East,Public Question #2,,1,,Yes,115,61,54,0
+Cass,Deer Creek East,Public Question #2,,1,,No,61,23,36,2
+Cass,Deer Creek East,Straight Party,,1,REP,Republican Party,90,49,41,0
+Cass,Deer Creek East,Straight Party,,1,DEM,Democratic Party,15,6,9,0
+Cass,Deer Creek East,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Cass,Deer Creek East,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Deer Creek East,Secretary of State,,1,REP,Max Engling,133,68,65,0
+Cass,Deer Creek East,Secretary of State,,1,DEM,Beau Bayh,41,15,24,2
+Cass,Deer Creek East,Secretary of State,,1,LBT,Lauri A. Shillings,9,5,4,0
+Cass,Deer Creek East,Secretary of State,,1,LIN,Greg Ballard,8,2,6,0
+Cass,Deer Creek East,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Deer Creek East,Auditor of State,,1,REP,Elise Nieshalla,147,72,73,2
+Cass,Deer Creek East,Auditor of State,,1,DEM,Jessica Bailey,32,13,19,0
+Cass,Deer Creek East,Auditor of State,,1,LBT,John Schick,10,4,6,0
+Cass,Deer Creek East,Treasurer of State,,1,REP,Daniel Elliott,159,78,79,2
+Cass,Deer Creek East,Treasurer of State,,1,DEM,Coumba Kebe,29,12,17,0
+Cass,Deer Creek East,U.S. House,2,1,REP,Rudy Yakym,148,75,71,2
+Cass,Deer Creek East,U.S. House,2,1,DEM,Jamee Decio,32,13,19,0
+Cass,Deer Creek East,U.S. House,2,1,LBT,William Eric Henry,10,2,8,0
+Cass,Deer Creek East,State House,38,1,REP,Heath R. Vannatter,147,75,72,0
+Cass,Deer Creek East,State House,38,1,DEM,Nate Stout,37,15,21,1
+Cass,Deer Creek East,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,168,83,83,2
+Cass,Deer Creek East,County Recorder,,1,REP,Beth Liming,171,83,86,2
+Cass,Deer Creek East,County Sheriff,,1,REP,Ryan Preston,156,76,78,2
+Cass,Deer Creek East,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",34,14,20,0
+Cass,Deer Creek East,County Assessor,,1,REP,Craig Handy,167,83,82,2
+Cass,Deer Creek East,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,167,82,83,2
+Cass,Deer Creek East,Cass County Council Member District 4,,1,REP,Derek Pullen,171,82,87,2
+Cass,Deer Creek East,Deer Creek Township Trustee,,1,REP,Stephany R. Prather,168,84,82,2
+Cass,Deer Creek East,Deer Creek Township Board Member,,1,DEM,Brian Bennett,95,43,51,1
+Cass,Deer Creek East,Lewis Cass School Board District 2 At Large,,1,REP,Mark W Chambers,154,69,84,1
+Cass,Deer Creek East,Lewis Cass School Board District 2 At Large,,1,REP,Lucas R. Shideler,24,14,9,1
+Cass,Deer Creek East,Lewis Cass School Board District 2,,1,REP,Maggie Hintz,94,47,45,2
+Cass,Deer Creek East,Lewis Cass School Board District 2,,1,,Kristi Hull,35,15,20,0
+Cass,Deer Creek East,Lewis Cass School Board District 2,,1,,Ryne D. Stover,48,23,25,0
+Cass,Deer Creek East,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,116,62,53,1
+Cass,Deer Creek East,Court Of Appeals Judicial Retention - Fourth District,,1,,No,52,22,29,1
+Cass,Deer Creek East,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,120,60,59,1
+Cass,Deer Creek East,Court Of Appeals Judicial Retention - Fifth District,,1,,No,47,23,23,1
+Cass,Deer Creek East,Court Of Appeals Judicial Retention - Second District,,1,,Yes,116,62,53,1
+Cass,Deer Creek East,Court Of Appeals Judicial Retention - Second District,,1,,No,50,21,28,1
+Cass,Deer Creek East,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,123,62,60,1
+Cass,Deer Creek East,Retention Of Judge Of The Indiana Tax Court,,1,,No,45,20,24,1
+Cass,Deer Creek West,Public Question #1,,1,,Yes,55,17,38,0
+Cass,Deer Creek West,Public Question #1,,1,,No,31,10,20,1
+Cass,Deer Creek West,Public Question #2,,1,,Yes,55,17,37,1
+Cass,Deer Creek West,Public Question #2,,1,,No,32,11,21,0
+Cass,Deer Creek West,Straight Party,,1,REP,Republican Party,37,12,25,0
+Cass,Deer Creek West,Straight Party,,1,DEM,Democratic Party,11,3,8,0
+Cass,Deer Creek West,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Cass,Deer Creek West,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Deer Creek West,Secretary of State,,1,REP,Max Engling,59,17,42,0
+Cass,Deer Creek West,Secretary of State,,1,DEM,Beau Bayh,30,12,17,1
+Cass,Deer Creek West,Secretary of State,,1,LBT,Lauri A. Shillings,0,0,0,0
+Cass,Deer Creek West,Secretary of State,,1,LIN,Greg Ballard,0,0,0,0
+Cass,Deer Creek West,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Deer Creek West,Auditor of State,,1,REP,Elise Nieshalla,63,19,44,0
+Cass,Deer Creek West,Auditor of State,,1,DEM,Jessica Bailey,23,9,13,1
+Cass,Deer Creek West,Auditor of State,,1,LBT,John Schick,2,1,1,0
+Cass,Deer Creek West,Treasurer of State,,1,REP,Daniel Elliott,67,20,47,0
+Cass,Deer Creek West,Treasurer of State,,1,DEM,Coumba Kebe,22,9,12,1
+Cass,Deer Creek West,U.S. House,4,1,REP,Jim Baird,68,21,47,0
+Cass,Deer Creek West,U.S. House,4,1,DEM,Drew Cox,21,8,12,1
+Cass,Deer Creek West,U.S. House,4,1,,Write-In,0,0,0,0
+Cass,Deer Creek West,State House,38,1,REP,Heath R. Vannatter,69,21,48,0
+Cass,Deer Creek West,State House,38,1,DEM,Nate Stout,20,8,11,1
+Cass,Deer Creek West,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,75,23,51,1
+Cass,Deer Creek West,County Recorder,,1,REP,Beth Liming,77,24,52,1
+Cass,Deer Creek West,County Sheriff,,1,REP,Ryan Preston,62,20,42,0
+Cass,Deer Creek West,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",27,8,18,1
+Cass,Deer Creek West,County Assessor,,1,REP,Craig Handy,76,23,52,1
+Cass,Deer Creek West,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,75,22,52,1
+Cass,Deer Creek West,Cass County Council Member District 4,,1,REP,Derek Pullen,75,23,51,1
+Cass,Deer Creek West,Deer Creek Township Trustee,,1,REP,Stephany R. Prather,77,24,52,1
+Cass,Deer Creek West,Deer Creek Township Board Member,,1,DEM,Brian Bennett,50,19,30,1
+Cass,Deer Creek West,Lewis Cass School Board District 2 At Large,,1,REP,Mark W Chambers,65,19,45,1
+Cass,Deer Creek West,Lewis Cass School Board District 2 At Large,,1,REP,Lucas R. Shideler,14,7,7,0
+Cass,Deer Creek West,Lewis Cass School Board District 2,,1,REP,Maggie Hintz,38,11,27,0
+Cass,Deer Creek West,Lewis Cass School Board District 2,,1,,Kristi Hull,15,4,10,1
+Cass,Deer Creek West,Lewis Cass School Board District 2,,1,,Ryne D. Stover,27,9,18,0
+Cass,Deer Creek West,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,56,18,37,1
+Cass,Deer Creek West,Court Of Appeals Judicial Retention - Fourth District,,1,,No,23,8,15,0
+Cass,Deer Creek West,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,57,19,37,1
+Cass,Deer Creek West,Court Of Appeals Judicial Retention - Fifth District,,1,,No,18,5,13,0
+Cass,Deer Creek West,Court Of Appeals Judicial Retention - Second District,,1,,Yes,57,18,38,1
+Cass,Deer Creek West,Court Of Appeals Judicial Retention - Second District,,1,,No,19,6,13,0
+Cass,Deer Creek West,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,56,18,37,1
+Cass,Deer Creek West,Retention Of Judge Of The Indiana Tax Court,,1,,No,18,5,13,0
+Cass,Eel East,Public Question #1,,1,,Yes,144,99,37,8
+Cass,Eel East,Public Question #1,,1,,No,63,40,20,3
+Cass,Eel East,Public Question #2,,1,,Yes,137,93,37,7
+Cass,Eel East,Public Question #2,,1,,No,65,41,20,4
+Cass,Eel East,Straight Party,,1,REP,Republican Party,71,47,22,2
+Cass,Eel East,Straight Party,,1,DEM,Democratic Party,36,23,9,4
+Cass,Eel East,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Cass,Eel East,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Eel East,Secretary of State,,1,REP,Max Engling,122,79,40,3
+Cass,Eel East,Secretary of State,,1,DEM,Beau Bayh,75,53,15,7
+Cass,Eel East,Secretary of State,,1,LBT,Lauri A. Shillings,2,2,0,0
+Cass,Eel East,Secretary of State,,1,LIN,Greg Ballard,7,5,1,1
+Cass,Eel East,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Eel East,Auditor of State,,1,REP,Elise Nieshalla,141,92,44,5
+Cass,Eel East,Auditor of State,,1,DEM,Jessica Bailey,63,46,11,6
+Cass,Eel East,Auditor of State,,1,LBT,John Schick,6,3,3,0
+Cass,Eel East,Treasurer of State,,1,REP,Daniel Elliott,148,97,45,6
+Cass,Eel East,Treasurer of State,,1,DEM,Coumba Kebe,63,44,13,6
+Cass,Eel East,U.S. House,4,1,REP,Jim Baird,144,95,43,6
+Cass,Eel East,U.S. House,4,1,DEM,Drew Cox,67,46,15,6
+Cass,Eel East,U.S. House,4,1,,Write-In,0,0,0,0
+Cass,Eel East,State House,23,1,REP,Ethan Manning,142,94,42,6
+Cass,Eel East,State House,23,1,DEM,Austin D. Meives,66,45,15,6
+Cass,Eel East,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,164,112,48,4
+Cass,Eel East,County Recorder,,1,REP,Beth Liming,163,112,46,5
+Cass,Eel East,County Sheriff,,1,REP,Ryan Preston,129,84,39,6
+Cass,Eel East,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",85,59,20,6
+Cass,Eel East,County Assessor,,1,REP,Craig Handy,157,107,46,4
+Cass,Eel East,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,160,109,47,4
+Cass,Eel East,Cass County Council Member District 3,,1,REP,John C Wicker,151,98,47,6
+Cass,Eel East,Cass County Council Member District 3,,1,DEM,Max Quinn Kitchell,58,41,11,6
+Cass,Eel East,Eel Township Trustee,,1,REP,Mark Strong,140,90,45,5
+Cass,Eel East,Eel Township Trustee,,1,DEM,Nikole (NIKKI) Malott,71,51,14,6
+Cass,Eel East,Eel Township Board Member,,1,REP,Rick Bernhardt,130,88,38,4
+Cass,Eel East,Eel Township Board Member,,1,REP,Joseph (JOE) Buck,110,71,35,4
+Cass,Eel East,Eel Township Board Member,,1,DEM,Stephen (STEVE) Clary,97,71,20,6
+Cass,Eel East,Eel Township Board Member,,1,DEM,Bailey Morales,55,40,9,6
+Cass,Eel East,Eel Township Board Member,,1,DEM,Sue Ellis Shannon,66,42,16,8
+Cass,Eel East,Logansport School Board District 2,,1,,No Candidate Filed,0,0,0,0
+Cass,Eel East,Logansport School Board District 3,,1,REP,Bill Cuppy,160,109,48,3
+Cass,Eel East,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,125,88,34,3
+Cass,Eel East,Court Of Appeals Judicial Retention - Fourth District,,1,,No,54,34,16,4
+Cass,Eel East,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,120,79,38,3
+Cass,Eel East,Court Of Appeals Judicial Retention - Fifth District,,1,,No,53,36,12,5
+Cass,Eel East,Court Of Appeals Judicial Retention - Second District,,1,,Yes,117,78,36,3
+Cass,Eel East,Court Of Appeals Judicial Retention - Second District,,1,,No,50,31,14,5
+Cass,Eel East,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,121,82,36,3
+Cass,Eel East,Retention Of Judge Of The Indiana Tax Court,,1,,No,52,34,13,5
+Cass,Eel North,Public Question #1,,1,,Yes,4,3,1,0
+Cass,Eel North,Public Question #1,,1,,No,1,1,0,0
+Cass,Eel North,Public Question #2,,1,,Yes,2,1,1,0
+Cass,Eel North,Public Question #2,,1,,No,2,2,0,0
+Cass,Eel North,Straight Party,,1,REP,Republican Party,1,0,1,0
+Cass,Eel North,Straight Party,,1,DEM,Democratic Party,3,3,0,0
+Cass,Eel North,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Cass,Eel North,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Eel North,Secretary of State,,1,REP,Max Engling,1,0,1,0
+Cass,Eel North,Secretary of State,,1,DEM,Beau Bayh,4,4,0,0
+Cass,Eel North,Secretary of State,,1,LBT,Lauri A. Shillings,0,0,0,0
+Cass,Eel North,Secretary of State,,1,LIN,Greg Ballard,0,0,0,0
+Cass,Eel North,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Eel North,Auditor of State,,1,REP,Elise Nieshalla,1,0,1,0
+Cass,Eel North,Auditor of State,,1,DEM,Jessica Bailey,4,4,0,0
+Cass,Eel North,Auditor of State,,1,LBT,John Schick,0,0,0,0
+Cass,Eel North,Treasurer of State,,1,REP,Daniel Elliott,1,0,1,0
+Cass,Eel North,Treasurer of State,,1,DEM,Coumba Kebe,4,4,0,0
+Cass,Eel North,U.S. House,2,1,REP,Rudy Yakym,1,0,1,0
+Cass,Eel North,U.S. House,2,1,DEM,Jamee Decio,4,4,0,0
+Cass,Eel North,U.S. House,2,1,LBT,William Eric Henry,0,0,0,0
+Cass,Eel North,State House,23,1,REP,Ethan Manning,1,0,1,0
+Cass,Eel North,State House,23,1,DEM,Austin D. Meives,4,4,0,0
+Cass,Eel North,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,1,0,1,0
+Cass,Eel North,County Recorder,,1,REP,Beth Liming,1,0,1,0
+Cass,Eel North,County Sheriff,,1,REP,Ryan Preston,1,0,1,0
+Cass,Eel North,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",4,4,0,0
+Cass,Eel North,County Assessor,,1,REP,Craig Handy,1,0,1,0
+Cass,Eel North,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,1,0,1,0
+Cass,Eel North,Cass County Council Member District 3,,1,REP,John C Wicker,1,0,1,0
+Cass,Eel North,Cass County Council Member District 3,,1,DEM,Max Quinn Kitchell,4,4,0,0
+Cass,Eel North,Eel Township Trustee,,1,REP,Mark Strong,1,0,1,0
+Cass,Eel North,Eel Township Trustee,,1,DEM,Nikole (NIKKI) Malott,4,4,0,0
+Cass,Eel North,Eel Township Board Member,,1,REP,Rick Bernhardt,1,0,1,0
+Cass,Eel North,Eel Township Board Member,,1,REP,Joseph (JOE) Buck,1,0,1,0
+Cass,Eel North,Eel Township Board Member,,1,DEM,Stephen (STEVE) Clary,3,3,0,0
+Cass,Eel North,Eel Township Board Member,,1,DEM,Bailey Morales,3,3,0,0
+Cass,Eel North,Eel Township Board Member,,1,DEM,Sue Ellis Shannon,3,3,0,0
+Cass,Eel North,Logansport School Board District 2,,1,,No Candidate Filed,0,0,0,0
+Cass,Eel North,Logansport School Board District 3,,1,REP,Bill Cuppy,1,0,1,0
+Cass,Eel North,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,1,1,0,0
+Cass,Eel North,Court Of Appeals Judicial Retention - Fourth District,,1,,No,1,0,1,0
+Cass,Eel North,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,0,0,0,0
+Cass,Eel North,Court Of Appeals Judicial Retention - Fifth District,,1,,No,2,1,1,0
+Cass,Eel North,Court Of Appeals Judicial Retention - Second District,,1,,Yes,1,1,0,0
+Cass,Eel North,Court Of Appeals Judicial Retention - Second District,,1,,No,1,0,1,0
+Cass,Eel North,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,0,0,0,0
+Cass,Eel North,Retention Of Judge Of The Indiana Tax Court,,1,,No,2,1,1,0
+Cass,Eel West,Public Question #1,,1,,Yes,52,37,13,2
+Cass,Eel West,Public Question #1,,1,,No,30,18,12,0
+Cass,Eel West,Public Question #2,,1,,Yes,46,31,14,1
+Cass,Eel West,Public Question #2,,1,,No,37,25,11,1
+Cass,Eel West,Straight Party,,1,REP,Republican Party,35,26,9,0
+Cass,Eel West,Straight Party,,1,DEM,Democratic Party,22,13,9,0
+Cass,Eel West,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Cass,Eel West,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Eel West,Secretary of State,,1,REP,Max Engling,51,37,13,1
+Cass,Eel West,Secretary of State,,1,DEM,Beau Bayh,35,22,13,0
+Cass,Eel West,Secretary of State,,1,LBT,Lauri A. Shillings,1,1,0,0
+Cass,Eel West,Secretary of State,,1,LIN,Greg Ballard,1,0,0,1
+Cass,Eel West,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Eel West,Auditor of State,,1,REP,Elise Nieshalla,53,39,13,1
+Cass,Eel West,Auditor of State,,1,DEM,Jessica Bailey,33,20,13,0
+Cass,Eel West,Auditor of State,,1,LBT,John Schick,1,0,0,1
+Cass,Eel West,Treasurer of State,,1,REP,Daniel Elliott,55,41,13,1
+Cass,Eel West,Treasurer of State,,1,DEM,Coumba Kebe,32,18,13,1
+Cass,Eel West,U.S. House,4,1,REP,Jim Baird,54,39,13,2
+Cass,Eel West,U.S. House,4,1,DEM,Drew Cox,33,20,13,0
+Cass,Eel West,U.S. House,4,1,,Write-In,0,0,0,0
+Cass,Eel West,State House,23,1,REP,Ethan Manning,56,40,15,1
+Cass,Eel West,State House,23,1,DEM,Austin D. Meives,31,19,11,1
+Cass,Eel West,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,64,46,16,2
+Cass,Eel West,County Recorder,,1,REP,Beth Liming,65,46,17,2
+Cass,Eel West,County Sheriff,,1,REP,Ryan Preston,56,41,14,1
+Cass,Eel West,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",32,19,12,1
+Cass,Eel West,County Assessor,,1,REP,Craig Handy,63,45,16,2
+Cass,Eel West,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,63,46,15,2
+Cass,Eel West,Cass County Council Member District 2,,1,REP,Shawn Shoemaker,63,45,16,2
+Cass,Eel West,Eel Township Trustee,,1,REP,Mark Strong,54,39,14,1
+Cass,Eel West,Eel Township Trustee,,1,DEM,Nikole (NIKKI) Malott,34,21,12,1
+Cass,Eel West,Eel Township Board Member,,1,REP,Rick Bernhardt,46,34,11,1
+Cass,Eel West,Eel Township Board Member,,1,REP,Joseph (JOE) Buck,42,29,11,2
+Cass,Eel West,Eel Township Board Member,,1,DEM,Stephen (STEVE) Clary,37,25,12,0
+Cass,Eel West,Eel Township Board Member,,1,DEM,Bailey Morales,28,17,10,1
+Cass,Eel West,Eel Township Board Member,,1,DEM,Sue Ellis Shannon,24,15,7,2
+Cass,Eel West,Logansport School Board District 2,,1,,No Candidate Filed,0,0,0,0
+Cass,Eel West,Logansport School Board District 3,,1,REP,Bill Cuppy,65,46,17,2
+Cass,Eel West,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,54,39,13,2
+Cass,Eel West,Court Of Appeals Judicial Retention - Fourth District,,1,,No,20,12,8,0
+Cass,Eel West,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,52,40,10,2
+Cass,Eel West,Court Of Appeals Judicial Retention - Fifth District,,1,,No,19,9,10,0
+Cass,Eel West,Court Of Appeals Judicial Retention - Second District,,1,,Yes,52,40,10,2
+Cass,Eel West,Court Of Appeals Judicial Retention - Second District,,1,,No,18,8,10,0
+Cass,Eel West,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,53,40,11,2
+Cass,Eel West,Retention Of Judge Of The Indiana Tax Court,,1,,No,17,9,8,0
+Cass,Galveston,Public Question #1,,1,,Yes,234,96,134,4
+Cass,Galveston,Public Question #1,,1,,No,127,56,70,1
+Cass,Galveston,Public Question #2,,1,,Yes,243,97,142,4
+Cass,Galveston,Public Question #2,,1,,No,117,53,63,1
+Cass,Galveston,Straight Party,,1,REP,Republican Party,178,65,112,1
+Cass,Galveston,Straight Party,,1,DEM,Democratic Party,50,21,28,1
+Cass,Galveston,Straight Party,,1,LBT,Libertarian Party,2,0,2,0
+Cass,Galveston,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Galveston,Secretary of State,,1,REP,Max Engling,243,99,142,2
+Cass,Galveston,Secretary of State,,1,DEM,Beau Bayh,117,52,62,3
+Cass,Galveston,Secretary of State,,1,LBT,Lauri A. Shillings,9,2,7,0
+Cass,Galveston,Secretary of State,,1,LIN,Greg Ballard,10,6,4,0
+Cass,Galveston,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Galveston,Auditor of State,,1,REP,Elise Nieshalla,259,107,149,3
+Cass,Galveston,Auditor of State,,1,DEM,Jessica Bailey,99,48,49,2
+Cass,Galveston,Auditor of State,,1,LBT,John Schick,17,3,14,0
+Cass,Galveston,Treasurer of State,,1,REP,Daniel Elliott,279,114,162,3
+Cass,Galveston,Treasurer of State,,1,DEM,Coumba Kebe,100,45,53,2
+Cass,Galveston,U.S. House,2,1,REP,Rudy Yakym,257,106,149,2
+Cass,Galveston,U.S. House,2,1,DEM,Jamee Decio,95,42,50,3
+Cass,Galveston,U.S. House,2,1,LBT,William Eric Henry,24,11,13,0
+Cass,Galveston,State House,38,1,REP,Heath R. Vannatter,256,101,152,3
+Cass,Galveston,State House,38,1,DEM,Nate Stout,122,58,62,2
+Cass,Galveston,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,315,130,181,4
+Cass,Galveston,County Recorder,,1,REP,Beth Liming,316,130,182,4
+Cass,Galveston,County Sheriff,,1,REP,Ryan Preston,279,110,166,3
+Cass,Galveston,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",98,46,50,2
+Cass,Galveston,County Assessor,,1,REP,Craig Handy,317,130,183,4
+Cass,Galveston,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,315,129,182,4
+Cass,Galveston,Cass County Council Member District 4,,1,REP,Derek Pullen,321,132,185,4
+Cass,Galveston,Jackson Township Trustee,,1,IND,Lucy Reyna,208,84,120,4
+Cass,Galveston,Galveston Town Clerk-Treasurer,,1,REP,Autumn Grist,315,128,183,4
+Cass,Galveston,Jackson Township Board Member,,1,REP,David Hicks,295,121,171,3
+Cass,Galveston,Galveston Town Council Member At Large,,1,REP,Michael Deis,175,68,105,2
+Cass,Galveston,Galveston Town Council Member At Large,,1,REP,Cynthia (CINDY) Leduc,227,93,132,2
+Cass,Galveston,Galveston Town Council Member At Large,,1,REP,Sunny Saylor Gordon,189,86,102,1
+Cass,Galveston,Lewis Cass School Board District 2 At Large,,1,REP,Mark W Chambers,246,88,155,3
+Cass,Galveston,Lewis Cass School Board District 2 At Large,,1,REP,Lucas R. Shideler,69,38,31,0
+Cass,Galveston,Lewis Cass School Board District 2,,1,REP,Maggie Hintz,150,49,101,0
+Cass,Galveston,Lewis Cass School Board District 2,,1,,Kristi Hull,77,37,38,2
+Cass,Galveston,Lewis Cass School Board District 2,,1,,Ryne D. Stover,96,46,49,1
+Cass,Galveston,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,231,100,128,3
+Cass,Galveston,Court Of Appeals Judicial Retention - Fourth District,,1,,No,85,30,55,0
+Cass,Galveston,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,226,94,129,3
+Cass,Galveston,Court Of Appeals Judicial Retention - Fifth District,,1,,No,85,31,54,0
+Cass,Galveston,Court Of Appeals Judicial Retention - Second District,,1,,Yes,229,95,131,3
+Cass,Galveston,Court Of Appeals Judicial Retention - Second District,,1,,No,73,30,43,0
+Cass,Galveston,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,227,97,127,3
+Cass,Galveston,Retention Of Judge Of The Indiana Tax Court,,1,,No,75,27,48,0
+Cass,Harrison,Public Question #1,,1,,Yes,155,77,76,2
+Cass,Harrison,Public Question #1,,1,,No,80,40,39,1
+Cass,Harrison,Public Question #2,,1,,Yes,153,85,67,1
+Cass,Harrison,Public Question #2,,1,,No,86,33,51,2
+Cass,Harrison,Straight Party,,1,REP,Republican Party,91,40,50,1
+Cass,Harrison,Straight Party,,1,DEM,Democratic Party,26,15,11,0
+Cass,Harrison,Straight Party,,1,LBT,Libertarian Party,1,1,0,0
+Cass,Harrison,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Harrison,Secretary of State,,1,REP,Max Engling,150,71,77,2
+Cass,Harrison,Secretary of State,,1,DEM,Beau Bayh,93,57,35,1
+Cass,Harrison,Secretary of State,,1,LBT,Lauri A. Shillings,4,1,3,0
+Cass,Harrison,Secretary of State,,1,LIN,Greg Ballard,5,0,5,0
+Cass,Harrison,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Harrison,Auditor of State,,1,REP,Elise Nieshalla,171,85,84,2
+Cass,Harrison,Auditor of State,,1,DEM,Jessica Bailey,66,36,29,1
+Cass,Harrison,Auditor of State,,1,LBT,John Schick,12,7,5,0
+Cass,Harrison,Treasurer of State,,1,REP,Daniel Elliott,190,93,95,2
+Cass,Harrison,Treasurer of State,,1,DEM,Coumba Kebe,63,35,27,1
+Cass,Harrison,U.S. House,2,1,REP,Rudy Yakym,177,88,87,2
+Cass,Harrison,U.S. House,2,1,DEM,Jamee Decio,66,36,29,1
+Cass,Harrison,U.S. House,2,1,LBT,William Eric Henry,8,4,4,0
+Cass,Harrison,State House,23,1,REP,Ethan Manning,178,87,89,2
+Cass,Harrison,State House,23,1,DEM,Austin D. Meives,72,38,33,1
+Cass,Harrison,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,197,95,100,2
+Cass,Harrison,County Recorder,,1,REP,Beth Liming,200,99,99,2
+Cass,Harrison,County Sheriff,,1,REP,Ryan Preston,149,73,74,2
+Cass,Harrison,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",104,55,48,1
+Cass,Harrison,County Assessor,,1,REP,Craig Handy,204,100,102,2
+Cass,Harrison,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,203,100,101,2
+Cass,Harrison,Cass County Council Member District 1,,1,REP,David (DAVE) Redweik,195,94,99,2
+Cass,Harrison,Harrison Township Trustee,,1,REP,Emma R Pentland,207,102,103,2
+Cass,Harrison,Harrison Township Board Member,,1,REP,Richard (HERD) Crimmins,173,81,90,2
+Cass,Harrison,Harrison Township Board Member,,1,REP,Krista Pullen,154,72,81,1
+Cass,Harrison,Harrison Township Board Member,,1,REP,Paige S Woodhouse,132,65,65,2
+Cass,Harrison,Pioneer School Board District 2,,1,REP,Miriam Henry,141,71,69,1
+Cass,Harrison,Pioneer School Board District 2,,1,,Bradley Swartzell,97,46,49,2
+Cass,Harrison,Pioneer School Board District 4,,1,,Bryce Caudle,197,98,97,2
+Cass,Harrison,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,144,76,66,2
+Cass,Harrison,Court Of Appeals Judicial Retention - Fourth District,,1,,No,67,30,36,1
+Cass,Harrison,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,142,73,67,2
+Cass,Harrison,Court Of Appeals Judicial Retention - Fifth District,,1,,No,60,27,32,1
+Cass,Harrison,Court Of Appeals Judicial Retention - Second District,,1,,Yes,139,75,62,2
+Cass,Harrison,Court Of Appeals Judicial Retention - Second District,,1,,No,60,24,35,1
+Cass,Harrison,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,143,73,68,2
+Cass,Harrison,Retention Of Judge Of The Indiana Tax Court,,1,,No,53,23,29,1
+Cass,Jackson,Public Question #1,,1,,Yes,397,177,204,16
+Cass,Jackson,Public Question #1,,1,,No,188,84,99,5
+Cass,Jackson,Public Question #2,,1,,Yes,401,177,210,14
+Cass,Jackson,Public Question #2,,1,,No,173,77,89,7
+Cass,Jackson,Straight Party,,1,REP,Republican Party,267,126,137,4
+Cass,Jackson,Straight Party,,1,DEM,Democratic Party,79,42,31,6
+Cass,Jackson,Straight Party,,1,LBT,Libertarian Party,2,0,2,0
+Cass,Jackson,Straight Party,,1,LIN,Lincoln Party,1,0,1,0
+Cass,Jackson,Secretary of State,,1,REP,Max Engling,381,162,210,9
+Cass,Jackson,Secretary of State,,1,DEM,Beau Bayh,187,95,77,15
+Cass,Jackson,Secretary of State,,1,LBT,Lauri A. Shillings,13,4,9,0
+Cass,Jackson,Secretary of State,,1,LIN,Greg Ballard,22,8,14,0
+Cass,Jackson,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Jackson,Auditor of State,,1,REP,Elise Nieshalla,427,183,236,8
+Cass,Jackson,Auditor of State,,1,DEM,Jessica Bailey,163,81,67,15
+Cass,Jackson,Auditor of State,,1,LBT,John Schick,11,5,5,1
+Cass,Jackson,Treasurer of State,,1,REP,Daniel Elliott,455,193,253,9
+Cass,Jackson,Treasurer of State,,1,DEM,Coumba Kebe,148,77,56,15
+Cass,Jackson,U.S. House,2,1,REP,Rudy Yakym,417,178,231,8
+Cass,Jackson,U.S. House,2,1,DEM,Jamee Decio,158,84,59,15
+Cass,Jackson,U.S. House,2,1,LBT,William Eric Henry,24,7,16,1
+Cass,Jackson,State House,38,1,REP,Heath R. Vannatter,428,177,242,9
+Cass,Jackson,State House,38,1,DEM,Nate Stout,170,91,64,15
+Cass,Jackson,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,493,208,274,11
+Cass,Jackson,County Recorder,,1,REP,Beth Liming,494,209,275,10
+Cass,Jackson,County Sheriff,,1,REP,Ryan Preston,436,178,248,10
+Cass,Jackson,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",168,91,63,14
+Cass,Jackson,County Assessor,,1,REP,Craig Handy,490,206,274,10
+Cass,Jackson,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,489,207,272,10
+Cass,Jackson,Cass County Council Member District 4,,1,REP,Derek Pullen,501,215,276,10
+Cass,Jackson,Jackson Township Trustee,,1,IND,Lucy Reyna,335,145,181,9
+Cass,Jackson,Jackson Township Board Member,,1,REP,David Hicks,485,201,273,11
+Cass,Jackson,Lewis Cass School Board District 2 At Large,,1,REP,Mark W Chambers,407,179,221,7
+Cass,Jackson,Lewis Cass School Board District 2 At Large,,1,REP,Lucas R. Shideler,103,37,61,5
+Cass,Jackson,Lewis Cass School Board District 2,,1,REP,Maggie Hintz,203,81,120,2
+Cass,Jackson,Lewis Cass School Board District 2,,1,,Kristi Hull,103,52,44,7
+Cass,Jackson,Lewis Cass School Board District 2,,1,,Ryne D. Stover,228,102,120,6
+Cass,Jackson,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,352,160,183,9
+Cass,Jackson,Court Of Appeals Judicial Retention - Fourth District,,1,,No,131,60,64,7
+Cass,Jackson,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,354,159,184,11
+Cass,Jackson,Court Of Appeals Judicial Retention - Fifth District,,1,,No,128,59,64,5
+Cass,Jackson,Court Of Appeals Judicial Retention - Second District,,1,,Yes,357,161,185,11
+Cass,Jackson,Court Of Appeals Judicial Retention - Second District,,1,,No,126,60,61,5
+Cass,Jackson,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,355,159,183,13
+Cass,Jackson,Retention Of Judge Of The Indiana Tax Court,,1,,No,125,62,60,3
+Cass,Jefferson,Public Question #1,,1,,Yes,286,147,126,13
+Cass,Jefferson,Public Question #1,,1,,No,123,81,37,5
+Cass,Jefferson,Public Question #2,,1,,Yes,267,147,109,11
+Cass,Jefferson,Public Question #2,,1,,No,139,82,50,7
+Cass,Jefferson,Straight Party,,1,REP,Republican Party,170,88,76,6
+Cass,Jefferson,Straight Party,,1,DEM,Democratic Party,66,50,11,5
+Cass,Jefferson,Straight Party,,1,LBT,Libertarian Party,2,2,0,0
+Cass,Jefferson,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Jefferson,Secretary of State,,1,REP,Max Engling,259,130,117,12
+Cass,Jefferson,Secretary of State,,1,DEM,Beau Bayh,133,89,38,6
+Cass,Jefferson,Secretary of State,,1,LBT,Lauri A. Shillings,12,9,3,0
+Cass,Jefferson,Secretary of State,,1,LIN,Greg Ballard,16,8,7,1
+Cass,Jefferson,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Jefferson,Auditor of State,,1,REP,Elise Nieshalla,290,150,127,13
+Cass,Jefferson,Auditor of State,,1,DEM,Jessica Bailey,112,78,28,6
+Cass,Jefferson,Auditor of State,,1,LBT,John Schick,17,9,8,0
+Cass,Jefferson,Treasurer of State,,1,REP,Daniel Elliott,317,164,139,14
+Cass,Jefferson,Treasurer of State,,1,DEM,Coumba Kebe,105,74,26,5
+Cass,Jefferson,U.S. House,4,1,REP,Jim Baird,306,156,137,13
+Cass,Jefferson,U.S. House,4,1,DEM,Drew Cox,117,82,29,6
+Cass,Jefferson,U.S. House,4,1,,Write-In,0,0,0,0
+Cass,Jefferson,State House,23,1,REP,Ethan Manning,309,161,136,12
+Cass,Jefferson,State House,23,1,DEM,Austin D. Meives,115,79,29,7
+Cass,Jefferson,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,335,173,148,14
+Cass,Jefferson,County Recorder,,1,REP,Beth Liming,339,177,148,14
+Cass,Jefferson,County Sheriff,,1,REP,Ryan Preston,281,147,123,11
+Cass,Jefferson,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",141,90,43,8
+Cass,Jefferson,County Assessor,,1,REP,Craig Handy,331,173,144,14
+Cass,Jefferson,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,326,168,144,14
+Cass,Jefferson,Cass County Council Member District 1,,1,REP,David (DAVE) Redweik,322,164,144,14
+Cass,Jefferson,Jefferson Township Trustee,,1,,No Candidate Filed,0,0,0,0
+Cass,Jefferson,Jefferson Township Board Member,,1,REP,Craig Kennell,331,176,141,14
+Cass,Jefferson,Jefferson Township Board Member,,1,DEM,Craig Rennemann,107,71,31,5
+Cass,Jefferson,Pioneer School Board District 2,,1,REP,Miriam Henry,256,135,109,12
+Cass,Jefferson,Pioneer School Board District 2,,1,,Bradley Swartzell,143,85,53,5
+Cass,Jefferson,Pioneer School Board District 4,,1,,Bryce Caudle,307,165,129,13
+Cass,Jefferson,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,225,117,101,7
+Cass,Jefferson,Court Of Appeals Judicial Retention - Fourth District,,1,,No,132,81,46,5
+Cass,Jefferson,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,218,109,103,6
+Cass,Jefferson,Court Of Appeals Judicial Retention - Fifth District,,1,,No,125,79,41,5
+Cass,Jefferson,Court Of Appeals Judicial Retention - Second District,,1,,Yes,223,113,104,6
+Cass,Jefferson,Court Of Appeals Judicial Retention - Second District,,1,,No,118,74,39,5
+Cass,Jefferson,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,227,115,106,6
+Cass,Jefferson,Retention Of Judge Of The Indiana Tax Court,,1,,No,115,73,37,5
+Cass,Logansport 01,Public Question #1,,1,,Yes,311,184,119,8
+Cass,Logansport 01,Public Question #1,,1,,No,124,65,44,15
+Cass,Logansport 01,Public Question #2,,1,,Yes,291,163,114,14
+Cass,Logansport 01,Public Question #2,,1,,No,137,82,47,8
+Cass,Logansport 01,Straight Party,,1,REP,Republican Party,141,80,53,8
+Cass,Logansport 01,Straight Party,,1,DEM,Democratic Party,132,70,54,8
+Cass,Logansport 01,Straight Party,,1,LBT,Libertarian Party,3,2,1,0
+Cass,Logansport 01,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Logansport 01,Secretary of State,,1,REP,Max Engling,201,124,67,10
+Cass,Logansport 01,Secretary of State,,1,DEM,Beau Bayh,243,134,97,12
+Cass,Logansport 01,Secretary of State,,1,LBT,Lauri A. Shillings,9,4,5,0
+Cass,Logansport 01,Secretary of State,,1,LIN,Greg Ballard,11,6,3,2
+Cass,Logansport 01,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Logansport 01,Auditor of State,,1,REP,Elise Nieshalla,223,136,76,11
+Cass,Logansport 01,Auditor of State,,1,DEM,Jessica Bailey,220,117,90,13
+Cass,Logansport 01,Auditor of State,,1,LBT,John Schick,19,11,8,0
+Cass,Logansport 01,Treasurer of State,,1,REP,Daniel Elliott,248,153,83,12
+Cass,Logansport 01,Treasurer of State,,1,DEM,Coumba Kebe,213,110,91,12
+Cass,Logansport 01,U.S. House,4,1,REP,Jim Baird,240,150,79,11
+Cass,Logansport 01,U.S. House,4,1,DEM,Drew Cox,225,117,95,13
+Cass,Logansport 01,U.S. House,4,1,,Write-In,0,0,0,0
+Cass,Logansport 01,State House,23,1,REP,Ethan Manning,252,152,88,12
+Cass,Logansport 01,State House,23,1,DEM,Austin D. Meives,213,116,85,12
+Cass,Logansport 01,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,297,176,107,14
+Cass,Logansport 01,County Recorder,,1,REP,Beth Liming,304,179,112,13
+Cass,Logansport 01,County Sheriff,,1,REP,Ryan Preston,237,140,86,11
+Cass,Logansport 01,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",234,133,87,14
+Cass,Logansport 01,County Assessor,,1,REP,Craig Handy,302,180,108,14
+Cass,Logansport 01,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,305,180,111,14
+Cass,Logansport 01,Cass County Council Member District 2,,1,REP,Shawn Shoemaker,299,177,108,14
+Cass,Logansport 01,Eel Township Trustee,,1,REP,Mark Strong,231,147,73,11
+Cass,Logansport 01,Eel Township Trustee,,1,DEM,Nikole (NIKKI) Malott,235,123,99,13
+Cass,Logansport 01,Eel Township Board Member,,1,REP,Rick Bernhardt,202,125,68,9
+Cass,Logansport 01,Eel Township Board Member,,1,REP,Joseph (JOE) Buck,184,118,55,11
+Cass,Logansport 01,Eel Township Board Member,,1,DEM,Stephen (STEVE) Clary,211,124,78,9
+Cass,Logansport 01,Eel Township Board Member,,1,DEM,Bailey Morales,174,92,80,2
+Cass,Logansport 01,Eel Township Board Member,,1,DEM,Sue Ellis Shannon,163,98,61,4
+Cass,Logansport 01,Logansport School Board District 2,,1,,No Candidate Filed,0,0,0,0
+Cass,Logansport 01,Logansport School Board District 3,,1,REP,Bill Cuppy,292,174,106,12
+Cass,Logansport 01,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,284,171,102,11
+Cass,Logansport 01,Court Of Appeals Judicial Retention - Fourth District,,1,,No,105,49,51,5
+Cass,Logansport 01,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,273,165,100,8
+Cass,Logansport 01,Court Of Appeals Judicial Retention - Fifth District,,1,,No,106,52,46,8
+Cass,Logansport 01,Court Of Appeals Judicial Retention - Second District,,1,,Yes,280,169,101,10
+Cass,Logansport 01,Court Of Appeals Judicial Retention - Second District,,1,,No,100,48,46,6
+Cass,Logansport 01,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,272,166,98,8
+Cass,Logansport 01,Retention Of Judge Of The Indiana Tax Court,,1,,No,105,48,49,8
+Cass,Logansport 02,Public Question #1,,1,,Yes,407,254,139,14
+Cass,Logansport 02,Public Question #1,,1,,No,179,111,60,8
+Cass,Logansport 02,Public Question #2,,1,,Yes,401,263,125,13
+Cass,Logansport 02,Public Question #2,,1,,No,187,106,73,8
+Cass,Logansport 02,Straight Party,,1,REP,Republican Party,182,121,60,1
+Cass,Logansport 02,Straight Party,,1,DEM,Democratic Party,194,120,70,4
+Cass,Logansport 02,Straight Party,,1,LBT,Libertarian Party,3,2,1,0
+Cass,Logansport 02,Straight Party,,1,LIN,Lincoln Party,2,0,2,0
+Cass,Logansport 02,Secretary of State,,1,REP,Max Engling,263,164,93,6
+Cass,Logansport 02,Secretary of State,,1,DEM,Beau Bayh,324,203,105,16
+Cass,Logansport 02,Secretary of State,,1,LBT,Lauri A. Shillings,18,9,9,0
+Cass,Logansport 02,Secretary of State,,1,LIN,Greg Ballard,11,5,6,0
+Cass,Logansport 02,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Logansport 02,Auditor of State,,1,REP,Elise Nieshalla,285,179,100,6
+Cass,Logansport 02,Auditor of State,,1,DEM,Jessica Bailey,302,185,101,16
+Cass,Logansport 02,Auditor of State,,1,LBT,John Schick,25,16,9,0
+Cass,Logansport 02,Treasurer of State,,1,REP,Daniel Elliott,323,201,113,9
+Cass,Logansport 02,Treasurer of State,,1,DEM,Coumba Kebe,285,174,99,12
+Cass,Logansport 02,U.S. House,4,1,REP,Jim Baird,317,196,111,10
+Cass,Logansport 02,U.S. House,4,1,DEM,Drew Cox,292,181,99,12
+Cass,Logansport 02,U.S. House,4,1,,Write-In,0,0,0,0
+Cass,Logansport 02,State House,23,1,REP,Ethan Manning,316,200,109,7
+Cass,Logansport 02,State House,23,1,DEM,Austin D. Meives,295,178,102,15
+Cass,Logansport 02,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,401,242,145,14
+Cass,Logansport 02,County Recorder,,1,REP,Beth Liming,395,244,137,14
+Cass,Logansport 02,County Sheriff,,1,REP,Ryan Preston,312,198,107,7
+Cass,Logansport 02,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",310,190,105,15
+Cass,Logansport 02,County Assessor,,1,REP,Craig Handy,386,232,140,14
+Cass,Logansport 02,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,396,244,138,14
+Cass,Logansport 02,Cass County Council Member District 2,,1,REP,Shawn Shoemaker,382,235,133,14
+Cass,Logansport 02,Eel Township Trustee,,1,REP,Mark Strong,313,192,110,11
+Cass,Logansport 02,Eel Township Trustee,,1,DEM,Nikole (NIKKI) Malott,306,192,103,11
+Cass,Logansport 02,Eel Township Board Member,,1,REP,Rick Bernhardt,272,178,83,11
+Cass,Logansport 02,Eel Township Board Member,,1,REP,Joseph (JOE) Buck,248,156,84,8
+Cass,Logansport 02,Eel Township Board Member,,1,DEM,Stephen (STEVE) Clary,284,173,99,12
+Cass,Logansport 02,Eel Township Board Member,,1,DEM,Bailey Morales,226,132,82,12
+Cass,Logansport 02,Eel Township Board Member,,1,DEM,Sue Ellis Shannon,238,152,72,14
+Cass,Logansport 02,Logansport School Board District 2,,1,,No Candidate Filed,0,0,0,0
+Cass,Logansport 02,Logansport School Board District 3,,1,REP,Bill Cuppy,390,230,145,15
+Cass,Logansport 02,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,356,210,129,17
+Cass,Logansport 02,Court Of Appeals Judicial Retention - Fourth District,,1,,No,164,111,49,4
+Cass,Logansport 02,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,349,209,124,16
+Cass,Logansport 02,Court Of Appeals Judicial Retention - Fifth District,,1,,No,161,108,49,4
+Cass,Logansport 02,Court Of Appeals Judicial Retention - Second District,,1,,Yes,363,218,128,17
+Cass,Logansport 02,Court Of Appeals Judicial Retention - Second District,,1,,No,144,99,43,2
+Cass,Logansport 02,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,345,205,123,17
+Cass,Logansport 02,Retention Of Judge Of The Indiana Tax Court,,1,,No,160,112,45,3
+Cass,Logansport 03,Public Question #1,,1,,Yes,132,72,54,6
+Cass,Logansport 03,Public Question #1,,1,,No,62,30,31,1
+Cass,Logansport 03,Public Question #2,,1,,Yes,117,63,50,4
+Cass,Logansport 03,Public Question #2,,1,,No,74,35,36,3
+Cass,Logansport 03,Straight Party,,1,REP,Republican Party,55,27,26,2
+Cass,Logansport 03,Straight Party,,1,DEM,Democratic Party,80,42,38,0
+Cass,Logansport 03,Straight Party,,1,LBT,Libertarian Party,1,0,1,0
+Cass,Logansport 03,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Logansport 03,Secretary of State,,1,REP,Max Engling,73,34,36,3
+Cass,Logansport 03,Secretary of State,,1,DEM,Beau Bayh,121,69,50,2
+Cass,Logansport 03,Secretary of State,,1,LBT,Lauri A. Shillings,3,0,1,2
+Cass,Logansport 03,Secretary of State,,1,LIN,Greg Ballard,5,4,1,0
+Cass,Logansport 03,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Logansport 03,Auditor of State,,1,REP,Elise Nieshalla,77,37,35,5
+Cass,Logansport 03,Auditor of State,,1,DEM,Jessica Bailey,118,66,50,2
+Cass,Logansport 03,Auditor of State,,1,LBT,John Schick,7,5,2,0
+Cass,Logansport 03,Treasurer of State,,1,REP,Daniel Elliott,89,46,38,5
+Cass,Logansport 03,Treasurer of State,,1,DEM,Coumba Kebe,114,62,50,2
+Cass,Logansport 03,U.S. House,4,1,REP,Jim Baird,89,44,39,6
+Cass,Logansport 03,U.S. House,4,1,DEM,Drew Cox,119,63,49,7
+Cass,Logansport 03,U.S. House,4,1,,Write-In,0,0,0,0
+Cass,Logansport 03,State House,23,1,REP,Ethan Manning,91,46,40,5
+Cass,Logansport 03,State House,23,1,DEM,Austin D. Meives,112,62,48,2
+Cass,Logansport 03,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,113,60,48,5
+Cass,Logansport 03,County Recorder,,1,REP,Beth Liming,117,64,48,5
+Cass,Logansport 03,County Sheriff,,1,REP,Ryan Preston,86,41,41,4
+Cass,Logansport 03,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",118,69,46,3
+Cass,Logansport 03,County Assessor,,1,REP,Craig Handy,117,62,50,5
+Cass,Logansport 03,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,118,63,50,5
+Cass,Logansport 03,Cass County Council Member District 2,,1,REP,Shawn Shoemaker,113,60,48,5
+Cass,Logansport 03,Eel Township Trustee,,1,REP,Mark Strong,93,47,43,3
+Cass,Logansport 03,Eel Township Trustee,,1,DEM,Nikole (NIKKI) Malott,111,62,45,4
+Cass,Logansport 03,Eel Township Board Member,,1,REP,Rick Bernhardt,72,36,33,3
+Cass,Logansport 03,Eel Township Board Member,,1,REP,Joseph (JOE) Buck,65,39,22,4
+Cass,Logansport 03,Eel Township Board Member,,1,DEM,Stephen (STEVE) Clary,94,57,34,3
+Cass,Logansport 03,Eel Township Board Member,,1,DEM,Bailey Morales,93,51,39,3
+Cass,Logansport 03,Eel Township Board Member,,1,DEM,Sue Ellis Shannon,81,48,28,5
+Cass,Logansport 03,Logansport School Board District 2,,1,,No Candidate Filed,0,0,0,0
+Cass,Logansport 03,Logansport School Board District 3,,1,REP,Bill Cuppy,116,59,51,6
+Cass,Logansport 03,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,120,60,54,6
+Cass,Logansport 03,Court Of Appeals Judicial Retention - Fourth District,,1,,No,47,23,23,1
+Cass,Logansport 03,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,116,59,52,5
+Cass,Logansport 03,Court Of Appeals Judicial Retention - Fifth District,,1,,No,50,24,24,2
+Cass,Logansport 03,Court Of Appeals Judicial Retention - Second District,,1,,Yes,121,61,54,6
+Cass,Logansport 03,Court Of Appeals Judicial Retention - Second District,,1,,No,44,23,20,1
+Cass,Logansport 03,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,118,59,54,5
+Cass,Logansport 03,Retention Of Judge Of The Indiana Tax Court,,1,,No,45,23,20,2
+Cass,Logansport 04,Public Question #1,,1,,Yes,77,30,45,2
+Cass,Logansport 04,Public Question #1,,1,,No,49,22,25,2
+Cass,Logansport 04,Public Question #2,,1,,Yes,83,35,45,3
+Cass,Logansport 04,Public Question #2,,1,,No,43,19,23,1
+Cass,Logansport 04,Straight Party,,1,REP,Republican Party,32,15,17,0
+Cass,Logansport 04,Straight Party,,1,DEM,Democratic Party,49,24,23,2
+Cass,Logansport 04,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Cass,Logansport 04,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Logansport 04,Secretary of State,,1,REP,Max Engling,43,18,24,1
+Cass,Logansport 04,Secretary of State,,1,DEM,Beau Bayh,78,38,37,3
+Cass,Logansport 04,Secretary of State,,1,LBT,Lauri A. Shillings,5,1,4,0
+Cass,Logansport 04,Secretary of State,,1,LIN,Greg Ballard,5,1,4,0
+Cass,Logansport 04,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Logansport 04,Auditor of State,,1,REP,Elise Nieshalla,48,18,30,0
+Cass,Logansport 04,Auditor of State,,1,DEM,Jessica Bailey,77,38,35,4
+Cass,Logansport 04,Auditor of State,,1,LBT,John Schick,7,2,5,0
+Cass,Logansport 04,Treasurer of State,,1,REP,Daniel Elliott,55,20,34,1
+Cass,Logansport 04,Treasurer of State,,1,DEM,Coumba Kebe,77,38,36,3
+Cass,Logansport 04,U.S. House,4,1,REP,Jim Baird,52,21,31,0
+Cass,Logansport 04,U.S. House,4,1,DEM,Drew Cox,79,37,39,3
+Cass,Logansport 04,U.S. House,4,1,,Write-In,0,0,0,0
+Cass,Logansport 04,State House,23,1,REP,Ethan Manning,57,20,36,1
+Cass,Logansport 04,State House,23,1,DEM,Austin D. Meives,76,38,35,3
+Cass,Logansport 04,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,77,31,46,0
+Cass,Logansport 04,County Recorder,,1,REP,Beth Liming,81,35,46,0
+Cass,Logansport 04,County Sheriff,,1,REP,Ryan Preston,56,22,32,2
+Cass,Logansport 04,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",78,37,39,2
+Cass,Logansport 04,County Assessor,,1,REP,Craig Handy,80,34,46,0
+Cass,Logansport 04,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,81,35,46,0
+Cass,Logansport 04,Cass County Council Member District 3,,1,REP,John C Wicker,57,22,34,1
+Cass,Logansport 04,Cass County Council Member District 3,,1,DEM,Max Quinn Kitchell,75,36,36,3
+Cass,Logansport 04,Eel Township Trustee,,1,REP,Mark Strong,54,22,31,1
+Cass,Logansport 04,Eel Township Trustee,,1,DEM,Nikole (NIKKI) Malott,79,36,40,3
+Cass,Logansport 04,Eel Township Board Member,,1,REP,Rick Bernhardt,48,20,28,0
+Cass,Logansport 04,Eel Township Board Member,,1,REP,Joseph (JOE) Buck,40,17,22,1
+Cass,Logansport 04,Eel Township Board Member,,1,DEM,Stephen (STEVE) Clary,72,35,33,4
+Cass,Logansport 04,Eel Township Board Member,,1,DEM,Bailey Morales,67,33,32,2
+Cass,Logansport 04,Eel Township Board Member,,1,DEM,Sue Ellis Shannon,58,32,24,2
+Cass,Logansport 04,Logansport School Board District 2,,1,,No Candidate Filed,0,0,0,0
+Cass,Logansport 04,Logansport School Board District 3,,1,REP,Bill Cuppy,82,37,45,0
+Cass,Logansport 04,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,75,37,35,3
+Cass,Logansport 04,Court Of Appeals Judicial Retention - Fourth District,,1,,No,31,6,24,1
+Cass,Logansport 04,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,81,35,43,3
+Cass,Logansport 04,Court Of Appeals Judicial Retention - Fifth District,,1,,No,26,6,19,1
+Cass,Logansport 04,Court Of Appeals Judicial Retention - Second District,,1,,Yes,86,36,47,3
+Cass,Logansport 04,Court Of Appeals Judicial Retention - Second District,,1,,No,21,5,15,1
+Cass,Logansport 04,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,86,35,48,3
+Cass,Logansport 04,Retention Of Judge Of The Indiana Tax Court,,1,,No,20,5,14,1
+Cass,Logansport 05,Public Question #1,,1,,Yes,439,256,170,13
+Cass,Logansport 05,Public Question #1,,1,,No,192,111,74,7
+Cass,Logansport 05,Public Question #2,,1,,Yes,447,268,166,13
+Cass,Logansport 05,Public Question #2,,1,,No,172,94,71,7
+Cass,Logansport 05,Straight Party,,1,REP,Republican Party,195,103,92,0
+Cass,Logansport 05,Straight Party,,1,DEM,Democratic Party,194,117,73,4
+Cass,Logansport 05,Straight Party,,1,LBT,Libertarian Party,1,0,1,0
+Cass,Logansport 05,Straight Party,,1,LIN,Lincoln Party,1,0,1,0
+Cass,Logansport 05,Secretary of State,,1,REP,Max Engling,259,142,115,2
+Cass,Logansport 05,Secretary of State,,1,DEM,Beau Bayh,364,216,132,16
+Cass,Logansport 05,Secretary of State,,1,LBT,Lauri A. Shillings,16,13,3,0
+Cass,Logansport 05,Secretary of State,,1,LIN,Greg Ballard,18,11,6,1
+Cass,Logansport 05,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Logansport 05,Auditor of State,,1,REP,Elise Nieshalla,294,166,124,4
+Cass,Logansport 05,Auditor of State,,1,DEM,Jessica Bailey,335,203,119,13
+Cass,Logansport 05,Auditor of State,,1,LBT,John Schick,23,13,10,0
+Cass,Logansport 05,Treasurer of State,,1,REP,Daniel Elliott,321,186,129,6
+Cass,Logansport 05,Treasurer of State,,1,DEM,Coumba Kebe,326,193,121,12
+Cass,Logansport 05,U.S. House,4,1,REP,Jim Baird,308,177,125,6
+Cass,Logansport 05,U.S. House,4,1,DEM,Drew Cox,344,203,128,13
+Cass,Logansport 05,U.S. House,4,1,,Write-In,0,0,0,0
+Cass,Logansport 05,State House,23,1,REP,Ethan Manning,311,177,129,5
+Cass,Logansport 05,State House,23,1,DEM,Austin D. Meives,338,202,123,13
+Cass,Logansport 05,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,421,242,170,9
+Cass,Logansport 05,County Recorder,,1,REP,Beth Liming,426,243,170,13
+Cass,Logansport 05,County Sheriff,,1,REP,Ryan Preston,296,163,126,7
+Cass,Logansport 05,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",368,223,132,13
+Cass,Logansport 05,County Assessor,,1,REP,Craig Handy,413,232,171,10
+Cass,Logansport 05,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,414,232,170,12
+Cass,Logansport 05,Cass County Council Member District 3,,1,REP,John C Wicker,324,183,135,6
+Cass,Logansport 05,Cass County Council Member District 3,,1,DEM,Max Quinn Kitchell,335,200,122,13
+Cass,Logansport 05,Eel Township Trustee,,1,REP,Mark Strong,313,178,129,6
+Cass,Logansport 05,Eel Township Trustee,,1,DEM,Nikole (NIKKI) Malott,345,204,127,14
+Cass,Logansport 05,Eel Township Board Member,,1,REP,Rick Bernhardt,269,161,102,6
+Cass,Logansport 05,Eel Township Board Member,,1,REP,Joseph (JOE) Buck,236,133,95,8
+Cass,Logansport 05,Eel Township Board Member,,1,DEM,Stephen (STEVE) Clary,358,228,117,13
+Cass,Logansport 05,Eel Township Board Member,,1,DEM,Bailey Morales,266,149,107,10
+Cass,Logansport 05,Eel Township Board Member,,1,DEM,Sue Ellis Shannon,271,161,100,10
+Cass,Logansport 05,Logansport School Board District 2,,1,,No Candidate Filed,0,0,0,0
+Cass,Logansport 05,Logansport School Board District 3,,1,REP,Bill Cuppy,426,241,172,13
+Cass,Logansport 05,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,372,205,153,14
+Cass,Logansport 05,Court Of Appeals Judicial Retention - Fourth District,,1,,No,174,106,63,5
+Cass,Logansport 05,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,369,204,152,13
+Cass,Logansport 05,Court Of Appeals Judicial Retention - Fifth District,,1,,No,163,100,57,6
+Cass,Logansport 05,Court Of Appeals Judicial Retention - Second District,,1,,Yes,369,201,154,14
+Cass,Logansport 05,Court Of Appeals Judicial Retention - Second District,,1,,No,155,98,53,4
+Cass,Logansport 05,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,362,206,145,11
+Cass,Logansport 05,Retention Of Judge Of The Indiana Tax Court,,1,,No,152,88,57,7
+Cass,Logansport 06,Public Question #1,,1,,Yes,493,306,162,25
+Cass,Logansport 06,Public Question #1,,1,,No,190,106,73,11
+Cass,Logansport 06,Public Question #2,,1,,Yes,459,280,159,20
+Cass,Logansport 06,Public Question #2,,1,,No,220,130,75,15
+Cass,Logansport 06,Straight Party,,1,REP,Republican Party,205,124,66,15
+Cass,Logansport 06,Straight Party,,1,DEM,Democratic Party,174,98,65,11
+Cass,Logansport 06,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Cass,Logansport 06,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Logansport 06,Secretary of State,,1,REP,Max Engling,328,200,111,17
+Cass,Logansport 06,Secretary of State,,1,DEM,Beau Bayh,352,213,116,23
+Cass,Logansport 06,Secretary of State,,1,LBT,Lauri A. Shillings,10,5,5,0
+Cass,Logansport 06,Secretary of State,,1,LIN,Greg Ballard,20,12,8,0
+Cass,Logansport 06,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Logansport 06,Auditor of State,,1,REP,Elise Nieshalla,368,233,118,17
+Cass,Logansport 06,Auditor of State,,1,DEM,Jessica Bailey,315,185,112,18
+Cass,Logansport 06,Auditor of State,,1,LBT,John Schick,17,5,9,3
+Cass,Logansport 06,Treasurer of State,,1,REP,Daniel Elliott,407,248,138,21
+Cass,Logansport 06,Treasurer of State,,1,DEM,Coumba Kebe,294,175,101,18
+Cass,Logansport 06,U.S. House,4,1,REP,Jim Baird,388,240,128,20
+Cass,Logansport 06,U.S. House,4,1,DEM,Drew Cox,316,186,110,20
+Cass,Logansport 06,U.S. House,4,1,,Write-In,0,0,0,0
+Cass,Logansport 06,State House,23,1,REP,Ethan Manning,382,231,130,21
+Cass,Logansport 06,State House,23,1,DEM,Austin D. Meives,319,192,109,18
+Cass,Logansport 06,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,497,299,168,30
+Cass,Logansport 06,County Recorder,,1,REP,Beth Liming,492,303,162,27
+Cass,Logansport 06,County Sheriff,,1,REP,Ryan Preston,361,229,114,18
+Cass,Logansport 06,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",358,207,127,24
+Cass,Logansport 06,County Assessor,,1,REP,Craig Handy,485,293,165,27
+Cass,Logansport 06,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,491,297,165,29
+Cass,Logansport 06,Cass County Council Member District 3,,1,REP,John C Wicker,408,252,136,20
+Cass,Logansport 06,Cass County Council Member District 3,,1,DEM,Max Quinn Kitchell,303,180,103,20
+Cass,Logansport 06,Eel Township Trustee,,1,REP,Mark Strong,410,247,139,24
+Cass,Logansport 06,Eel Township Trustee,,1,DEM,Nikole (NIKKI) Malott,304,187,100,17
+Cass,Logansport 06,Eel Township Board Member,,1,REP,Rick Bernhardt,345,214,116,15
+Cass,Logansport 06,Eel Township Board Member,,1,REP,Joseph (JOE) Buck,311,196,97,18
+Cass,Logansport 06,Eel Township Board Member,,1,DEM,Stephen (STEVE) Clary,372,228,128,16
+Cass,Logansport 06,Eel Township Board Member,,1,DEM,Bailey Morales,249,151,82,16
+Cass,Logansport 06,Eel Township Board Member,,1,DEM,Sue Ellis Shannon,280,173,88,19
+Cass,Logansport 06,Logansport School Board District 2,,1,,No Candidate Filed,0,0,0,0
+Cass,Logansport 06,Logansport School Board District 3,,1,REP,Bill Cuppy,481,289,167,25
+Cass,Logansport 06,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,415,244,147,24
+Cass,Logansport 06,Court Of Appeals Judicial Retention - Fourth District,,1,,No,172,112,56,4
+Cass,Logansport 06,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,398,226,149,23
+Cass,Logansport 06,Court Of Appeals Judicial Retention - Fifth District,,1,,No,176,118,53,5
+Cass,Logansport 06,Court Of Appeals Judicial Retention - Second District,,1,,Yes,398,230,143,25
+Cass,Logansport 06,Court Of Appeals Judicial Retention - Second District,,1,,No,174,113,57,4
+Cass,Logansport 06,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,402,231,146,25
+Cass,Logansport 06,Retention Of Judge Of The Indiana Tax Court,,1,,No,169,115,51,3
+Cass,Logansport 07,Public Question #1,,1,,Yes,236,153,73,10
+Cass,Logansport 07,Public Question #1,,1,,No,80,58,18,4
+Cass,Logansport 07,Public Question #2,,1,,Yes,223,149,62,12
+Cass,Logansport 07,Public Question #2,,1,,No,90,61,26,3
+Cass,Logansport 07,Straight Party,,1,REP,Republican Party,89,59,25,5
+Cass,Logansport 07,Straight Party,,1,DEM,Democratic Party,94,55,30,9
+Cass,Logansport 07,Straight Party,,1,LBT,Libertarian Party,3,2,1,0
+Cass,Logansport 07,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Logansport 07,Secretary of State,,1,REP,Max Engling,127,85,37,5
+Cass,Logansport 07,Secretary of State,,1,DEM,Beau Bayh,194,122,56,16
+Cass,Logansport 07,Secretary of State,,1,LBT,Lauri A. Shillings,7,4,3,0
+Cass,Logansport 07,Secretary of State,,1,LIN,Greg Ballard,7,5,1,1
+Cass,Logansport 07,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Logansport 07,Auditor of State,,1,REP,Elise Nieshalla,153,103,44,6
+Cass,Logansport 07,Auditor of State,,1,DEM,Jessica Bailey,171,105,51,15
+Cass,Logansport 07,Auditor of State,,1,LBT,John Schick,8,5,2,1
+Cass,Logansport 07,Treasurer of State,,1,REP,Daniel Elliott,168,112,47,9
+Cass,Logansport 07,Treasurer of State,,1,DEM,Coumba Kebe,165,102,50,13
+Cass,Logansport 07,U.S. House,4,1,REP,Jim Baird,164,111,45,8
+Cass,Logansport 07,U.S. House,4,1,DEM,Drew Cox,172,106,52,14
+Cass,Logansport 07,U.S. House,4,1,,Write-In,0,0,0,0
+Cass,Logansport 07,State House,23,1,REP,Ethan Manning,169,111,50,8
+Cass,Logansport 07,State House,23,1,DEM,Austin D. Meives,167,106,47,14
+Cass,Logansport 07,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,230,149,68,13
+Cass,Logansport 07,County Recorder,,1,REP,Beth Liming,233,152,67,14
+Cass,Logansport 07,County Sheriff,,1,REP,Ryan Preston,146,100,38,8
+Cass,Logansport 07,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",194,120,60,14
+Cass,Logansport 07,County Assessor,,1,REP,Craig Handy,215,138,64,13
+Cass,Logansport 07,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,222,144,65,13
+Cass,Logansport 07,Cass County Council Member District 3,,1,REP,John C Wicker,178,122,49,7
+Cass,Logansport 07,Cass County Council Member District 3,,1,DEM,Max Quinn Kitchell,160,97,48,15
+Cass,Logansport 07,Eel Township Trustee,,1,REP,Mark Strong,175,123,44,8
+Cass,Logansport 07,Eel Township Trustee,,1,DEM,Nikole (NIKKI) Malott,160,94,52,14
+Cass,Logansport 07,Eel Township Board Member,,1,REP,Rick Bernhardt,153,105,43,5
+Cass,Logansport 07,Eel Township Board Member,,1,REP,Joseph (JOE) Buck,126,87,33,6
+Cass,Logansport 07,Eel Township Board Member,,1,DEM,Stephen (STEVE) Clary,179,125,46,8
+Cass,Logansport 07,Eel Township Board Member,,1,DEM,Bailey Morales,131,84,41,6
+Cass,Logansport 07,Eel Township Board Member,,1,DEM,Sue Ellis Shannon,153,103,42,8
+Cass,Logansport 07,Logansport School Board District 2,,1,,No Candidate Filed,0,0,0,0
+Cass,Logansport 07,Logansport School Board District 3,,1,REP,Bill Cuppy,224,149,65,10
+Cass,Logansport 07,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,195,128,59,8
+Cass,Logansport 07,Court Of Appeals Judicial Retention - Fourth District,,1,,No,87,61,21,5
+Cass,Logansport 07,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,194,131,57,6
+Cass,Logansport 07,Court Of Appeals Judicial Retention - Fifth District,,1,,No,78,53,19,6
+Cass,Logansport 07,Court Of Appeals Judicial Retention - Second District,,1,,Yes,198,133,58,7
+Cass,Logansport 07,Court Of Appeals Judicial Retention - Second District,,1,,No,72,50,17,5
+Cass,Logansport 07,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,198,134,56,8
+Cass,Logansport 07,Retention Of Judge Of The Indiana Tax Court,,1,,No,77,53,19,5
+Cass,Miami - Lewis Cass,Public Question #1,,1,,Yes,145,92,52,1
+Cass,Miami - Lewis Cass,Public Question #1,,1,,No,85,48,32,5
+Cass,Miami - Lewis Cass,Public Question #2,,1,,Yes,156,93,58,5
+Cass,Miami - Lewis Cass,Public Question #2,,1,,No,71,43,25,3
+Cass,Miami - Lewis Cass,Straight Party,,1,REP,Republican Party,113,74,37,2
+Cass,Miami - Lewis Cass,Straight Party,,1,DEM,Democratic Party,25,14,10,1
+Cass,Miami - Lewis Cass,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Cass,Miami - Lewis Cass,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Miami - Lewis Cass,Secretary of State,,1,REP,Max Engling,148,92,53,3
+Cass,Miami - Lewis Cass,Secretary of State,,1,DEM,Beau Bayh,82,45,31,6
+Cass,Miami - Lewis Cass,Secretary of State,,1,LBT,Lauri A. Shillings,4,3,1,0
+Cass,Miami - Lewis Cass,Secretary of State,,1,LIN,Greg Ballard,8,6,2,0
+Cass,Miami - Lewis Cass,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Miami - Lewis Cass,Auditor of State,,1,REP,Elise Nieshalla,159,98,57,4
+Cass,Miami - Lewis Cass,Auditor of State,,1,DEM,Jessica Bailey,72,41,26,5
+Cass,Miami - Lewis Cass,Auditor of State,,1,LBT,John Schick,11,6,4,1
+Cass,Miami - Lewis Cass,Treasurer of State,,1,REP,Daniel Elliott,177,108,63,6
+Cass,Miami - Lewis Cass,Treasurer of State,,1,DEM,Coumba Kebe,67,39,24,4
+Cass,Miami - Lewis Cass,U.S. House,2,1,REP,Rudy Yakym,162,99,59,4
+Cass,Miami - Lewis Cass,U.S. House,2,1,DEM,Jamee Decio,72,41,26,5
+Cass,Miami - Lewis Cass,U.S. House,2,1,LBT,William Eric Henry,5,2,2,1
+Cass,Miami - Lewis Cass,State House,23,1,REP,Ethan Manning,169,103,61,5
+Cass,Miami - Lewis Cass,State House,23,1,DEM,Austin D. Meives,71,41,25,5
+Cass,Miami - Lewis Cass,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,196,115,73,8
+Cass,Miami - Lewis Cass,County Recorder,,1,REP,Beth Liming,196,116,72,8
+Cass,Miami - Lewis Cass,County Sheriff,,1,REP,Ryan Preston,161,100,56,5
+Cass,Miami - Lewis Cass,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",81,45,31,5
+Cass,Miami - Lewis Cass,County Assessor,,1,REP,Craig Handy,197,116,73,8
+Cass,Miami - Lewis Cass,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,195,115,72,8
+Cass,Miami - Lewis Cass,Cass County Council Member District 4,,1,REP,Derek Pullen,196,115,72,9
+Cass,Miami - Lewis Cass,Miami Township Trustee,,1,REP,Jackson Wiseley,196,116,73,7
+Cass,Miami - Lewis Cass,Miami Township Board Member,,1,REP,Timothy (TIM) Buffum,157,95,57,5
+Cass,Miami - Lewis Cass,Miami Township Board Member,,1,REP,Marguerite (MISSY) Field,121,64,53,4
+Cass,Miami - Lewis Cass,Miami Township Board Member,,1,REP,Barry Jones,115,60,50,5
+Cass,Miami - Lewis Cass,Miami Township Board Member,,1,DEM,James Kohler,68,41,24,3
+Cass,Miami - Lewis Cass,Lewis Cass School Board District 2 At Large,,1,REP,Mark W Chambers,155,96,54,5
+Cass,Miami - Lewis Cass,Lewis Cass School Board District 2 At Large,,1,REP,Lucas R. Shideler,37,19,16,2
+Cass,Miami - Lewis Cass,Lewis Cass School Board District 2,,1,REP,Maggie Hintz,115,73,39,3
+Cass,Miami - Lewis Cass,Lewis Cass School Board District 2,,1,,Kristi Hull,47,27,18,2
+Cass,Miami - Lewis Cass,Lewis Cass School Board District 2,,1,,Ryne D. Stover,45,23,20,2
+Cass,Miami - Lewis Cass,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,151,86,59,6
+Cass,Miami - Lewis Cass,Court Of Appeals Judicial Retention - Fourth District,,1,,No,50,33,16,1
+Cass,Miami - Lewis Cass,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,148,84,59,5
+Cass,Miami - Lewis Cass,Court Of Appeals Judicial Retention - Fifth District,,1,,No,53,35,16,2
+Cass,Miami - Lewis Cass,Court Of Appeals Judicial Retention - Second District,,1,,Yes,145,81,60,4
+Cass,Miami - Lewis Cass,Court Of Appeals Judicial Retention - Second District,,1,,No,56,34,19,3
+Cass,Miami - Lewis Cass,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,151,83,63,5
+Cass,Miami - Lewis Cass,Retention Of Judge Of The Indiana Tax Court,,1,,No,50,33,15,2
+Cass,Miami - Logan,Public Question #1,,1,,Yes,149,98,42,9
+Cass,Miami - Logan,Public Question #1,,1,,No,55,31,22,2
+Cass,Miami - Logan,Public Question #2,,1,,Yes,154,97,49,8
+Cass,Miami - Logan,Public Question #2,,1,,No,49,32,15,2
+Cass,Miami - Logan,Straight Party,,1,REP,Republican Party,84,52,29,3
+Cass,Miami - Logan,Straight Party,,1,DEM,Democratic Party,27,21,4,2
+Cass,Miami - Logan,Straight Party,,1,LBT,Libertarian Party,1,0,1,0
+Cass,Miami - Logan,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Miami - Logan,Secretary of State,,1,REP,Max Engling,125,72,49,4
+Cass,Miami - Logan,Secretary of State,,1,DEM,Beau Bayh,78,56,14,8
+Cass,Miami - Logan,Secretary of State,,1,LBT,Lauri A. Shillings,4,2,2,0
+Cass,Miami - Logan,Secretary of State,,1,LIN,Greg Ballard,10,9,1,0
+Cass,Miami - Logan,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Miami - Logan,Auditor of State,,1,REP,Elise Nieshalla,147,88,54,5
+Cass,Miami - Logan,Auditor of State,,1,DEM,Jessica Bailey,61,45,10,6
+Cass,Miami - Logan,Auditor of State,,1,LBT,John Schick,7,4,2,1
+Cass,Miami - Logan,Treasurer of State,,1,REP,Daniel Elliott,159,96,58,5
+Cass,Miami - Logan,Treasurer of State,,1,DEM,Coumba Kebe,56,40,9,7
+Cass,Miami - Logan,U.S. House,2,1,REP,Rudy Yakym,150,92,53,5
+Cass,Miami - Logan,U.S. House,2,1,DEM,Jamee Decio,61,44,10,7
+Cass,Miami - Logan,U.S. House,2,1,LBT,William Eric Henry,4,1,3,0
+Cass,Miami - Logan,State House,23,1,REP,Ethan Manning,151,90,56,5
+Cass,Miami - Logan,State House,23,1,DEM,Austin D. Meives,66,48,11,7
+Cass,Miami - Logan,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,180,111,61,8
+Cass,Miami - Logan,County Recorder,,1,REP,Beth Liming,179,114,57,8
+Cass,Miami - Logan,County Sheriff,,1,REP,Ryan Preston,137,83,52,2
+Cass,Miami - Logan,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",85,58,17,10
+Cass,Miami - Logan,County Assessor,,1,REP,Craig Handy,170,104,58,8
+Cass,Miami - Logan,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,174,107,59,8
+Cass,Miami - Logan,Cass County Council Member District 4,,1,REP,Derek Pullen,175,107,60,8
+Cass,Miami - Logan,Miami Township Trustee,,1,REP,Jackson Wiseley,172,108,56,8
+Cass,Miami - Logan,Miami Township Board Member,,1,REP,Timothy (TIM) Buffum,137,91,43,3
+Cass,Miami - Logan,Miami Township Board Member,,1,REP,Marguerite (MISSY) Field,110,66,41,3
+Cass,Miami - Logan,Miami Township Board Member,,1,REP,Barry Jones,119,72,42,5
+Cass,Miami - Logan,Miami Township Board Member,,1,DEM,James Kohler,62,44,12,6
+Cass,Miami - Logan,Logansport School Board District 2,,1,,No Candidate Filed,0,0,0,0
+Cass,Miami - Logan,Logansport School Board District 3,,1,REP,Bill Cuppy,168,111,51,6
+Cass,Miami - Logan,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,128,81,42,5
+Cass,Miami - Logan,Court Of Appeals Judicial Retention - Fourth District,,1,,No,51,36,12,3
+Cass,Miami - Logan,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,123,77,41,5
+Cass,Miami - Logan,Court Of Appeals Judicial Retention - Fifth District,,1,,No,47,34,10,3
+Cass,Miami - Logan,Court Of Appeals Judicial Retention - Second District,,1,,Yes,123,76,42,5
+Cass,Miami - Logan,Court Of Appeals Judicial Retention - Second District,,1,,No,48,35,10,3
+Cass,Miami - Logan,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,125,77,42,6
+Cass,Miami - Logan,Retention Of Judge Of The Indiana Tax Court,,1,,No,45,32,11,2
+Cass,Noble City,Public Question #1,,1,,Yes,45,36,7,2
+Cass,Noble City,Public Question #1,,1,,No,23,13,6,4
+Cass,Noble City,Public Question #2,,1,,Yes,47,35,9,3
+Cass,Noble City,Public Question #2,,1,,No,21,14,4,3
+Cass,Noble City,Straight Party,,1,REP,Republican Party,18,14,4,0
+Cass,Noble City,Straight Party,,1,DEM,Democratic Party,20,13,6,1
+Cass,Noble City,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Cass,Noble City,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Noble City,Secretary of State,,1,REP,Max Engling,39,26,8,5
+Cass,Noble City,Secretary of State,,1,DEM,Beau Bayh,27,19,7,1
+Cass,Noble City,Secretary of State,,1,LBT,Lauri A. Shillings,1,1,0,0
+Cass,Noble City,Secretary of State,,1,LIN,Greg Ballard,2,2,0,0
+Cass,Noble City,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Noble City,Auditor of State,,1,REP,Elise Nieshalla,43,30,8,5
+Cass,Noble City,Auditor of State,,1,DEM,Jessica Bailey,25,17,7,1
+Cass,Noble City,Auditor of State,,1,LBT,John Schick,2,2,0,0
+Cass,Noble City,Treasurer of State,,1,REP,Daniel Elliott,45,32,8,5
+Cass,Noble City,Treasurer of State,,1,DEM,Coumba Kebe,25,17,7,1
+Cass,Noble City,U.S. House,4,1,REP,Jim Baird,45,32,8,5
+Cass,Noble City,U.S. House,4,1,DEM,Drew Cox,26,18,7,1
+Cass,Noble City,U.S. House,4,1,,Write-In,0,0,0,0
+Cass,Noble City,State House,23,1,REP,Ethan Manning,44,31,8,5
+Cass,Noble City,State House,23,1,DEM,Austin D. Meives,26,18,7,1
+Cass,Noble City,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,49,34,10,5
+Cass,Noble City,County Recorder,,1,REP,Beth Liming,50,35,10,5
+Cass,Noble City,County Sheriff,,1,REP,Ryan Preston,41,30,8,3
+Cass,Noble City,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",30,20,7,3
+Cass,Noble City,County Assessor,,1,REP,Craig Handy,47,32,10,5
+Cass,Noble City,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,47,32,10,5
+Cass,Noble City,Cass County Council Member District 1,,1,REP,David (DAVE) Redweik,47,33,10,4
+Cass,Noble City,Noble Township Trustee,,1,REP,Diann Sedam,45,31,10,4
+Cass,Noble City,Noble Township Board Member,,1,REP,Lori A. Forrer-Beckman,35,24,7,4
+Cass,Noble City,Noble Township Board Member,,1,REP,Ted Speicher,30,21,5,4
+Cass,Noble City,Noble Township Board Member,,1,REP,Susan (SUKI) Wilson,30,22,4,4
+Cass,Noble City,Logansport School Board District 2,,1,,No Candidate Filed,0,0,0,0
+Cass,Noble City,Logansport School Board District 3,,1,REP,Bill Cuppy,50,35,11,4
+Cass,Noble City,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,48,34,11,3
+Cass,Noble City,Court Of Appeals Judicial Retention - Fourth District,,1,,No,13,9,3,1
+Cass,Noble City,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,47,33,11,3
+Cass,Noble City,Court Of Appeals Judicial Retention - Fifth District,,1,,No,11,8,2,1
+Cass,Noble City,Court Of Appeals Judicial Retention - Second District,,1,,Yes,45,32,10,3
+Cass,Noble City,Court Of Appeals Judicial Retention - Second District,,1,,No,13,9,3,1
+Cass,Noble City,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,48,34,11,3
+Cass,Noble City,Retention Of Judge Of The Indiana Tax Court,,1,,No,11,8,2,1
+Cass,Noble North,Public Question #1,,1,,Yes,0,0,0,0
+Cass,Noble North,Public Question #1,,1,,No,0,0,0,0
+Cass,Noble North,Public Question #2,,1,,Yes,0,0,0,0
+Cass,Noble North,Public Question #2,,1,,No,0,0,0,0
+Cass,Noble North,Straight Party,,1,REP,Republican Party,0,0,0,0
+Cass,Noble North,Straight Party,,1,DEM,Democratic Party,0,0,0,0
+Cass,Noble North,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Cass,Noble North,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Noble North,Secretary of State,,1,REP,Max Engling,0,0,0,0
+Cass,Noble North,Secretary of State,,1,DEM,Beau Bayh,0,0,0,0
+Cass,Noble North,Secretary of State,,1,LBT,Lauri A. Shillings,0,0,0,0
+Cass,Noble North,Secretary of State,,1,LIN,Greg Ballard,0,0,0,0
+Cass,Noble North,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Noble North,Auditor of State,,1,REP,Elise Nieshalla,0,0,0,0
+Cass,Noble North,Auditor of State,,1,DEM,Jessica Bailey,0,0,0,0
+Cass,Noble North,Auditor of State,,1,LBT,John Schick,0,0,0,0
+Cass,Noble North,Treasurer of State,,1,REP,Daniel Elliott,0,0,0,0
+Cass,Noble North,Treasurer of State,,1,DEM,Coumba Kebe,0,0,0,0
+Cass,Noble North,U.S. House,2,1,REP,Rudy Yakym,0,0,0,0
+Cass,Noble North,U.S. House,2,1,DEM,Jamee Decio,0,0,0,0
+Cass,Noble North,U.S. House,2,1,LBT,William Eric Henry,0,0,0,0
+Cass,Noble North,State House,23,1,REP,Ethan Manning,0,0,0,0
+Cass,Noble North,State House,23,1,DEM,Austin D. Meives,0,0,0,0
+Cass,Noble North,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,0,0,0,0
+Cass,Noble North,County Recorder,,1,REP,Beth Liming,0,0,0,0
+Cass,Noble North,County Sheriff,,1,REP,Ryan Preston,0,0,0,0
+Cass,Noble North,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",0,0,0,0
+Cass,Noble North,County Assessor,,1,REP,Craig Handy,0,0,0,0
+Cass,Noble North,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,0,0,0,0
+Cass,Noble North,Cass County Council Member District 1,,1,REP,David (DAVE) Redweik,0,0,0,0
+Cass,Noble North,Noble Township Trustee,,1,REP,Diann Sedam,0,0,0,0
+Cass,Noble North,Noble Township Board Member,,1,REP,Lori A. Forrer-Beckman,0,0,0,0
+Cass,Noble North,Noble Township Board Member,,1,REP,Ted Speicher,0,0,0,0
+Cass,Noble North,Noble Township Board Member,,1,REP,Susan (SUKI) Wilson,0,0,0,0
+Cass,Noble North,Pioneer School Board District 2,,1,REP,Miriam Henry,0,0,0,0
+Cass,Noble North,Pioneer School Board District 2,,1,,Bradley Swartzell,0,0,0,0
+Cass,Noble North,Pioneer School Board District 4,,1,,Bryce Caudle,0,0,0,0
+Cass,Noble North,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,0,0,0,0
+Cass,Noble North,Court Of Appeals Judicial Retention - Fourth District,,1,,No,0,0,0,0
+Cass,Noble North,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,0,0,0,0
+Cass,Noble North,Court Of Appeals Judicial Retention - Fifth District,,1,,No,0,0,0,0
+Cass,Noble North,Court Of Appeals Judicial Retention - Second District,,1,,Yes,0,0,0,0
+Cass,Noble North,Court Of Appeals Judicial Retention - Second District,,1,,No,0,0,0,0
+Cass,Noble North,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,0,0,0,0
+Cass,Noble North,Retention Of Judge Of The Indiana Tax Court,,1,,No,0,0,0,0
+Cass,Noble - Pioneer,Public Question #1,,1,,Yes,253,163,76,14
+Cass,Noble - Pioneer,Public Question #1,,1,,No,98,59,35,4
+Cass,Noble - Pioneer,Public Question #2,,1,,Yes,239,161,67,11
+Cass,Noble - Pioneer,Public Question #2,,1,,No,109,61,41,7
+Cass,Noble - Pioneer,Straight Party,,1,REP,Republican Party,131,83,47,1
+Cass,Noble - Pioneer,Straight Party,,1,DEM,Democratic Party,43,30,12,1
+Cass,Noble - Pioneer,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Cass,Noble - Pioneer,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Noble - Pioneer,Secretary of State,,1,REP,Max Engling,214,129,79,6
+Cass,Noble - Pioneer,Secretary of State,,1,DEM,Beau Bayh,131,92,28,11
+Cass,Noble - Pioneer,Secretary of State,,1,LBT,Lauri A. Shillings,7,3,3,1
+Cass,Noble - Pioneer,Secretary of State,,1,LIN,Greg Ballard,9,6,3,0
+Cass,Noble - Pioneer,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Noble - Pioneer,Auditor of State,,1,REP,Elise Nieshalla,249,161,81,7
+Cass,Noble - Pioneer,Auditor of State,,1,DEM,Jessica Bailey,89,58,22,9
+Cass,Noble - Pioneer,Auditor of State,,1,LBT,John Schick,18,10,6,2
+Cass,Noble - Pioneer,Treasurer of State,,1,REP,Daniel Elliott,273,175,90,8
+Cass,Noble - Pioneer,Treasurer of State,,1,DEM,Coumba Kebe,86,56,21,9
+Cass,Noble - Pioneer,U.S. House,4,1,REP,Jim Baird,266,171,87,8
+Cass,Noble - Pioneer,U.S. House,4,1,DEM,Drew Cox,96,61,25,10
+Cass,Noble - Pioneer,U.S. House,4,1,,Write-In,0,0,0,0
+Cass,Noble - Pioneer,State House,23,1,REP,Ethan Manning,269,169,90,10
+Cass,Noble - Pioneer,State House,23,1,DEM,Austin D. Meives,93,63,22,8
+Cass,Noble - Pioneer,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,290,186,92,12
+Cass,Noble - Pioneer,County Recorder,,1,REP,Beth Liming,303,189,100,14
+Cass,Noble - Pioneer,County Sheriff,,1,REP,Ryan Preston,222,143,72,7
+Cass,Noble - Pioneer,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",143,90,42,11
+Cass,Noble - Pioneer,County Assessor,,1,REP,Craig Handy,295,189,94,12
+Cass,Noble - Pioneer,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,295,185,98,12
+Cass,Noble - Pioneer,Cass County Council Member District 1,,1,REP,David (DAVE) Redweik,289,182,95,12
+Cass,Noble - Pioneer,Noble Township Trustee,,1,REP,Diann Sedam,285,176,96,13
+Cass,Noble - Pioneer,Noble Township Board Member,,1,REP,Lori A. Forrer-Beckman,207,137,62,8
+Cass,Noble - Pioneer,Noble Township Board Member,,1,REP,Ted Speicher,229,150,68,11
+Cass,Noble - Pioneer,Noble Township Board Member,,1,REP,Susan (SUKI) Wilson,170,110,52,8
+Cass,Noble - Pioneer,Pioneer School Board District 2,,1,REP,Miriam Henry,191,122,64,5
+Cass,Noble - Pioneer,Pioneer School Board District 2,,1,,Bradley Swartzell,146,92,42,12
+Cass,Noble - Pioneer,Pioneer School Board District 4,,1,,Bryce Caudle,274,176,84,14
+Cass,Noble - Pioneer,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,198,120,64,14
+Cass,Noble - Pioneer,Court Of Appeals Judicial Retention - Fourth District,,1,,No,97,67,28,2
+Cass,Noble - Pioneer,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,198,121,66,11
+Cass,Noble - Pioneer,Court Of Appeals Judicial Retention - Fifth District,,1,,No,97,67,26,4
+Cass,Noble - Pioneer,Court Of Appeals Judicial Retention - Second District,,1,,Yes,195,118,64,13
+Cass,Noble - Pioneer,Court Of Appeals Judicial Retention - Second District,,1,,No,94,66,26,2
+Cass,Noble - Pioneer,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,199,120,67,12
+Cass,Noble - Pioneer,Retention Of Judge Of The Indiana Tax Court,,1,,No,91,62,26,3
+Cass,Noble - Logan,Public Question #1,,1,,Yes,101,67,30,4
+Cass,Noble - Logan,Public Question #1,,1,,No,56,34,18,4
+Cass,Noble - Logan,Public Question #2,,1,,Yes,102,64,31,7
+Cass,Noble - Logan,Public Question #2,,1,,No,52,34,17,1
+Cass,Noble - Logan,Straight Party,,1,REP,Republican Party,55,37,17,1
+Cass,Noble - Logan,Straight Party,,1,DEM,Democratic Party,36,19,15,2
+Cass,Noble - Logan,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Cass,Noble - Logan,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Noble - Logan,Secretary of State,,1,REP,Max Engling,76,53,21,2
+Cass,Noble - Logan,Secretary of State,,1,DEM,Beau Bayh,82,47,26,9
+Cass,Noble - Logan,Secretary of State,,1,LBT,Lauri A. Shillings,2,1,1,0
+Cass,Noble - Logan,Secretary of State,,1,LIN,Greg Ballard,4,3,1,0
+Cass,Noble - Logan,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Noble - Logan,Auditor of State,,1,REP,Elise Nieshalla,85,62,21,2
+Cass,Noble - Logan,Auditor of State,,1,DEM,Jessica Bailey,71,39,24,8
+Cass,Noble - Logan,Auditor of State,,1,LBT,John Schick,5,2,3,0
+Cass,Noble - Logan,Treasurer of State,,1,REP,Daniel Elliott,102,66,28,8
+Cass,Noble - Logan,Treasurer of State,,1,DEM,Coumba Kebe,61,37,21,3
+Cass,Noble - Logan,U.S. House,4,1,REP,Jim Baird,93,61,26,6
+Cass,Noble - Logan,U.S. House,4,1,DEM,Drew Cox,69,41,23,5
+Cass,Noble - Logan,U.S. House,4,1,,Write-In,0,0,0,0
+Cass,Noble - Logan,State House,23,1,REP,Ethan Manning,96,65,26,5
+Cass,Noble - Logan,State House,23,1,DEM,Austin D. Meives,67,39,22,6
+Cass,Noble - Logan,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,118,77,34,7
+Cass,Noble - Logan,County Recorder,,1,REP,Beth Liming,122,80,34,8
+Cass,Noble - Logan,County Sheriff,,1,REP,Ryan Preston,91,61,27,3
+Cass,Noble - Logan,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",73,44,22,7
+Cass,Noble - Logan,County Assessor,,1,REP,Craig Handy,112,73,33,6
+Cass,Noble - Logan,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,117,76,34,7
+Cass,Noble - Logan,Cass County Council Member District 1,,1,REP,David (DAVE) Redweik,115,75,33,7
+Cass,Noble - Logan,Noble Township Trustee,,1,REP,Diann Sedam,114,72,34,8
+Cass,Noble - Logan,Noble Township Board Member,,1,REP,Lori A. Forrer-Beckman,70,44,20,6
+Cass,Noble - Logan,Noble Township Board Member,,1,REP,Ted Speicher,81,54,22,5
+Cass,Noble - Logan,Noble Township Board Member,,1,REP,Susan (SUKI) Wilson,48,35,11,2
+Cass,Noble - Logan,Logansport School Board District 2,,1,,No Candidate Filed,0,0,0,0
+Cass,Noble - Logan,Logansport School Board District 3,,1,REP,Bill Cuppy,121,75,38,8
+Cass,Noble - Logan,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,91,52,32,7
+Cass,Noble - Logan,Court Of Appeals Judicial Retention - Fourth District,,1,,No,49,34,14,1
+Cass,Noble - Logan,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,95,54,33,8
+Cass,Noble - Logan,Court Of Appeals Judicial Retention - Fifth District,,1,,No,45,32,12,1
+Cass,Noble - Logan,Court Of Appeals Judicial Retention - Second District,,1,,Yes,93,53,33,7
+Cass,Noble - Logan,Court Of Appeals Judicial Retention - Second District,,1,,No,42,29,11,2
+Cass,Noble - Logan,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,94,56,31,7
+Cass,Noble - Logan,Retention Of Judge Of The Indiana Tax Court,,1,,No,45,31,12,2
+Cass,Tipton I,Public Question #1,,1,,Yes,293,161,125,7
+Cass,Tipton I,Public Question #1,,1,,No,109,53,53,3
+Cass,Tipton I,Public Question #2,,1,,Yes,287,151,132,4
+Cass,Tipton I,Public Question #2,,1,,No,108,58,44,6
+Cass,Tipton I,Straight Party,,1,REP,Republican Party,202,99,99,4
+Cass,Tipton I,Straight Party,,1,DEM,Democratic Party,50,33,14,3
+Cass,Tipton I,Straight Party,,1,LBT,Libertarian Party,1,1,0,0
+Cass,Tipton I,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Tipton I,Secretary of State,,1,REP,Max Engling,304,150,149,5
+Cass,Tipton I,Secretary of State,,1,DEM,Beau Bayh,111,70,36,5
+Cass,Tipton I,Secretary of State,,1,LBT,Lauri A. Shillings,6,4,2,0
+Cass,Tipton I,Secretary of State,,1,LIN,Greg Ballard,11,3,7,1
+Cass,Tipton I,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Tipton I,Auditor of State,,1,REP,Elise Nieshalla,328,165,158,5
+Cass,Tipton I,Auditor of State,,1,DEM,Jessica Bailey,89,55,29,5
+Cass,Tipton I,Auditor of State,,1,LBT,John Schick,10,5,5,0
+Cass,Tipton I,Treasurer of State,,1,REP,Daniel Elliott,348,180,162,6
+Cass,Tipton I,Treasurer of State,,1,DEM,Coumba Kebe,78,46,27,5
+Cass,Tipton I,U.S. House,2,1,REP,Rudy Yakym,330,167,157,6
+Cass,Tipton I,U.S. House,2,1,DEM,Jamee Decio,84,53,26,5
+Cass,Tipton I,U.S. House,2,1,LBT,William Eric Henry,14,7,7,0
+Cass,Tipton I,State House,23,1,REP,Ethan Manning,347,175,166,6
+Cass,Tipton I,State House,23,1,DEM,Austin D. Meives,83,52,26,5
+Cass,Tipton I,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,367,189,172,6
+Cass,Tipton I,County Recorder,,1,REP,Beth Liming,373,190,177,6
+Cass,Tipton I,County Sheriff,,1,REP,Ryan Preston,338,173,159,6
+Cass,Tipton I,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",95,54,36,5
+Cass,Tipton I,County Assessor,,1,REP,Craig Handy,363,187,170,6
+Cass,Tipton I,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,365,189,170,6
+Cass,Tipton I,Cass County Council Member District 4,,1,REP,Derek Pullen,368,188,174,6
+Cass,Tipton I,Tipton Township Trustee,,1,REP,Joshua (JOSH) Johnson,367,186,175,6
+Cass,Tipton I,Tipton Township Board Member,,1,REP,Linda Riley,232,129,98,5
+Cass,Tipton I,Tipton Township Board Member,,1,REP,Bradley (BRAD) Turner,243,130,111,2
+Cass,Tipton I,Lewis Cass School Board District 2 At Large,,1,REP,Mark W Chambers,284,151,130,3
+Cass,Tipton I,Lewis Cass School Board District 2 At Large,,1,REP,Lucas R. Shideler,82,39,41,2
+Cass,Tipton I,Lewis Cass School Board District 2,,1,REP,Maggie Hintz,220,118,98,4
+Cass,Tipton I,Lewis Cass School Board District 2,,1,,Kristi Hull,54,28,25,1
+Cass,Tipton I,Lewis Cass School Board District 2,,1,,Ryne D. Stover,98,49,48,1
+Cass,Tipton I,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,256,136,114,6
+Cass,Tipton I,Court Of Appeals Judicial Retention - Fourth District,,1,,No,94,50,41,3
+Cass,Tipton I,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,254,136,113,5
+Cass,Tipton I,Court Of Appeals Judicial Retention - Fifth District,,1,,No,90,47,39,4
+Cass,Tipton I,Court Of Appeals Judicial Retention - Second District,,1,,Yes,253,131,116,6
+Cass,Tipton I,Court Of Appeals Judicial Retention - Second District,,1,,No,86,47,36,3
+Cass,Tipton I,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,258,139,114,5
+Cass,Tipton I,Retention Of Judge Of The Indiana Tax Court,,1,,No,83,41,38,4
+Cass,Tipton II - County,Public Question #1,,1,,Yes,62,32,29,1
+Cass,Tipton II - County,Public Question #1,,1,,No,29,14,15,0
+Cass,Tipton II - County,Public Question #2,,1,,Yes,57,27,29,1
+Cass,Tipton II - County,Public Question #2,,1,,No,34,19,15,0
+Cass,Tipton II - County,Straight Party,,1,REP,Republican Party,36,18,18,0
+Cass,Tipton II - County,Straight Party,,1,DEM,Democratic Party,6,4,2,0
+Cass,Tipton II - County,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Cass,Tipton II - County,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Tipton II - County,Secretary of State,,1,REP,Max Engling,60,28,31,1
+Cass,Tipton II - County,Secretary of State,,1,DEM,Beau Bayh,24,13,11,0
+Cass,Tipton II - County,Secretary of State,,1,LBT,Lauri A. Shillings,2,0,2,0
+Cass,Tipton II - County,Secretary of State,,1,LIN,Greg Ballard,7,6,1,0
+Cass,Tipton II - County,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Tipton II - County,Auditor of State,,1,REP,Elise Nieshalla,66,35,30,1
+Cass,Tipton II - County,Auditor of State,,1,DEM,Jessica Bailey,22,10,12,0
+Cass,Tipton II - County,Auditor of State,,1,LBT,John Schick,2,1,1,0
+Cass,Tipton II - County,Treasurer of State,,1,REP,Daniel Elliott,71,37,33,1
+Cass,Tipton II - County,Treasurer of State,,1,DEM,Coumba Kebe,18,9,9,0
+Cass,Tipton II - County,U.S. House,2,1,REP,Rudy Yakym,65,37,27,1
+Cass,Tipton II - County,U.S. House,2,1,DEM,Jamee Decio,24,9,15,0
+Cass,Tipton II - County,U.S. House,2,1,LBT,William Eric Henry,1,0,1,0
+Cass,Tipton II - County,State House,23,1,REP,Ethan Manning,71,39,31,1
+Cass,Tipton II - County,State House,23,1,DEM,Austin D. Meives,19,8,11,0
+Cass,Tipton II - County,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,79,39,39,1
+Cass,Tipton II - County,County Recorder,,1,REP,Beth Liming,78,39,38,1
+Cass,Tipton II - County,County Sheriff,,1,REP,Ryan Preston,74,38,35,1
+Cass,Tipton II - County,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",22,10,12,0
+Cass,Tipton II - County,County Assessor,,1,REP,Craig Handy,78,39,38,1
+Cass,Tipton II - County,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,76,38,37,1
+Cass,Tipton II - County,Cass County Council Member District 4,,1,REP,Derek Pullen,82,41,40,1
+Cass,Tipton II - County,Tipton Township Trustee,,1,REP,Joshua (JOSH) Johnson,79,37,41,1
+Cass,Tipton II - County,Tipton Township Board Member,,1,REP,Linda Riley,57,29,27,1
+Cass,Tipton II - County,Tipton Township Board Member,,1,REP,Bradley (BRAD) Turner,62,35,27,0
+Cass,Tipton II - County,Lewis Cass School Board District 2 At Large,,1,REP,Mark W Chambers,69,36,32,1
+Cass,Tipton II - County,Lewis Cass School Board District 2 At Large,,1,REP,Lucas R. Shideler,20,8,12,0
+Cass,Tipton II - County,Lewis Cass School Board District 2,,1,REP,Maggie Hintz,30,15,14,1
+Cass,Tipton II - County,Lewis Cass School Board District 2,,1,,Kristi Hull,15,4,11,0
+Cass,Tipton II - County,Lewis Cass School Board District 2,,1,,Ryne D. Stover,41,24,17,0
+Cass,Tipton II - County,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,59,33,25,1
+Cass,Tipton II - County,Court Of Appeals Judicial Retention - Fourth District,,1,,No,19,10,9,0
+Cass,Tipton II - County,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,56,32,23,1
+Cass,Tipton II - County,Court Of Appeals Judicial Retention - Fifth District,,1,,No,20,10,10,0
+Cass,Tipton II - County,Court Of Appeals Judicial Retention - Second District,,1,,Yes,59,33,25,1
+Cass,Tipton II - County,Court Of Appeals Judicial Retention - Second District,,1,,No,19,10,9,0
+Cass,Tipton II - County,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,56,31,24,1
+Cass,Tipton II - County,Retention Of Judge Of The Indiana Tax Court,,1,,No,18,9,9,0
+Cass,Tipton II - Walton,Public Question #1,,1,,Yes,204,100,95,9
+Cass,Tipton II - Walton,Public Question #1,,1,,No,76,36,38,2
+Cass,Tipton II - Walton,Public Question #2,,1,,Yes,195,102,88,5
+Cass,Tipton II - Walton,Public Question #2,,1,,No,82,30,46,6
+Cass,Tipton II - Walton,Straight Party,,1,REP,Republican Party,99,48,48,3
+Cass,Tipton II - Walton,Straight Party,,1,DEM,Democratic Party,47,21,25,1
+Cass,Tipton II - Walton,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Cass,Tipton II - Walton,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Tipton II - Walton,Secretary of State,,1,REP,Max Engling,147,67,71,9
+Cass,Tipton II - Walton,Secretary of State,,1,DEM,Beau Bayh,123,64,56,3
+Cass,Tipton II - Walton,Secretary of State,,1,LBT,Lauri A. Shillings,3,0,3,0
+Cass,Tipton II - Walton,Secretary of State,,1,LIN,Greg Ballard,18,10,8,0
+Cass,Tipton II - Walton,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Tipton II - Walton,Auditor of State,,1,REP,Elise Nieshalla,169,82,78,9
+Cass,Tipton II - Walton,Auditor of State,,1,DEM,Jessica Bailey,104,53,49,2
+Cass,Tipton II - Walton,Auditor of State,,1,LBT,John Schick,16,6,10,0
+Cass,Tipton II - Walton,Treasurer of State,,1,REP,Daniel Elliott,189,92,88,9
+Cass,Tipton II - Walton,Treasurer of State,,1,DEM,Coumba Kebe,100,49,49,2
+Cass,Tipton II - Walton,U.S. House,2,1,REP,Rudy Yakym,165,83,73,9
+Cass,Tipton II - Walton,U.S. House,2,1,DEM,Jamee Decio,114,54,58,2
+Cass,Tipton II - Walton,U.S. House,2,1,LBT,William Eric Henry,8,4,4,0
+Cass,Tipton II - Walton,State House,23,1,REP,Ethan Manning,185,89,86,10
+Cass,Tipton II - Walton,State House,23,1,DEM,Austin D. Meives,104,51,51,2
+Cass,Tipton II - Walton,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,226,107,108,11
+Cass,Tipton II - Walton,County Recorder,,1,REP,Beth Liming,232,111,111,10
+Cass,Tipton II - Walton,County Sheriff,,1,REP,Ryan Preston,186,84,93,9
+Cass,Tipton II - Walton,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",106,56,47,3
+Cass,Tipton II - Walton,County Assessor,,1,REP,Craig Handy,228,109,109,10
+Cass,Tipton II - Walton,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,223,106,107,10
+Cass,Tipton II - Walton,Cass County Council Member District 4,,1,REP,Derek Pullen,230,110,110,10
+Cass,Tipton II - Walton,Tipton Township Trustee,,1,REP,Joshua (JOSH) Johnson,230,110,110,10
+Cass,Tipton II - Walton,Tipton Township Board Member,,1,REP,Linda Riley,168,85,77,6
+Cass,Tipton II - Walton,Tipton Township Board Member,,1,REP,Bradley (BRAD) Turner,172,83,81,8
+Cass,Tipton II - Walton,Walton Town Council Member At Large,,1,REP,Brian Ayers,183,96,77,10
+Cass,Tipton II - Walton,Walton Town Council Member At Large,,1,REP,Denise A. Wiemer,97,45,45,7
+Cass,Tipton II - Walton,Walton Town Council Member At Large,,1,DEM,Alberto Macias,120,57,61,2
+Cass,Tipton II - Walton,Lewis Cass School Board District 2 At Large,,1,REP,Mark W Chambers,199,101,89,9
+Cass,Tipton II - Walton,Lewis Cass School Board District 2 At Large,,1,REP,Lucas R. Shideler,51,23,27,1
+Cass,Tipton II - Walton,Lewis Cass School Board District 2,,1,REP,Maggie Hintz,105,40,58,7
+Cass,Tipton II - Walton,Lewis Cass School Board District 2,,1,,Kristi Hull,60,32,28,0
+Cass,Tipton II - Walton,Lewis Cass School Board District 2,,1,,Ryne D. Stover,94,57,35,2
+Cass,Tipton II - Walton,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,184,87,88,9
+Cass,Tipton II - Walton,Court Of Appeals Judicial Retention - Fourth District,,1,,No,72,37,34,1
+Cass,Tipton II - Walton,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,187,90,88,9
+Cass,Tipton II - Walton,Court Of Appeals Judicial Retention - Fifth District,,1,,No,67,33,33,1
+Cass,Tipton II - Walton,Court Of Appeals Judicial Retention - Second District,,1,,Yes,182,88,85,9
+Cass,Tipton II - Walton,Court Of Appeals Judicial Retention - Second District,,1,,No,68,32,35,1
+Cass,Tipton II - Walton,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,183,90,84,9
+Cass,Tipton II - Walton,Retention Of Judge Of The Indiana Tax Court,,1,,No,67,31,35,1
+Cass,Washington - Logan,Public Question #1,,1,,Yes,66,42,20,4
+Cass,Washington - Logan,Public Question #1,,1,,No,20,13,6,1
+Cass,Washington - Logan,Public Question #2,,1,,Yes,65,42,19,4
+Cass,Washington - Logan,Public Question #2,,1,,No,19,11,7,1
+Cass,Washington - Logan,Straight Party,,1,REP,Republican Party,35,25,9,1
+Cass,Washington - Logan,Straight Party,,1,DEM,Democratic Party,20,14,3,3
+Cass,Washington - Logan,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Cass,Washington - Logan,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Washington - Logan,Secretary of State,,1,REP,Max Engling,46,30,15,1
+Cass,Washington - Logan,Secretary of State,,1,DEM,Beau Bayh,38,24,10,4
+Cass,Washington - Logan,Secretary of State,,1,LBT,Lauri A. Shillings,2,2,0,0
+Cass,Washington - Logan,Secretary of State,,1,LIN,Greg Ballard,0,0,0,0
+Cass,Washington - Logan,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Washington - Logan,Auditor of State,,1,REP,Elise Nieshalla,49,32,16,1
+Cass,Washington - Logan,Auditor of State,,1,DEM,Jessica Bailey,35,23,8,4
+Cass,Washington - Logan,Auditor of State,,1,LBT,John Schick,2,1,1,0
+Cass,Washington - Logan,Treasurer of State,,1,REP,Daniel Elliott,53,35,17,1
+Cass,Washington - Logan,Treasurer of State,,1,DEM,Coumba Kebe,33,21,8,4
+Cass,Washington - Logan,U.S. House,4,1,REP,Jim Baird,51,31,19,1
+Cass,Washington - Logan,U.S. House,4,1,DEM,Drew Cox,34,24,6,4
+Cass,Washington - Logan,U.S. House,4,1,,Write-In,0,0,0,0
+Cass,Washington - Logan,State House,23,1,REP,Ethan Manning,53,33,19,1
+Cass,Washington - Logan,State House,23,1,DEM,Austin D. Meives,33,23,6,4
+Cass,Washington - Logan,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,65,42,22,1
+Cass,Washington - Logan,County Recorder,,1,REP,Beth Liming,69,44,23,2
+Cass,Washington - Logan,County Sheriff,,1,REP,Ryan Preston,51,34,16,1
+Cass,Washington - Logan,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",37,23,10,4
+Cass,Washington - Logan,County Assessor,,1,REP,Craig Handy,65,41,23,1
+Cass,Washington - Logan,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,69,44,24,1
+Cass,Washington - Logan,Cass County Council Member District 4,,1,REP,Derek Pullen,66,41,24,1
+Cass,Washington - Logan,Washington Township Trustee,,1,REP,Scott Albaugh,55,36,18,1
+Cass,Washington - Logan,Washington Township Trustee,,1,DEM,Kristen (KRIS) Myers,33,21,8,4
+Cass,Washington - Logan,Washington Township Board Member,,1,REP,Mark Grandstaff,45,26,19,0
+Cass,Washington - Logan,Washington Township Board Member,,1,REP,Matthew (MATT) Gremelspacher,39,25,13,1
+Cass,Washington - Logan,Washington Township Board Member,,1,REP,Mark Guckien,30,18,12,0
+Cass,Washington - Logan,Washington Township Board Member,,1,DEM,Lisa Minnick,36,24,10,2
+Cass,Washington - Logan,Logansport School Board District 2,,1,,No Candidate Filed,0,0,0,0
+Cass,Washington - Logan,Logansport School Board District 3,,1,REP,Bill Cuppy,62,39,23,0
+Cass,Washington - Logan,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,54,32,20,2
+Cass,Washington - Logan,Court Of Appeals Judicial Retention - Fourth District,,1,,No,19,15,4,0
+Cass,Washington - Logan,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,54,32,20,2
+Cass,Washington - Logan,Court Of Appeals Judicial Retention - Fifth District,,1,,No,17,13,4,0
+Cass,Washington - Logan,Court Of Appeals Judicial Retention - Second District,,1,,Yes,56,34,20,2
+Cass,Washington - Logan,Court Of Appeals Judicial Retention - Second District,,1,,No,17,13,4,0
+Cass,Washington - Logan,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,60,35,23,2
+Cass,Washington - Logan,Retention Of Judge Of The Indiana Tax Court,,1,,No,15,13,2,0
+Cass,Washington - Lewis Cass,Public Question #1,,1,,Yes,254,153,96,5
+Cass,Washington - Lewis Cass,Public Question #1,,1,,No,82,49,28,5
+Cass,Washington - Lewis Cass,Public Question #2,,1,,Yes,237,143,89,5
+Cass,Washington - Lewis Cass,Public Question #2,,1,,No,96,57,35,4
+Cass,Washington - Lewis Cass,Straight Party,,1,REP,Republican Party,126,67,54,5
+Cass,Washington - Lewis Cass,Straight Party,,1,DEM,Democratic Party,55,39,15,1
+Cass,Washington - Lewis Cass,Straight Party,,1,LBT,Libertarian Party,2,2,0,0
+Cass,Washington - Lewis Cass,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Washington - Lewis Cass,Secretary of State,,1,REP,Max Engling,182,97,79,6
+Cass,Washington - Lewis Cass,Secretary of State,,1,DEM,Beau Bayh,140,97,39,4
+Cass,Washington - Lewis Cass,Secretary of State,,1,LBT,Lauri A. Shillings,6,3,3,0
+Cass,Washington - Lewis Cass,Secretary of State,,1,LIN,Greg Ballard,17,9,8,0
+Cass,Washington - Lewis Cass,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Washington - Lewis Cass,Auditor of State,,1,REP,Elise Nieshalla,215,114,96,5
+Cass,Washington - Lewis Cass,Auditor of State,,1,DEM,Jessica Bailey,109,81,23,5
+Cass,Washington - Lewis Cass,Auditor of State,,1,LBT,John Schick,21,12,9,0
+Cass,Washington - Lewis Cass,Treasurer of State,,1,REP,Daniel Elliott,239,131,102,6
+Cass,Washington - Lewis Cass,Treasurer of State,,1,DEM,Coumba Kebe,108,77,27,4
+Cass,Washington - Lewis Cass,U.S. House,4,1,REP,Jim Baird,227,121,101,5
+Cass,Washington - Lewis Cass,U.S. House,4,1,DEM,Drew Cox,118,85,28,5
+Cass,Washington - Lewis Cass,U.S. House,4,1,,Write-In,0,0,0,0
+Cass,Washington - Lewis Cass,State House,23,1,REP,Ethan Manning,237,129,102,6
+Cass,Washington - Lewis Cass,State House,23,1,DEM,Austin D. Meives,103,74,25,4
+Cass,Washington - Lewis Cass,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,264,149,108,7
+Cass,Washington - Lewis Cass,County Recorder,,1,REP,Beth Liming,273,152,114,7
+Cass,Washington - Lewis Cass,County Sheriff,,1,REP,Ryan Preston,232,122,104,6
+Cass,Washington - Lewis Cass,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",118,86,28,4
+Cass,Washington - Lewis Cass,County Assessor,,1,REP,Craig Handy,263,146,110,7
+Cass,Washington - Lewis Cass,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,257,143,107,7
+Cass,Washington - Lewis Cass,Cass County Council Member District 4,,1,REP,Derek Pullen,260,145,108,7
+Cass,Washington - Lewis Cass,Washington Township Trustee,,1,REP,Scott Albaugh,214,113,96,5
+Cass,Washington - Lewis Cass,Washington Township Trustee,,1,DEM,Kristen (KRIS) Myers,132,93,34,5
+Cass,Washington - Lewis Cass,Washington Township Board Member,,1,REP,Mark Grandstaff,213,121,87,5
+Cass,Washington - Lewis Cass,Washington Township Board Member,,1,REP,Matthew (MATT) Gremelspacher,203,118,82,3
+Cass,Washington - Lewis Cass,Washington Township Board Member,,1,REP,Mark Guckien,156,92,61,3
+Cass,Washington - Lewis Cass,Washington Township Board Member,,1,DEM,Lisa Minnick,125,85,36,4
+Cass,Washington - Lewis Cass,Lewis Cass School Board District 2 At Large,,1,REP,Mark W Chambers,236,131,101,4
+Cass,Washington - Lewis Cass,Lewis Cass School Board District 2 At Large,,1,REP,Lucas R. Shideler,57,37,16,4
+Cass,Washington - Lewis Cass,Lewis Cass School Board District 2,,1,REP,Maggie Hintz,132,67,62,3
+Cass,Washington - Lewis Cass,Lewis Cass School Board District 2,,1,,Kristi Hull,65,47,16,2
+Cass,Washington - Lewis Cass,Lewis Cass School Board District 2,,1,,Ryne D. Stover,104,65,36,3
+Cass,Washington - Lewis Cass,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,202,117,79,6
+Cass,Washington - Lewis Cass,Court Of Appeals Judicial Retention - Fourth District,,1,,No,96,63,32,1
+Cass,Washington - Lewis Cass,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,201,117,79,5
+Cass,Washington - Lewis Cass,Court Of Appeals Judicial Retention - Fifth District,,1,,No,94,61,31,2
+Cass,Washington - Lewis Cass,Court Of Appeals Judicial Retention - Second District,,1,,Yes,205,121,78,6
+Cass,Washington - Lewis Cass,Court Of Appeals Judicial Retention - Second District,,1,,No,85,55,29,1
+Cass,Washington - Lewis Cass,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,196,115,76,5
+Cass,Washington - Lewis Cass,Retention Of Judge Of The Indiana Tax Court,,1,,No,91,58,31,2
+Cass,Washington South,Public Question #1,,1,,Yes,11,2,9,0
+Cass,Washington South,Public Question #1,,1,,No,3,2,1,0
+Cass,Washington South,Public Question #2,,1,,Yes,8,2,6,0
+Cass,Washington South,Public Question #2,,1,,No,6,2,4,0
+Cass,Washington South,Straight Party,,1,REP,Republican Party,4,1,3,0
+Cass,Washington South,Straight Party,,1,DEM,Democratic Party,0,0,0,0
+Cass,Washington South,Straight Party,,1,LBT,Libertarian Party,1,0,1,0
+Cass,Washington South,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Washington South,Secretary of State,,1,REP,Max Engling,10,2,8,0
+Cass,Washington South,Secretary of State,,1,DEM,Beau Bayh,4,2,2,0
+Cass,Washington South,Secretary of State,,1,LBT,Lauri A. Shillings,0,0,0,0
+Cass,Washington South,Secretary of State,,1,LIN,Greg Ballard,0,0,0,0
+Cass,Washington South,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Washington South,Auditor of State,,1,REP,Elise Nieshalla,11,2,9,0
+Cass,Washington South,Auditor of State,,1,DEM,Jessica Bailey,2,2,0,0
+Cass,Washington South,Auditor of State,,1,LBT,John Schick,1,0,1,0
+Cass,Washington South,Treasurer of State,,1,REP,Daniel Elliott,12,2,10,0
+Cass,Washington South,Treasurer of State,,1,DEM,Coumba Kebe,2,2,0,0
+Cass,Washington South,U.S. House,2,1,REP,Rudy Yakym,11,2,9,0
+Cass,Washington South,U.S. House,2,1,DEM,Jamee Decio,2,2,0,0
+Cass,Washington South,U.S. House,2,1,LBT,William Eric Henry,0,0,0,0
+Cass,Washington South,State House,23,1,REP,Ethan Manning,9,2,7,0
+Cass,Washington South,State House,23,1,DEM,Austin D. Meives,4,2,2,0
+Cass,Washington South,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,13,4,9,0
+Cass,Washington South,County Recorder,,1,REP,Beth Liming,12,3,9,0
+Cass,Washington South,County Sheriff,,1,REP,Ryan Preston,14,4,10,0
+Cass,Washington South,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",0,0,0,0
+Cass,Washington South,County Assessor,,1,REP,Craig Handy,12,3,9,0
+Cass,Washington South,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,13,4,9,0
+Cass,Washington South,Cass County Council Member District 4,,1,REP,Derek Pullen,13,4,9,0
+Cass,Washington South,Washington Township Trustee,,1,REP,Scott Albaugh,12,2,10,0
+Cass,Washington South,Washington Township Trustee,,1,DEM,Kristen (KRIS) Myers,2,2,0,0
+Cass,Washington South,Washington Township Board Member,,1,REP,Mark Grandstaff,11,2,9,0
+Cass,Washington South,Washington Township Board Member,,1,REP,Matthew (MATT) Gremelspacher,10,2,8,0
+Cass,Washington South,Washington Township Board Member,,1,REP,Mark Guckien,10,2,8,0
+Cass,Washington South,Washington Township Board Member,,1,DEM,Lisa Minnick,3,2,1,0
+Cass,Washington South,Lewis Cass School Board District 2 At Large,,1,REP,Mark W Chambers,10,3,7,0
+Cass,Washington South,Lewis Cass School Board District 2 At Large,,1,REP,Lucas R. Shideler,4,1,3,0
+Cass,Washington South,Lewis Cass School Board District 2,,1,REP,Maggie Hintz,6,2,4,0
+Cass,Washington South,Lewis Cass School Board District 2,,1,,Kristi Hull,0,0,0,0
+Cass,Washington South,Lewis Cass School Board District 2,,1,,Ryne D. Stover,8,2,6,0
+Cass,Washington South,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,10,2,8,0
+Cass,Washington South,Court Of Appeals Judicial Retention - Fourth District,,1,,No,2,0,2,0
+Cass,Washington South,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,9,2,7,0
+Cass,Washington South,Court Of Appeals Judicial Retention - Fifth District,,1,,No,3,0,3,0
+Cass,Washington South,Court Of Appeals Judicial Retention - Second District,,1,,Yes,10,2,8,0
+Cass,Washington South,Court Of Appeals Judicial Retention - Second District,,1,,No,2,0,2,0
+Cass,Washington South,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,10,2,8,0
+Cass,Washington South,Retention Of Judge Of The Indiana Tax Court,,1,,No,2,0,2,0
+Cass,Washington City - Lewis Cass,Public Question #1,,1,,Yes,0,0,0,0
+Cass,Washington City - Lewis Cass,Public Question #1,,1,,No,0,0,0,0
+Cass,Washington City - Lewis Cass,Public Question #2,,1,,Yes,0,0,0,0
+Cass,Washington City - Lewis Cass,Public Question #2,,1,,No,0,0,0,0
+Cass,Washington City - Lewis Cass,Straight Party,,1,REP,Republican Party,0,0,0,0
+Cass,Washington City - Lewis Cass,Straight Party,,1,DEM,Democratic Party,0,0,0,0
+Cass,Washington City - Lewis Cass,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Cass,Washington City - Lewis Cass,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Washington City - Lewis Cass,Secretary of State,,1,REP,Max Engling,0,0,0,0
+Cass,Washington City - Lewis Cass,Secretary of State,,1,DEM,Beau Bayh,0,0,0,0
+Cass,Washington City - Lewis Cass,Secretary of State,,1,LBT,Lauri A. Shillings,0,0,0,0
+Cass,Washington City - Lewis Cass,Secretary of State,,1,LIN,Greg Ballard,0,0,0,0
+Cass,Washington City - Lewis Cass,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Washington City - Lewis Cass,Auditor of State,,1,REP,Elise Nieshalla,0,0,0,0
+Cass,Washington City - Lewis Cass,Auditor of State,,1,DEM,Jessica Bailey,0,0,0,0
+Cass,Washington City - Lewis Cass,Auditor of State,,1,LBT,John Schick,0,0,0,0
+Cass,Washington City - Lewis Cass,Treasurer of State,,1,REP,Daniel Elliott,0,0,0,0
+Cass,Washington City - Lewis Cass,Treasurer of State,,1,DEM,Coumba Kebe,0,0,0,0
+Cass,Washington City - Lewis Cass,U.S. House,4,1,REP,Jim Baird,0,0,0,0
+Cass,Washington City - Lewis Cass,U.S. House,4,1,DEM,Drew Cox,0,0,0,0
+Cass,Washington City - Lewis Cass,U.S. House,4,1,,Write-In,0,0,0,0
+Cass,Washington City - Lewis Cass,State House,23,1,REP,Ethan Manning,0,0,0,0
+Cass,Washington City - Lewis Cass,State House,23,1,DEM,Austin D. Meives,0,0,0,0
+Cass,Washington City - Lewis Cass,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,0,0,0,0
+Cass,Washington City - Lewis Cass,County Recorder,,1,REP,Beth Liming,0,0,0,0
+Cass,Washington City - Lewis Cass,County Sheriff,,1,REP,Ryan Preston,0,0,0,0
+Cass,Washington City - Lewis Cass,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",0,0,0,0
+Cass,Washington City - Lewis Cass,County Assessor,,1,REP,Craig Handy,0,0,0,0
+Cass,Washington City - Lewis Cass,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,0,0,0,0
+Cass,Washington City - Lewis Cass,Cass County Council Member District 4,,1,REP,Derek Pullen,0,0,0,0
+Cass,Washington City - Lewis Cass,Washington Township Trustee,,1,REP,Scott Albaugh,0,0,0,0
+Cass,Washington City - Lewis Cass,Washington Township Trustee,,1,DEM,Kristen (KRIS) Myers,0,0,0,0
+Cass,Washington City - Lewis Cass,Washington Township Board Member,,1,REP,Mark Grandstaff,0,0,0,0
+Cass,Washington City - Lewis Cass,Washington Township Board Member,,1,REP,Matthew (MATT) Gremelspacher,0,0,0,0
+Cass,Washington City - Lewis Cass,Washington Township Board Member,,1,REP,Mark Guckien,0,0,0,0
+Cass,Washington City - Lewis Cass,Washington Township Board Member,,1,DEM,Lisa Minnick,0,0,0,0
+Cass,Washington City - Lewis Cass,Lewis Cass School Board District 2 At Large,,1,REP,Mark W Chambers,0,0,0,0
+Cass,Washington City - Lewis Cass,Lewis Cass School Board District 2 At Large,,1,REP,Lucas R. Shideler,0,0,0,0
+Cass,Washington City - Lewis Cass,Lewis Cass School Board District 2,,1,REP,Maggie Hintz,0,0,0,0
+Cass,Washington City - Lewis Cass,Lewis Cass School Board District 2,,1,,Kristi Hull,0,0,0,0
+Cass,Washington City - Lewis Cass,Lewis Cass School Board District 2,,1,,Ryne D. Stover,0,0,0,0
+Cass,Washington City - Lewis Cass,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,0,0,0,0
+Cass,Washington City - Lewis Cass,Court Of Appeals Judicial Retention - Fourth District,,1,,No,0,0,0,0
+Cass,Washington City - Lewis Cass,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,0,0,0,0
+Cass,Washington City - Lewis Cass,Court Of Appeals Judicial Retention - Fifth District,,1,,No,0,0,0,0
+Cass,Washington City - Lewis Cass,Court Of Appeals Judicial Retention - Second District,,1,,Yes,0,0,0,0
+Cass,Washington City - Lewis Cass,Court Of Appeals Judicial Retention - Second District,,1,,No,0,0,0,0
+Cass,Washington City - Lewis Cass,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,0,0,0,0
+Cass,Washington City - Lewis Cass,Retention Of Judge Of The Indiana Tax Court,,1,,No,0,0,0,0
+Cass,Washington City - Logan,Public Question #1,,1,,Yes,0,0,0,0
+Cass,Washington City - Logan,Public Question #1,,1,,No,0,0,0,0
+Cass,Washington City - Logan,Public Question #2,,1,,Yes,0,0,0,0
+Cass,Washington City - Logan,Public Question #2,,1,,No,0,0,0,0
+Cass,Washington City - Logan,Straight Party,,1,REP,Republican Party,0,0,0,0
+Cass,Washington City - Logan,Straight Party,,1,DEM,Democratic Party,0,0,0,0
+Cass,Washington City - Logan,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Cass,Washington City - Logan,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Washington City - Logan,Secretary of State,,1,REP,Max Engling,0,0,0,0
+Cass,Washington City - Logan,Secretary of State,,1,DEM,Beau Bayh,0,0,0,0
+Cass,Washington City - Logan,Secretary of State,,1,LBT,Lauri A. Shillings,0,0,0,0
+Cass,Washington City - Logan,Secretary of State,,1,LIN,Greg Ballard,0,0,0,0
+Cass,Washington City - Logan,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Washington City - Logan,Auditor of State,,1,REP,Elise Nieshalla,0,0,0,0
+Cass,Washington City - Logan,Auditor of State,,1,DEM,Jessica Bailey,0,0,0,0
+Cass,Washington City - Logan,Auditor of State,,1,LBT,John Schick,0,0,0,0
+Cass,Washington City - Logan,Treasurer of State,,1,REP,Daniel Elliott,0,0,0,0
+Cass,Washington City - Logan,Treasurer of State,,1,DEM,Coumba Kebe,0,0,0,0
+Cass,Washington City - Logan,U.S. House,4,1,REP,Jim Baird,0,0,0,0
+Cass,Washington City - Logan,U.S. House,4,1,DEM,Drew Cox,0,0,0,0
+Cass,Washington City - Logan,U.S. House,4,1,,Write-In,0,0,0,0
+Cass,Washington City - Logan,State House,23,1,REP,Ethan Manning,0,0,0,0
+Cass,Washington City - Logan,State House,23,1,DEM,Austin D. Meives,0,0,0,0
+Cass,Washington City - Logan,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,0,0,0,0
+Cass,Washington City - Logan,County Recorder,,1,REP,Beth Liming,0,0,0,0
+Cass,Washington City - Logan,County Sheriff,,1,REP,Ryan Preston,0,0,0,0
+Cass,Washington City - Logan,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",0,0,0,0
+Cass,Washington City - Logan,County Assessor,,1,REP,Craig Handy,0,0,0,0
+Cass,Washington City - Logan,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,0,0,0,0
+Cass,Washington City - Logan,Cass County Council Member District 4,,1,REP,Derek Pullen,0,0,0,0
+Cass,Washington City - Logan,Washington Township Trustee,,1,REP,Scott Albaugh,0,0,0,0
+Cass,Washington City - Logan,Washington Township Trustee,,1,DEM,Kristen (KRIS) Myers,0,0,0,0
+Cass,Washington City - Logan,Washington Township Board Member,,1,REP,Mark Grandstaff,0,0,0,0
+Cass,Washington City - Logan,Washington Township Board Member,,1,REP,Matthew (MATT) Gremelspacher,0,0,0,0
+Cass,Washington City - Logan,Washington Township Board Member,,1,REP,Mark Guckien,0,0,0,0
+Cass,Washington City - Logan,Washington Township Board Member,,1,DEM,Lisa Minnick,0,0,0,0
+Cass,Washington City - Logan,Logansport School Board District 2,,1,,No Candidate Filed,0,0,0,0
+Cass,Washington City - Logan,Logansport School Board District 3,,1,REP,Bill Cuppy,0,0,0,0
+Cass,Washington City - Logan,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,0,0,0,0
+Cass,Washington City - Logan,Court Of Appeals Judicial Retention - Fourth District,,1,,No,0,0,0,0
+Cass,Washington City - Logan,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,0,0,0,0
+Cass,Washington City - Logan,Court Of Appeals Judicial Retention - Fifth District,,1,,No,0,0,0,0
+Cass,Washington City - Logan,Court Of Appeals Judicial Retention - Second District,,1,,Yes,0,0,0,0
+Cass,Washington City - Logan,Court Of Appeals Judicial Retention - Second District,,1,,No,0,0,0,0
+Cass,Washington City - Logan,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,0,0,0,0
+Cass,Washington City - Logan,Retention Of Judge Of The Indiana Tax Court,,1,,No,0,0,0,0
+Cass,Washington City - 1,Public Question #1,,1,,Yes,1,1,0,0
+Cass,Washington City - 1,Public Question #1,,1,,No,0,0,0,0
+Cass,Washington City - 1,Public Question #2,,1,,Yes,1,1,0,0
+Cass,Washington City - 1,Public Question #2,,1,,No,0,0,0,0
+Cass,Washington City - 1,Straight Party,,1,REP,Republican Party,0,0,0,0
+Cass,Washington City - 1,Straight Party,,1,DEM,Democratic Party,0,0,0,0
+Cass,Washington City - 1,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Cass,Washington City - 1,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Washington City - 1,Secretary of State,,1,REP,Max Engling,1,1,0,0
+Cass,Washington City - 1,Secretary of State,,1,DEM,Beau Bayh,0,0,0,0
+Cass,Washington City - 1,Secretary of State,,1,LBT,Lauri A. Shillings,0,0,0,0
+Cass,Washington City - 1,Secretary of State,,1,LIN,Greg Ballard,0,0,0,0
+Cass,Washington City - 1,Secretary of State,,1,,Write-In,0,0,0,0
+Cass,Washington City - 1,Auditor of State,,1,REP,Elise Nieshalla,1,1,0,0
+Cass,Washington City - 1,Auditor of State,,1,DEM,Jessica Bailey,0,0,0,0
+Cass,Washington City - 1,Auditor of State,,1,LBT,John Schick,0,0,0,0
+Cass,Washington City - 1,Treasurer of State,,1,REP,Daniel Elliott,1,1,0,0
+Cass,Washington City - 1,Treasurer of State,,1,DEM,Coumba Kebe,0,0,0,0
+Cass,Washington City - 1,U.S. House,4,1,REP,Jim Baird,1,1,0,0
+Cass,Washington City - 1,U.S. House,4,1,DEM,Drew Cox,0,0,0,0
+Cass,Washington City - 1,U.S. House,4,1,,Write-In,0,0,0,0
+Cass,Washington City - 1,State House,23,1,REP,Ethan Manning,1,1,0,0
+Cass,Washington City - 1,State House,23,1,DEM,Austin D. Meives,0,0,0,0
+Cass,Washington City - 1,Prosecuting Attorney 29th Judicial Court,,1,REP,Noah Schafer,1,1,0,0
+Cass,Washington City - 1,County Recorder,,1,REP,Beth Liming,1,1,0,0
+Cass,Washington City - 1,County Sheriff,,1,REP,Ryan Preston,0,0,0,0
+Cass,Washington City - 1,County Sheriff,,1,DEM,"August (AJ) Rozzi, Jr",1,1,0,0
+Cass,Washington City - 1,County Assessor,,1,REP,Craig Handy,1,1,0,0
+Cass,Washington City - 1,County Commissioner District 3,,1,REP,Michael W. (MIKE) Deitrich,1,1,0,0
+Cass,Washington City - 1,Cass County Council Member District 4,,1,REP,Derek Pullen,1,1,0,0
+Cass,Washington City - 1,Washington Township Trustee,,1,REP,Scott Albaugh,0,0,0,0
+Cass,Washington City - 1,Washington Township Trustee,,1,DEM,Kristen (KRIS) Myers,1,1,0,0
+Cass,Washington City - 1,Washington Township Board Member,,1,REP,Mark Grandstaff,1,1,0,0
+Cass,Washington City - 1,Washington Township Board Member,,1,REP,Matthew (MATT) Gremelspacher,1,1,0,0
+Cass,Washington City - 1,Washington Township Board Member,,1,REP,Mark Guckien,1,1,0,0
+Cass,Washington City - 1,Washington Township Board Member,,1,DEM,Lisa Minnick,0,0,0,0
+Cass,Washington City - 1,Lewis Cass School Board District 2 At Large,,1,REP,Mark W Chambers,1,1,0,0
+Cass,Washington City - 1,Lewis Cass School Board District 2 At Large,,1,REP,Lucas R. Shideler,0,0,0,0
+Cass,Washington City - 1,Lewis Cass School Board District 2,,1,REP,Maggie Hintz,1,1,0,0
+Cass,Washington City - 1,Lewis Cass School Board District 2,,1,,Kristi Hull,0,0,0,0
+Cass,Washington City - 1,Lewis Cass School Board District 2,,1,,Ryne D. Stover,0,0,0,0
+Cass,Washington City - 1,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,0,0,0,0
+Cass,Washington City - 1,Court Of Appeals Judicial Retention - Fourth District,,1,,No,1,1,0,0
+Cass,Washington City - 1,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,0,0,0,0
+Cass,Washington City - 1,Court Of Appeals Judicial Retention - Fifth District,,1,,No,1,1,0,0
+Cass,Washington City - 1,Court Of Appeals Judicial Retention - Second District,,1,,Yes,0,0,0,0
+Cass,Washington City - 1,Court Of Appeals Judicial Retention - Second District,,1,,No,1,1,0,0
+Cass,Washington City - 1,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,0,0,0,0
+Cass,Washington City - 1,Retention Of Judge Of The Indiana Tax Court,,1,,No,1,1,0,0
+Cass,Federal Only,Straight Party,,1,REP,Republican Party,0,0,0,0
+Cass,Federal Only,Straight Party,,1,DEM,Democratic Party,0,0,0,0
+Cass,Federal Only,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Cass,Federal Only,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Cass,Federal Only,U.S. House,4,1,REP,Jim Baird,0,0,0,0
+Cass,Federal Only,U.S. House,4,1,DEM,Drew Cox,0,0,0,0
+Cass,Federal Only,U.S. House,4,1,,Write-In,0,0,0,0

@@ -1,0 +1,157 @@
+county,office,district,seats,party,candidate,votes,early_voting,election_day,absentee
+Grant,Registered Voters,,,,,42958,,,
+Grant,Ballots Cast,,,,,17046,,,
+Grant,Public Question-Right to Bail,,1,,Yes,10207,,6475,3732
+Grant,Public Question-Right to Bail,,1,,No,5565,,3227,2338
+Grant,Public Question-Judge Residence,,1,,Yes,9815,,6167,3648
+Grant,Public Question-Judge Residence,,1,,No,5539,,3305,2234
+Grant,Public Question - Mississinewa,,1,,Yes,1523,,872,651
+Grant,Public Question - Mississinewa,,1,,No,1594,,941,653
+Grant,Public Question - Oak Hill,,1,,Yes,1009,,678,331
+Grant,Public Question - Oak Hill,,1,,No,870,,536,334
+Grant,Secretary of State,,1,REP,Max Engling,9218,,6131,3087
+Grant,Secretary of State,,1,DEM,Beau Bayh,6402,,3351,3051
+Grant,Secretary of State,,1,LBT,Lauri A. Shillings,363,,263,100
+Grant,Secretary of State,,1,LIN,Greg Ballard,652,,463,189
+Grant,Secretary of State,,1,,Write-In,4,,4,0
+Grant,Auditor of State,,1,REP,Elise Nieshalla,10097,,6661,3436
+Grant,Auditor of State,,1,DEM,Jessica Bailey,5722,,2943,2779
+Grant,Auditor of State,,1,LBT,John Schick,561,,428,133
+Grant,Treasurer of State,,1,REP,Daniel Elliott,10721,,7096,3625
+Grant,Treasurer of State,,1,DEM,Coumba Kebe,5633,,2931,2702
+Grant,U.S. House,5,1,REP,Victoria Spartz,10324,,6884,3440
+Grant,U.S. House,5,1,DEM,J.D. Ford,6170,,3223,2947
+Grant,U.S. House,5,1,,Write-In,22,,19,3
+Grant,State Senate,17,1,REP,Chris Parker,10520,,6984,3536
+Grant,State Senate,17,1,DEM,Cynthia M. Wehr,6027,,3175,2852
+Grant,State House,30,1,REP,Paula Davis,410,,301,109
+Grant,State House,30,1,DEM,Jack Chance,161,,91,70
+Grant,State House,31,1,REP,Lori J. Goss-Reaves,10354,,6827,3527
+Grant,State House,31,1,DEM,Katie Robins,5667,,2967,2700
+Grant,Judge of the Superior Court No. 1,,1,REP,Jamie L. Moore,12216,,7977,4239
+Grant,Judge of the Superior Court No. 3,,1,REP,Jason Dean McVicker,12384,,8063,4321
+Grant,Prosecuting Atty 48th Judicial Circuit,,1,REP,Scott J. Hunt,12285,,8012,4273
+Grant,Circuit Court Clerk,,1,REP,Mike Scott,10380,,6900,3480
+Grant,Circuit Court Clerk,,1,DEM,Linda Rademaker,6039,,3165,2874
+Grant,County Auditor,,1,REP,Angela (Angie) Jarvis,12257,,8016,4241
+Grant,County Sheriff,,1,REP,Delmiro (Del) Garcia,12874,,8351,4523
+Grant,County Coroner,,1,REP,Jennifer Ressett,9319,,6069,3250
+Grant,County Coroner,,1,IND,Dean Small,5524,,3285,2239
+Grant,County Assessor,,1,REP,Rhonda Wylie,12333,,8056,4277
+Grant,County Commissioner,3,1,REP,Ed Hartman,11628,,7658,3970
+Grant,County Council,1,1,REP,Payton Michael Scott,2607,,1617,990
+Grant,County Council,2,1,REP,Keith Bennett,1946,,1245,701
+Grant,County Council,2,1,DEM,Conni L. Newby,1510,,766,744
+Grant,County Council,3,1,REP,Mark A Leming,3025,,1956,1069
+Grant,County Council,3,1,DEM,Barbara J. Stodghill,1589,,813,776
+Grant,County Council,4,1,REP,Randy Atkins,3666,,2623,1043
+Grant,Center Township Trustee,,1,REP,Deborah Cain,2243,,1318,925
+Grant,Center Township Trustee,,1,DEM,Jeremy S. (Echo) Ensminger,1832,,974,858
+Grant,Center Township Board Member,,3,REP,John A Holloway,1735,,1021,714
+Grant,Center Township Board Member,,3,REP,David K. Homer,1716,,1004,712
+Grant,Center Township Board Member,,3,REP,Bradley Neil Luzadder,1668,,981,687
+Grant,Center Township Board Member,,3,DEM,Erik Escobar,1306,,667,639
+Grant,Center Township Board Member,,3,DEM,Al Green,1444,,734,710
+Grant,Center Township Board Member,,3,DEM,Joselyn Whitticker,1648,,852,796
+Grant,Fairmount Township Trustee,,1,REP,Rick Savage,957,,751,206
+Grant,Fairmount Township Board Member,,3,REP,Cindy Dunlap,595,,447,148
+Grant,Fairmount Township Board Member,,3,REP,Patryce Loftin,510,,376,134
+Grant,Fairmount Township Board Member,,3,REP,Hunter C. Wolf,699,,543,156
+Grant,Franklin Township Trustee,,1,REP,"Paul D Layman, Jr",832,,549,283
+Grant,Franklin Township Trustee,,1,DEM,Bob Sanchez,576,,318,258
+Grant,Franklin Township Board Member,,3,REP,Judith E. (Judy) Carmichael,715,,465,250
+Grant,Franklin Township Board Member,,3,REP,Pamala Buteau Leming,558,,362,196
+Grant,Franklin Township Board Member,,3,REP,"David L Marshall, II",522,,351,171
+Grant,Franklin Township Board Member,,3,DEM,Susan Kughen-Hutcheson,495,,272,223
+Grant,Green Township Trustee,,1,REP,Larry D Downs,127,,88,39
+Grant,Green Township Board Member,,3,REP,Joe Greentree,108,,70,38
+Grant,Green Township Board Member,,3,REP,Kim Kohlmorgen,102,,66,36
+Grant,Green Township Board Member,,3,REP,Steve Sheedy,89,,58,31
+Grant,Jefferson Township Trustee,,1,REP,Bruce J. Howard,1099,,886,213
+Grant,Jefferson Township Board Member,,3,REP,Marva K. Martz,761,,597,164
+Grant,Jefferson Township Board Member,,3,REP,Thomas E. Richards,753,,603,150
+Grant,Jefferson Township Board Member,,3,REP,Daniel White,719,,567,152
+Grant,Jefferson Township Board Member,,3,DEM,Vanessa Stephens,363,,241,122
+Grant,Liberty Township Trustee,,1,REP,Gregory B. Thompson,256,,170,86
+Grant,Liberty Township Board Member,,3,REP,Michael Keller,202,,130,72
+Grant,Liberty Township Board Member,,3,DEM,Susan R. Althouse,64,,36,28
+Grant,Mill Township Trustee,,1,REP,Dennis W Banks,2509,,1531,978
+Grant,Mill Township Board Member,,3,REP,Charles (Charlie) Armes,1602,,968,634
+Grant,Mill Township Board Member,,3,REP,Kirk W. McCollum,1649,,944,705
+Grant,Mill Township Board Member,,3,REP,Daniel Patton,1280,,743,537
+Grant,Monroe Township Trustee,,1,REP,Jeff Bernaix,475,,311,164
+Grant,Monroe Township Board Member,,3,REP,Valisha Cragun,292,,185,107
+Grant,Monroe Township Board Member,,3,REP,Jeffrey Duckwall,283,,174,109
+Grant,Monroe Township Board Member,,3,REP,Ashley M. Leming,258,,165,93
+Grant,Pleasant Township Trustee,,1,REP,Ted A. Tobias,1701,,1013,688
+Grant,Pleasant Township Board Member,,3,REP,Nancy Abraham,1247,,727,520
+Grant,Pleasant Township Board Member,,3,REP,Courtney Henderson,1243,,729,514
+Grant,Pleasant Township Board Member,,3,REP,Joseph P. Smith,1077,,636,441
+Grant,Pleasant Township Board Member,,3,DEM,Luke J. Haglund,617,,286,331
+Grant,Pleasant Township Board Member,,3,DEM,Terry Stodghill,689,,328,361
+Grant,Richland Township Trustee,,1,REP,James M Hawkins,239,,160,79
+Grant,Richland Township Board Member,,3,REP,Jennifer King,211,,140,71
+Grant,Richland Township Board Member,,3,REP,Don Sweet,177,,111,66
+Grant,Sims Township Trustee,,1,REP,Justin Larch,465,,337,128
+Grant,Sims Township Board Member,,3,REP,Gene Calloway,283,,189,94
+Grant,Sims Township Board Member,,3,REP,Bart Fox,307,,203,104
+Grant,Sims Township Board Member,,3,DEM,Andrea Rademaker,218,,130,88
+Grant,Van Buren Township Trustee,,1,REP,Susan Hinderliter,408,,327,81
+Grant,Van Buren Township Board Member,,3,REP,Douglas D Martz,277,,213,64
+Grant,Van Buren Township Board Member,,3,REP,Tammie McCoy,219,,172,47
+Grant,Van Buren Township Board Member,,3,REP,Tara L. Street,246,,195,51
+Grant,Washington Township Trustee,,1,REP,Tresa Baker,736,,449,287
+Grant,Washington Township Board Member,,3,REP,Peyton J Bennett,445,,257,188
+Grant,Washington Township Board Member,,3,REP,David Allen Pickett,441,,257,184
+Grant,Washington Township Board Member,,3,REP,Brad Woodring,417,,237,180
+Grant,Washington Township Board Member,,3,DEM,Stephanie Smith,278,,141,137
+Grant,Converse Town Clerk-Treasurer,,1,REP,Kathy Juillerat,55,,39,16
+Grant,Converse Town Council At Large,,5,REP,Bryce Blackmon,33,,25,8
+Grant,Converse Town Council At Large,,5,REP,Sandy D. Burke,39,,28,11
+Grant,Converse Town Council At Large,,5,REP,Tyler Hagan,32,,24,8
+Grant,Converse Town Council At Large,,5,REP,Victor Short,32,,23,9
+Grant,Converse Town Council At Large,,5,REP,Christopher Ybarra,34,,28,6
+Grant,Fairmount Town Council Member At Large,,2,REP,Angie Armstrong,342,,274,68
+Grant,Fairmount Town Council Member At Large,,2,REP,Alexander Michael Donovan,371,,291,80
+Grant,Fairmount Town Council Member At Large,,2,DEM,Jerry McKinley,359,,255,104
+Grant,Matthews Town Council Member At Large,,2,REP,Cinda R Careins,70,,52,18
+Grant,Matthews Town Council Member At Large,,2,REP,Jeremiah Freehan,51,,36,15
+Grant,Upland Town Council Member At Large,,1,REP,Alex Reno,608,,513,95
+Grant,Upland Town Council Member District 3,,1,REP,Noah D Stevens,598,,506,92
+Grant,Eastbrook Community SB District 1,,1,REP,Daniel W. Mayer,1142,,801,341
+Grant,Eastbrook Community SB District 1,,1,,Eric Richards,1231,,932,299
+Grant,Eastbrook Community SB District 2,,1,,John Neargardner,1291,,958,333
+Grant,Eastbrook Community SB District 2,,1,,Emilee Stotts,880,,641,239
+Grant,Eastbrook Community SB District 3,,1,REP,Eric C Hinderliter,2071,,1540,531
+Grant,Madison-Grant Sb District 2,,1,REP,John Hanes,1184,,891,293
+Grant,Madison-Grant Sb District 3,,1,,Katti Sneed,979,,723,256
+Grant,Madison-Grant Sb District 3,,1,,Dylan C. Vetor,278,,201,77
+Grant,Madison-Grant Sb District 4,,1,REP,Donald Bruce Stanley,1166,,885,281
+Grant,Madison-Grant Sb District 7,,1,,Erik Davidson,1032,,778,254
+Grant,Marion Community SB District 2 At Large,,1,REP,Kent Darin Santee,3562,,2132,1430
+Grant,Marion Community SB District 2 At Large,,1,,Mario Speed,2097,,1149,948
+Grant,Marion Community SB District 1,,3,,Alan M Beck,3377,,1849,1528
+Grant,Marion Community SB District 1,,3,,Christopher E Dodson,2569,,1391,1178
+Grant,Marion Community SB District 1,,3,,Richard (Dick) Hart,2680,,1585,1095
+Grant,Marion Community SB District 1,,3,,Todd Nicholson,3215,,1832,1383
+Grant,Mississinewa Community SB Dist 4 At Lg,,2,AMS,Zach Aument,607,,391,216
+Grant,Mississinewa Community SB Dist 4 At Lg,,2,,Denny Smith,1616,,912,704
+Grant,Mississinewa Community SB Dist 4 At Lg,,2,,Lani Stearns,1520,,859,661
+Grant,Mississinewa Community SB District 2,,1,,Conrad Herrera,2074,,1240,834
+Grant,Mississinewa Community SB District 3,,1,,Robert Couse,2092,,1249,843
+Grant,Oak Hill SB District 6 At Lg,,2,,Scott Deaton,1207,,783,424
+Grant,Oak Hill SB District 6 At Lg,,2,,Scott Dubois,1033,,679,354
+Grant,Oak Hill SB District 1,,1,,Andrew Scott Horner,1380,,903,477
+Grant,Oak Hill SB District 4,,1,,Justin David Alberts,1322,,867,455
+Grant,Court of Appeals Dist 4-DeBoer,,1,,Yes,9446,,5999,3447
+Grant,Court of Appeals Dist 4-DeBoer,,1,,No,3245,,1956,1289
+Grant,Court of Appeals Dist 5-Felix,,1,,Yes,9167,,5841,3326
+Grant,Court of Appeals Dist 5-Felix,,1,,No,3327,,1991,1336
+Grant,Court of Appeals Dist 2-Kenworthy,,1,,Yes,10852,,6767,4085
+Grant,Court of Appeals Dist 2-Kenworthy,,1,,No,2594,,1601,993
+Grant,Indiana Tax Court-McAdam,,1,,Yes,9529,,6037,3492
+Grant,Indiana Tax Court-McAdam,,1,,No,3083,,1863,1220
+Grant,Straight Party,,,REP,Republican Party,5215,,,
+Grant,Straight Party,,,DEM,Democratic Party,1264,,,
+Grant,Straight Party,,,LBT,Libertarian Party,3,,,
+Grant,Straight Party,,,LIN,Lincoln Party,1,,,

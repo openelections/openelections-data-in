@@ -1,0 +1,131 @@
+county,office,district,seats,party,candidate,votes,early_voting,election_day,absentee
+Clark,Registered Voters,,,,,97361,,,
+Clark,Ballots Cast,,,,,39609,,29202,10407
+Clark,Public Question #1,,1,,Yes,16895,,12760,4135
+Clark,Public Question #1,,1,,No,14001,,10154,3847
+Clark,Public Question #2,,1,,Yes,19126,,14202,4924
+Clark,Public Question #2,,1,,No,11661,,8577,3084
+Clark,Straight Party,,1,REP,Republican Party,8226,,6366,1860
+Clark,Straight Party,,1,DEM,Democratic Party,7658,,4949,2709
+Clark,Straight Party,,1,LBT,Libertarian Party,105,,88,7
+Clark,Straight Party,,1,LIN,Lincoln Party,18,,14,4
+Clark,Secretary of State,,1,REP,Max Engling,17409,,13941,3468
+Clark,Secretary of State,,1,DEM,Beau Bayh,19666,,13244,6422
+Clark,Secretary of State,,1,LBT,Lauri A. Shillings,1031,,847,184
+Clark,Secretary of State,,1,LIN,Greg Ballard,517,,415,102
+Clark,Secretary of State,,1,,Write-In,22,,20,2
+Clark,Auditor of State,,1,REP,Elise Nieshalla,17781,,14175,3606
+Clark,Auditor of State,,1,DEM,Jessica Bailey,18979,,12690,6289
+Clark,Auditor of State,,1,LBT,John Schick,1289,,1088,201
+Clark,Treasurer of State,,1,REP,Daniel Elliott,19799,,15810,3989
+Clark,Treasurer of State,,1,DEM,Coumba Kebe,18088,,12010,6078
+Clark,U.S. House,9,1,REP,Erin Houchin,18827,,15009,3818
+Clark,U.S. House,9,1,DEM,Brad A. Meyer,18411,,12204,6207
+Clark,U.S. House,9,1,LBT,Tonya L. Hudson,1073,,894,179
+Clark,U.S. House,9,1,,Write-In,25,,21,4
+Clark,State Senate,45,1,REP,Chris Garten,19056,,15213,3843
+Clark,State Senate,45,1,DEM,Nick Marshall,18615,,12406,6209
+Clark,State Senate,45,1,LBT,Larry Mahaney,896,,755,141
+Clark,State House,66,1,REP,Zach Payne,9490,,7908,1582
+Clark,State House,66,1,DEM,Ryan Price,6428,,4470,1958
+Clark,State House,70,1,REP,Scott L. Fluhr,1691,,1398,293
+Clark,State House,70,1,DEM,Sarah Blessing,967,,683,284
+Clark,State House,70,1,LBT,Brandi Tibben,61,,53,8
+Clark,State House,71,1,REP,"James R. Mcclure, Jr.",7111,,5361,1750
+Clark,State House,71,1,DEM,Wendy Dant Chesser,12368,,8099,4269
+Clark,"Judge Of The Clark Circuit Court, 4th Judicial Circuit, No. 2",,1,REP,Bradley Jacobs,24085,,18808,5277
+Clark,"Judge Of The Clark Circuit Court, 4th Judicial Circuit, No. 3",,1,REP,Lisa Glickfield,17406,,13814,3592
+Clark,"Judge Of The Clark Circuit Court, 4th Judicial Circuit, No. 3",,1,DEM,Andrea Wasson Stemle,19852,,13492,6360
+Clark,"Prosecuting Attorney Of Clark County, 4th Judicial Circuit",,1,REP,Jeremy Mull,24362,,18957,5405
+Clark,Clark County Circuit Court Clerk,,1,REP,Ryan Lynch,23813,,18635,5178
+Clark,Clark County Auditor,,1,REP,R. Monty Snelling,19382,,15444,3938
+Clark,Clark County Auditor,,1,DEM,Antonio Veals,19130,,12912,6218
+Clark,Clark County Recorder,,1,REP,Steve Gill,24025,,18828,5197
+Clark,Clark County Treasurer,,1,REP,Danny Yost,24253,,18974,5279
+Clark,Clark County Sheriff,,1,REP,"Kenny Kavanaugh, Jr.",18031,,14010,4021
+Clark,Clark County Sheriff,,1,DEM,Tim Deeringer,19577,,13616,5961
+Clark,Clark County Sheriff,,1,,Dwight T Ingle,1572,,1277,295
+Clark,Clark County Surveyor,,1,REP,Brian Dixon,24290,,19044,5246
+Clark,Clark County Assessor,,1,REP,Butch Love,24204,,18949,5255
+Clark,"Clark County Commissioner, District 3",,1,REP,Scott Hawkins,18565,,14643,3922
+Clark,"Clark County Commissioner, District 3",,1,,Sandy Basham,13419,,9716,3703
+Clark,"Clark County Council, District 1",,1,DEM,Teah Williams-Hampton,5839,,3881,1958
+Clark,"Clark County Council, District 2",,1,REP,Ron Grooms,3140,,2272,868
+Clark,"Clark County Council, District 2",,1,DEM,Christian Barrera,4008,,2620,1388
+Clark,"Clark County Council, District 2",,1,LBT,Russell P Brooksbank,259,,211,48
+Clark,"Clark County Council, District 3",,1,REP,Brian Lenfert,7402,,6000,1402
+Clark,"Clark County Council, District 4",,1,REP,Nate Combs,6477,,5377,1100
+Clark,"Clark County Council, District 4",,1,DEM,Christina Gilkey,5658,,3977,1681
+Clark,"Bethlehem Township Trustee, Clark County",,1,REP,Mark A Meyer,95,,86,9
+Clark,"Carr Township Trustee, Clark County",,1,REP,Barbara Ann Reynolds,1423,,1135,288
+Clark,"Charlestown Township Trustee, Clark County",,1,REP,Tom Kendrick,3793,,3103,690
+Clark,"Jeffersonville Township Trustee, Clark County",,1,REP,Yousaf Q Quereshi,5060,,3735,1325
+Clark,"Jeffersonville Township Trustee, Clark County",,1,DEM,Dale Popp,11903,,8026,3877
+Clark,"Monroe Township Trustee, Clark County",,1,REP,Bradly D. Jones,1517,,1268,249
+Clark,"Oregon Township Trustee, Clark County",,1,REP,Chad Whitmer,486,,429,57
+Clark,"Owen Township Trustee, Clark County",,1,REP,Brittany Jones-Kinder,274,,249,25
+Clark,"Silver Creek Township Trustee, Clark County",,1,REP,William Billy Ramser,2927,,2292,635
+Clark,"Union Township Trustee, Clark County",,1,REP,Greg Alexander,1100,,913,187
+Clark,"Utica Township Trustee, Clark County",,1,REP,Piper Durbin,2372,,1788,584
+Clark,"Washington Township Trustee, Clark County",,1,REP,Todd Webb,463,,435,28
+Clark,"Wood Township Trustee, Clark County",,1,REP,Irene (Renie) Coffman,554,,480,74
+Clark,"Wood Township Trustee, Clark County",,1,DEM,David Big Dave Peterson,312,,261,51
+Clark,"Bethlehem Township Board Member, Clark County",,3,,Joe Madera,70,,64,6
+Clark,"Bethlehem Township Board Member, Clark County",,3,,Jerry Dickey,45,,44,1
+Clark,"Bethlehem Township Board Member, Clark County",,3,,Eric Schnatter,39,,35,4
+Clark,"Carr Township Board Member, Clark County",,3,,Rebecca Carlton-Mielke,887,,697,190
+Clark,"Carr Township Board Member, Clark County",,3,,Samuel Jones,688,,540,148
+Clark,"Carr Township Board Member, Clark County",,3,,Ronald F Reimer,608,,467,141
+Clark,"Charlestown Township Board Member, Clark County",,3,,Rob Caudill,1997,,1627,370
+Clark,"Charlestown Township Board Member, Clark County",,3,,Harold G Goodlett JR,1762,,1420,342
+Clark,"Charlestown Township Board Member, Clark County",,3,,Dan Roberts,1708,,1376,332
+Clark,"Jeffersonville Township Board Member, Clark County",,3,,Shawn L Grant,4964,,3689,1275
+Clark,"Jeffersonville Township Board Member, Clark County",,3,,Judy Robertson,4174,,3098,1076
+Clark,"Jeffersonville Township Board Member, Clark County",,3,,Brandon C Snyder,3880,,2890,990
+Clark,"Jeffersonville Township Board Member, Clark County",,3,,Shirley J Bell,7511,,4906,2605
+Clark,"Jeffersonville Township Board Member, Clark County",,3,,Scott Gardner,7051,,4568,2483
+Clark,"Jeffersonville Township Board Member, Clark County",,3,,Jeffrey Lovan,6760,,4372,2388
+Clark,"Jeffersonville Township Board Member, Clark County",,3,,Kelley Curran,1993,,1496,497
+Clark,"Monroe Township Board Member, Clark County",,3,,Brian Lovins,1066,,881,185
+Clark,"Monroe Township Board Member, Clark County",,3,,Stella M Valentine,840,,680,160
+Clark,"Monroe Township Board Member, Clark County",,3,,Thomas (Tom) Higdon,839,,653,186
+Clark,"Monroe Township Board Member, Clark County",,3,,Jason Prather,484,,348,136
+Clark,"Oregon Township Board Member, Clark County",,3,,Amelia Rowlett,359,,316,43
+Clark,"Owen Township Board Member, Clark County",,3,,Larry Graebe,146,,136,10
+Clark,"Owen Township Board Member, Clark County",,3,,Ronald Jones,151,,140,11
+Clark,"Owen Township Board Member, Clark County",,3,,Larry Harbin,157,,139,18
+Clark,"Silver Creek Township Board Member, Clark County",,3,,Chris Albertson,1565,,1237,328
+Clark,"Silver Creek Township Board Member, Clark County",,3,,Kenneth J Alexander,1580,,1260,320
+Clark,"Silver Creek Township Board Member, Clark County",,3,,Doug Reiter,1522,,1209,313
+Clark,"Silver Creek Township Board Member, Clark County",,3,,Jane Wells,1851,,1267,584
+Clark,"Union Township Board Member, Clark County",,3,,Jeff Bridges SR,638,,530,108
+Clark,"Union Township Board Member, Clark County",,3,,Matthew Meyer,607,,512,95
+Clark,"Union Township Board Member, Clark County",,3,,Steven C Ricketts,520,,423,97
+Clark,"Union Township Board Member, Clark County",,3,,Jana Hobbs Meyer,559,,410,149
+Clark,"Utica Township Board Member, Clark County",,3,,Nikki Elder,1440,,1082,358
+Clark,"Utica Township Board Member, Clark County",,3,,Jeff Johnson,1184,,910,274
+Clark,"Utica Township Board Member, Clark County",,3,,Joshua R Lynch,1188,,906,282
+Clark,"Utica Township Board Member, Clark County",,3,,Mark Felix,1983,,1331,652
+Clark,"Washington Township Board Member, Clark County",,3,,Roderick Kelly Hostetler,193,,178,15
+Clark,"Washington Township Board Member, Clark County",,3,,Austin Wiggam,371,,346,25
+Clark,"Wood Township Board Member, Clark County",,3,,Barbara Hoffman,396,,338,58
+Clark,"Wood Township Board Member, Clark County",,3,,Jimmy Hoffman,358,,305,53
+Clark,"Wood Township Board Member, Clark County",,3,,Nicholas A Sauber,382,,327,55
+Clark,"Wood Township Board Member, Clark County",,3,,Rebecca Stettenbenz,260,,223,37
+Clark,"Borden-Henryville School Board, At Large",,2,,Andy Guernsey,2652,,2205,447
+Clark,"Borden-Henryville School Board, At Large",,2,,Kevin Puckett,2000,,1574,426
+Clark,Clarksville School Board Dist 3,,1,,Bettye Davis Craig,1245,,971,274
+Clark,Clarksville School Board Dist 4,,1,,April L Hauber,1279,,1000,279
+Clark,Greater Clark School Board Dist 1,,1,,Zachary Silverstein,4004,,3027,977
+Clark,Greater Clark School Board Dist 1,,1,,Margot Davidson,7141,,5117,2024
+Clark,Greater Clark School Board Dist 1,,1,,Brian Jones,6342,,4852,1490
+Clark,Greater Clark School Board Dist 3,,1,,John Buckwalter,13426,,9966,3460
+Clark,Greater Clark School Board Dist 4,,1,,Tamara (Tammy) Yenawine Mustain,13416,,9895,3521
+Clark,"Silver Creek School Board, At Large",,2,,Joseph W (Joe) Basham,2640,,2025,615
+Clark,"Silver Creek School Board, At Large",,2,,Kristy Franklin,1997,,1452,545
+Clark,Court of Appeals Judicial Retention - Fourth District,,1,,Yes,19553,,14514,5039
+Clark,Court of Appeals Judicial Retention - Fourth District,,1,,No,7948,,5904,2044
+Clark,Court of Appeals Judicial Retention - Fifth District,,1,,Yes,18740,,13945,4795
+Clark,Court of Appeals Judicial Retention - Fifth District,,1,,No,8540,,6328,2212
+Clark,Retention of Judge of the Indiana Tax Court,,1,,Yes,18903,,14061,4842
+Clark,Retention of Judge of the Indiana Tax Court,,1,,No,8475,,6277,2198

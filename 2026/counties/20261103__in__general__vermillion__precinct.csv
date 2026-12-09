@@ -1,0 +1,933 @@
+county,precinct,office,district,seats,party,candidate,votes,early_voting,election_day,absentee
+Vermillion,02-EUGENE,Registered Voters,,,,,487,,,
+Vermillion,02-EUGENE,Ballots Cast,,,,,250,,,
+Vermillion,01-HIGHLAND,Registered Voters,,,,,1129,,,
+Vermillion,01-HIGHLAND,Ballots Cast,,,,,512,,,
+Vermillion,04-VERMILLION 01,Registered Voters,,,,,319,,,
+Vermillion,04-VERMILLION 01,Ballots Cast,,,,,165,,,
+Vermillion,05-VERMILLION 02,Registered Voters,,,,,325,,,
+Vermillion,05-VERMILLION 02,Ballots Cast,,,,,2161,,,
+Vermillion,03-CAYUGA,Registered Voters,,,,,725,,,
+Vermillion,03-CAYUGA,Ballots Cast,,,,,320,,,
+Vermillion,06-EAST HELT,Registered Voters,,,,,639,,,
+Vermillion,06-EAST HELT,Ballots Cast,,,,,315,,,
+Vermillion,07-DANA,Ballots Cast,,,,,218,,,
+Vermillion,08-ST BERNICE,Registered Voters,,,,,1,,,
+Vermillion,09-CLINTON TWP 01,Ballots Cast,,,,,236,,,
+Vermillion,10-CLINTON TWP 02,Ballots Cast,,,,,296,,,
+Vermillion,11-CLINTON TWP 03,Ballots Cast,,,,,3321,,,
+Vermillion,12-FAIRVIEW 01,Registered Voters,,,,,462,,,
+Vermillion,12-FAIRVIEW 01,Ballots Cast,,,,,2061,,,
+Vermillion,13-FAIRVIEW 02,Ballots Cast,,,,,319,,,
+Vermillion,15-CLINTON CITY 02,Registered Voters,,,,,650,,,
+Vermillion,15-CLINTON CITY 02,Ballots Cast,,,,,206,,,
+Vermillion,16-CLINTON CITY 03,Registered Voters,,,,,696,,,
+Vermillion,16-CLINTON CITY 03,Ballots Cast,,,,,255,,,
+Vermillion,02-EUGENE,Public Question-Right to Bail,,1,,Yes,158,,135,23
+Vermillion,02-EUGENE,Public Question-Right to Bail,,1,,No,64,,50,14
+Vermillion,02-EUGENE,Public Question-Judge Residence,,1,,Yes,147,,130,17
+Vermillion,02-EUGENE,Public Question-Judge Residence,,1,,No,81,,60,21
+Vermillion,02-EUGENE,Secretary of State,,1,REP,Max Engling,141,,123,18
+Vermillion,02-EUGENE,Secretary of State,,1,DEM,Beau Bayh,82,,63,19
+Vermillion,02-EUGENE,Secretary of State,,1,LBT,Lauri A. Shillings,7,,5,2
+Vermillion,02-EUGENE,Secretary of State,,1,LIN,GREG BALLARD,7,,5,2
+Vermillion,02-EUGENE,Secretary of State,,1,,Write-In,0,,0,0
+Vermillion,02-EUGENE,State Comptroller Auditor Of State,,1,REP,Elise Nieshalla,148,,125,23
+Vermillion,02-EUGENE,State Comptroller Auditor Of State,,1,DEM,Jessica Bailey,61,,46,15
+Vermillion,02-EUGENE,State Comptroller Auditor Of State,,1,LBT,John Schick,13,,10,3
+Vermillion,02-EUGENE,Treasurer of State,,1,REP,Daniel Elliott,175,,150,25
+Vermillion,02-EUGENE,Treasurer of State,,1,DEM,Coumba Kebe,47,,32,45
+Vermillion,02-EUGENE,U.S. House,8,1,REP,MARK MESSMER,159,,139,20
+Vermillion,02-EUGENE,U.S. House,8,1,DEM,MARY ALLEN,67,,47,20
+Vermillion,02-EUGENE,U.S. House,8,1,,Write-In,0,,,
+Vermillion,02-EUGENE,State Senate,23,1,REP,Spencer R. Deery,150,,132,18
+Vermillion,02-EUGENE,State Senate,23,1,DEM,David A Sanders,63,,43,20
+Vermillion,02-EUGENE,State Senate,23,1,IND,Joshua Brant,15,,12,3
+Vermillion,02-EUGENE,State House,42,1,REP,Tim R. Yocum,93,,78,15
+Vermillion,02-EUGENE,State House,42,1,DEM,Brandi Vandivier,139,,113,26
+Vermillion,02-EUGENE,Prosecuting Attorney 47th Circ,,1,REP,Jim Organ,76,,67,9
+Vermillion,02-EUGENE,Prosecuting Attorney 47th Circ,,1,DEM,Bruce D. Aukerman,164,,132,32
+Vermillion,02-EUGENE,County Recorder,,1,REP,Billie Bush,105,,93,12
+Vermillion,02-EUGENE,County Recorder,,1,DEM,Amy L. Griffin,135,,107,28
+Vermillion,02-EUGENE,County Sheriff,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,02-EUGENE,County Sheriff,,1,DEM,Mike Holtkamp,174,,140,34
+Vermillion,02-EUGENE,County Assessor,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,02-EUGENE,County Assessor,,1,DEM,Paige Kilgore,165,,133,32
+Vermillion,02-EUGENE,County Commissioner District 2,,1,REP,William Ray Peebles,96,,86,13
+Vermillion,02-EUGENE,County Commissioner District 2,,1,DEM,Ron Shepard,142,,110,32
+Vermillion,02-EUGENE,County Council District 1,,1,REP,Rick O. Weir,121,,100,21
+Vermillion,02-EUGENE,County Council District 1,,1,DEM,David M. Aukerman,120,,100,20
+Vermillion,02-EUGENE,Eugene Twp Trustee,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,02-EUGENE,Eugene Twp Trustee,,1,DEM,Kim Wickens,181,,146,35
+Vermillion,02-EUGENE,Eugene Twp Board,,3,REP,Daniel J. Ditman,114,,98,16
+Vermillion,02-EUGENE,Eugene Twp Board,,3,REP,Tony Hout,82,,69,13
+Vermillion,02-EUGENE,Eugene Twp Board,,3,DEM,Rhonda Arrasmith,123,,95,28
+Vermillion,02-EUGENE,Eugene Twp Board,,3,DEM,Janda McLain Lee,87,,68,19
+Vermillion,02-EUGENE,Cayuga Town Clerk-Treasurer,,1,REP,Briana (Bree) Noggle,2,,2,0
+Vermillion,02-EUGENE,Cayuga Town Clerk-Treasurer,,1,DEM,Sierra Starkey,0,,0,0
+Vermillion,02-EUGENE,Cayuga Town Cauncil At-Lg,,5,REP,Neat Smith,1,,1,0
+Vermillion,02-EUGENE,Cayuga Town Cauncil At-Lg,,5,REP,Dennis (Scooter) Weaver,2,,2,0
+Vermillion,02-EUGENE,Cayuga Town Cauncil At-Lg,,5,DEM,Sally Craft,2,,2,0
+Vermillion,02-EUGENE,Cayuga Town Cauncil At-Lg,,5,DEM,Byron S. Fultz,2,,2,0
+Vermillion,02-EUGENE,Cayuga Town Cauncil At-Lg,,5,IND,(I) Roberta L. Kilpatrick,0,,0,0
+Vermillion,02-EUGENE,Cayuga Town Cauncil At-Lg,,5,LBT,(l) Joseph Kinneer,2,,2,0
+Vermillion,02-EUGENE,North Vermillion SB At-Lq,,1,,Joan Etta Hathaway,181,,148,33
+Vermillion,02-EUGENE,North Vermillion SB Highland Twp,,1,,No Candidate Filed,0,,0,0
+Vermillion,02-EUGENE,North Vermillion SB Highland Twp,,1,,Brian Lane Hughes,163,,138,25
+Vermillion,02-EUGENE,South Vermillion SB Clinton Twp,,1,,No Candidate Filed,0,,0,0
+Vermillion,02-EUGENE,Court of Appeals District 4-DeBoer,,1,,Yes,122,,99,23
+Vermillion,02-EUGENE,Court of Appeals District 4-DeBoer,,1,,No,54,,44,10
+Vermillion,02-EUGENE,Court of Appeals District 5-Felix,,1,,Yes,124,,102,22
+Vermillion,02-EUGENE,Court of Appeals District 5-Felix,,1,,No,52,,41,41
+Vermillion,02-EUGENE,in diana Tax Court-McAdam,,1,,Yes,125,,103,22
+Vermillion,02-EUGENE,in diana Tax Court-McAdam,,1,,No,51,,40,11
+Vermillion,01-HIGHLAND,Public Question-Right to Bail,,1,,Yes,319,,228,91
+Vermillion,01-HIGHLAND,Public Question-Right to Bail,,1,,No,125,,84,41
+Vermillion,01-HIGHLAND,Public Question-Judge Residence,,1,,Yes,327,,228,99
+Vermillion,01-HIGHLAND,Public Question-Judge Residence,,1,,No,137,,98,39
+Vermillion,01-HIGHLAND,Secretary of State,,1,REP,Max Engling,307,,221,86
+Vermillion,01-HIGHLAND,Secretary of State,,1,DEM,Beau Bayh,147,,87,60
+Vermillion,01-HIGHLAND,Secretary of State,,1,LBT,Lauri A. Shillings,21,,16,5
+Vermillion,01-HIGHLAND,Secretary of State,,1,LIN,GREG BALLARD,13,,9,4
+Vermillion,01-HIGHLAND,Secretary of State,,1,,Write-In,1,,1,0
+Vermillion,01-HIGHLAND,State Comptroller Auditor Of State,,1,REP,Elise Nieshalla,332,,240,92
+Vermillion,01-HIGHLAND,State Comptroller Auditor Of State,,1,DEM,Jessica Bailey,125,,69,56
+Vermillion,01-HIGHLAND,State Comptroller Auditor Of State,,1,LBT,John Schick,25,,21,4
+Vermillion,01-HIGHLAND,Treasurer of State,,1,REP,Daniel Elliott,364,,264,100
+Vermillion,01-HIGHLAND,Treasurer of State,,1,DEM,Coumba Kebe,113,,64,49
+Vermillion,01-HIGHLAND,U.S. House,8,1,REP,MARK MESSMER,340,,249,91
+Vermillion,01-HIGHLAND,U.S. House,8,1,DEM,MARY ALLEN,144,,83,61
+Vermillion,01-HIGHLAND,U.S. House,8,1,,Write-In,1,,1,0
+Vermillion,01-HIGHLAND,State Senate,23,1,REP,Spencer R. Deery,327,,244,83
+Vermillion,01-HIGHLAND,State Senate,23,1,DEM,David A Sanders,126,,67,59
+Vermillion,01-HIGHLAND,State Senate,23,1,IND,Joshua Brant,39,,28,14
+Vermillion,01-HIGHLAND,State House,42,1,REP,Tim R. Yocum,279,,206,73
+Vermillion,01-HIGHLAND,State House,42,1,DEM,Brandi Vandivier,201,,124,77
+Vermillion,01-HIGHLAND,Prosecuting Attorney 47th Circ,,1,REP,Jim Organ,211,,149,62
+Vermillion,01-HIGHLAND,Prosecuting Attorney 47th Circ,,1,DEM,Bruce D. Aukerman,286,,192,94
+Vermillion,01-HIGHLAND,County Recorder,,1,REP,Billie Bush,310,,218,92
+Vermillion,01-HIGHLAND,County Recorder,,1,DEM,Amy L. Griffin,186,,122,64
+Vermillion,01-HIGHLAND,County Sheriff,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,01-HIGHLAND,County Sheriff,,1,DEM,Mike Holtkamp,364,,251,113
+Vermillion,01-HIGHLAND,County Assessor,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,01-HIGHLAND,County Assessor,,1,DEM,Paige Kilgore,348,,237,111
+Vermillion,01-HIGHLAND,County Commissioner District 2,,1,REP,William Ray Peebles,278,,206,72
+Vermillion,01-HIGHLAND,County Commissioner District 2,,1,DEM,Ron Shepard,208,,127,81
+Vermillion,01-HIGHLAND,County Council District 1,,1,REP,Rick O. Weir,279,,206,73
+Vermillion,01-HIGHLAND,County Council District 1,,1,DEM,David M. Aukerman,220,,135,85
+Vermillion,01-HIGHLAND,Hightand Twp Trustee,,1,REP,Misty Sandlin,411,,298,113
+Vermillion,01-HIGHLAND,Hightand Twp Trustee,,1,DEM,No Candidate Filed,0,,0,0
+Vermillion,01-HIGHLAND,Highland Twp Board,,1,REP,David Freeman,269,,193,76
+Vermillion,01-HIGHLAND,Highland Twp Board,,1,REP,Ryan Hicks,364,,262,102
+Vermillion,01-HIGHLAND,Highland Twp Board,,1,REP,Doug Meadows,259,,185,74
+Vermillion,01-HIGHLAND,Highland Twp Board,,1,DEM,No Candidate Filed,0,,0,0
+Vermillion,01-HIGHLAND,Perrysville Town Clerk-Treasurer,,1,,({R) Joan M. Varner,126,,90,36
+Vermillion,01-HIGHLAND,Perrysville Town Clerk-Treasurer,,1,DEM,No Candidate Filed,0,,0,0
+Vermillion,01-HIGHLAND,Perrysville Town Council At-Lq,,3,REP,Tony Jacobs,98,,71,27
+Vermillion,01-HIGHLAND,Perrysville Town Council At-Lq,,3,REP,Jeff Shirley,78,,51,27
+Vermillion,01-HIGHLAND,Perrysville Town Council At-Lq,,3,REP,Anthony (Tony) Smith,98,,71,27
+Vermillion,01-HIGHLAND,Perrysville Town Council At-Lq,,3,DEM,No Candidate Filed,0,,0,0
+Vermillion,01-HIGHLAND,North Vermillion SB At-Lq,,1,,Joan Etta Hathaway,354,,246,108
+Vermillion,01-HIGHLAND,North Vermillion SB Highland Twp,,1,,No Candidate Filed,0,,0,0
+Vermillion,01-HIGHLAND,North Vermillion SB Highland Twp,,1,,Brian Lane Hughes,362,,258,104
+Vermillion,01-HIGHLAND,South Vermillion SB Clinton Twp,,1,,No Candidate Filed,0,,0,0
+Vermillion,01-HIGHLAND,Court of Appeals District 4-DeBoer,,1,,Yes,286,,197,89
+Vermillion,01-HIGHLAND,Court of Appeals District 4-DeBoer,,1,,No,104,,73,31
+Vermillion,01-HIGHLAND,Court of Appeals District 5-Felix,,1,,Yes,283,,197,86
+Vermillion,01-HIGHLAND,Court of Appeals District 5-Felix,,1,,No,102,,70,32
+Vermillion,01-HIGHLAND,in diana Tax Court-McAdam,,1,,Yes,285,,197,88
+Vermillion,01-HIGHLAND,in diana Tax Court-McAdam,,1,,No,101,,70,31
+Vermillion,04-VERMILLION 01,Public Question-Right to Bail,,1,,Yes,95,,52,43
+Vermillion,04-VERMILLION 01,Public Question-Right to Bail,,1,,No,36,,18,18
+Vermillion,04-VERMILLION 01,Public Question-Judge Residence,,1,,Yes,92,,54,38
+Vermillion,04-VERMILLION 01,Public Question-Judge Residence,,1,,No,55,,29,26
+Vermillion,04-VERMILLION 01,Secretary of State,,1,REP,Max Engling,61,,29,32
+Vermillion,04-VERMILLION 01,Secretary of State,,1,DEM,Beau Bayh,84,,47,37
+Vermillion,04-VERMILLION 01,Secretary of State,,1,LBT,Lauri A. Shillings,8,,7,1
+Vermillion,04-VERMILLION 01,Secretary of State,,1,LIN,GREG BALLARD,5,,2,3
+Vermillion,04-VERMILLION 01,Secretary of State,,1,,Write-In,0,,0,0
+Vermillion,04-VERMILLION 01,State Comptroller Auditor Of State,,1,REP,Elise Nieshalla,66,,31,35
+Vermillion,04-VERMILLION 01,State Comptroller Auditor Of State,,1,DEM,Jessica Bailey,73,,40,33
+Vermillion,04-VERMILLION 01,State Comptroller Auditor Of State,,1,LBT,John Schick,9,,7,2
+Vermillion,04-VERMILLION 01,Treasurer of State,,1,REP,Daniel Elliott,85,,42,43
+Vermillion,04-VERMILLION 01,Treasurer of State,,1,DEM,Coumba Kebe,60,,33,30
+Vermillion,04-VERMILLION 01,U.S. House,8,1,REP,MARK MESSMER,65,,32,33
+Vermillion,04-VERMILLION 01,U.S. House,8,1,DEM,MARY ALLEN,86,,49,37
+Vermillion,04-VERMILLION 01,U.S. House,8,1,,Write-In,0,,,
+Vermillion,04-VERMILLION 01,State Senate,23,1,REP,Spencer R. Deery,65,,35,30
+Vermillion,04-VERMILLION 01,State Senate,23,1,DEM,David A Sanders,83,,44,39
+Vermillion,04-VERMILLION 01,State Senate,23,1,IND,Joshua Brant,6,,3,3
+Vermillion,04-VERMILLION 01,State House,42,1,REP,Tim R. Yocum,37,,22,15
+Vermillion,04-VERMILLION 01,State House,42,1,DEM,Brandi Vandivier,123,,67,56
+Vermillion,04-VERMILLION 01,Prosecuting Attorney 47th Circ,,1,REP,Jim Organ,25,,14,11
+Vermillion,04-VERMILLION 01,Prosecuting Attorney 47th Circ,,1,DEM,Bruce D. Aukerman,137,,73,64
+Vermillion,04-VERMILLION 01,County Recorder,,1,REP,Billie Bush,36,,21,15
+Vermillion,04-VERMILLION 01,County Recorder,,1,DEM,Amy L. Griffin,127,,68,59
+Vermillion,04-VERMILLION 01,County Sheriff,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,04-VERMILLION 01,County Sheriff,,1,DEM,Mike Holtkamp,141,,75,66
+Vermillion,04-VERMILLION 01,County Assessor,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,04-VERMILLION 01,County Assessor,,1,DEM,Paige Kilgore,136,,75,61
+Vermillion,04-VERMILLION 01,County Commissioner District 2,,1,REP,William Ray Peebles,39,,24,15
+Vermillion,04-VERMILLION 01,County Commissioner District 2,,1,DEM,Ron Shepard,122,,64,58
+Vermillion,04-VERMILLION 01,County Council District 1,,1,REP,Rick O. Weir,36,,24,2
+Vermillion,04-VERMILLION 01,County Council District 1,,1,DEM,David M. Aukerman,128,,65,63
+Vermillion,04-VERMILLION 01,Vermillion Twp Trustee,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,04-VERMILLION 01,Vermillion Twp Trustee,,1,DEM,Phyllis Orman,139,,78,61
+Vermillion,04-VERMILLION 01,Vermillion Twp Board,,3,REP,No Candidate Filed,0,,0,0
+Vermillion,04-VERMILLION 01,Vermillion Twp Board,,3,DEM,Nick L. Swayze,131,,73,58
+Vermillion,04-VERMILLION 01,Newport Town Clerk-Treasurer,,1,REP,Stephanie A. Simpson,127,,73,54
+Vermillion,04-VERMILLION 01,Newport Town Clerk-Treasurer,,1,DEM,No Candidate Filed,0,,0,0
+Vermillion,04-VERMILLION 01,Newport Town Council At-Lq,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,04-VERMILLION 01,Newport Town Council At-Lq,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,04-VERMILLION 01,Newport Town Council At-Lq,,1,IND,Paul M. Lee,120,,65,55
+Vermillion,04-VERMILLION 01,North Vermillion SB At-Lq,,1,,Joan Etta Hathaway,108,,59,49
+Vermillion,04-VERMILLION 01,North Vermillion SB Highland Twp,,1,,No Candidate Filed,0,,0,0
+Vermillion,04-VERMILLION 01,North Vermillion SB Highland Twp,,1,,Brian Lane Hughes,104,,60,44
+Vermillion,04-VERMILLION 01,South Vermillion SB Clinton Twp,,1,,No Candidate Filed,0,,0,0
+Vermillion,04-VERMILLION 01,Court of Appeals District 4-DeBoer,,1,,Yes,78,,49,29
+Vermillion,04-VERMILLION 01,Court of Appeals District 4-DeBoer,,1,,No,47,,20,27
+Vermillion,04-VERMILLION 01,Court of Appeals District 5-Felix,,1,,Yes,81,,47,34
+Vermillion,04-VERMILLION 01,Court of Appeals District 5-Felix,,1,,No,43,,24,22
+Vermillion,04-VERMILLION 01,in diana Tax Court-McAdam,,1,,Yes,75,,46,29
+Vermillion,04-VERMILLION 01,in diana Tax Court-McAdam,,1,,No,48,,21,27
+Vermillion,05-VERMILLION 02,Public Question-Right to Bail,,1,,Yes,140,,94,46
+Vermillion,05-VERMILLION 02,Public Question-Right to Bail,,1,,No,49,,32,17
+Vermillion,05-VERMILLION 02,Public Question-Judge Residence,,1,,Yes,123,,89,34
+Vermillion,05-VERMILLION 02,Public Question-Judge Residence,,1,,No,76,,44,32
+Vermillion,05-VERMILLION 02,Secretary of State,,1,REP,Max Engling,105,,7,98
+Vermillion,05-VERMILLION 02,Secretary of State,,1,DEM,Beau Bayh,85,,47,38
+Vermillion,05-VERMILLION 02,Secretary of State,,1,LBT,Lauri A. Shillings,7,,5,2
+Vermillion,05-VERMILLION 02,Secretary of State,,1,LIN,GREG BALLARD,4,,4,0
+Vermillion,05-VERMILLION 02,Secretary of State,,1,,Write-In,0,,,
+Vermillion,05-VERMILLION 02,State Comptroller Auditor Of State,,1,REP,Elise Nieshalla,122,,85,37
+Vermillion,05-VERMILLION 02,State Comptroller Auditor Of State,,1,DEM,Jessica Bailey,68,,39,29
+Vermillion,05-VERMILLION 02,State Comptroller Auditor Of State,,1,LBT,John Schick,5,,5,0
+Vermillion,05-VERMILLION 02,Treasurer of State,,1,REP,Daniel Elliott,136,,97,39
+Vermillion,05-VERMILLION 02,Treasurer of State,,1,DEM,Coumba Kebe,55,,30,25
+Vermillion,05-VERMILLION 02,U.S. House,8,1,REP,MARK MESSMER,114,,83,31
+Vermillion,05-VERMILLION 02,U.S. House,8,1,DEM,MARY ALLEN,86,,48,38
+Vermillion,05-VERMILLION 02,U.S. House,8,1,,Write-In,0,,0,0
+Vermillion,05-VERMILLION 02,State Senate,23,1,REP,Spencer R. Deery,101,,73,28
+Vermillion,05-VERMILLION 02,State Senate,23,1,DEM,David A Sanders,85,,48,37
+Vermillion,05-VERMILLION 02,State Senate,23,1,IND,Joshua Brant,17,,15,2
+Vermillion,05-VERMILLION 02,State House,42,1,REP,Tim R. Yocum,67,,48,19
+Vermillion,05-VERMILLION 02,State House,42,1,DEM,Brandi Vandivier,136,,88,50
+Vermillion,05-VERMILLION 02,Prosecuting Attorney 47th Circ,,1,,(R) Jim Organ,48,,35,3
+Vermillion,05-VERMILLION 02,Prosecuting Attorney 47th Circ,,1,DEM,Bruce D. Aukerman,164,,106,58
+Vermillion,05-VERMILLION 02,County Recorder,,1,REP,Billie Bush,76,,54,22
+Vermillion,05-VERMILLION 02,County Recorder,,1,DEM,Amy L. Griffin,138,,89,49
+Vermillion,05-VERMILLION 02,County Sheriff,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,05-VERMILLION 02,County Sheriff,,1,,(D) Mike Holtkamp,153,,101,52
+Vermillion,05-VERMILLION 02,County Assessor,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,05-VERMILLION 02,County Assessor,,1,DEM,Paige Kilgore,145,,92,53
+Vermillion,05-VERMILLION 02,County Commissioner District 2,,1,REP,William Ray Peebles,67,,49,18
+Vermillion,05-VERMILLION 02,County Commissioner District 2,,1,DEM,Ron Shepard,141,,91,50
+Vermillion,05-VERMILLION 02,County Council District 1,,1,REP,Rick O. Weir,85,,63,22
+Vermillion,05-VERMILLION 02,County Council District 1,,1,DEM,David M. Aukerman,125,,7,48
+Vermillion,05-VERMILLION 02,Vermillion Twp Trustee,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,05-VERMILLION 02,Vermillion Twp Trustee,,1,DEM,Phyllis Orman,145,,96,49
+Vermillion,05-VERMILLION 02,Vermillion Twp Board,,3,REP,No Candidate Filed,0,,0,0
+Vermillion,05-VERMILLION 02,Vermillion Twp Board,,3,DEM,Nick L. Swayze,138,,87,51
+Vermillion,05-VERMILLION 02,Vermillion Twp Board,,3,,VOTE FOR14,0,,0,0
+Vermillion,05-VERMILLION 02,North Vermillion SB At-Lq,,1,,Joan Etta Hathaway,132,,89,43
+Vermillion,05-VERMILLION 02,North Vermillion SB Highland Twp,,1,,No Candidate Filed,0,,0,0
+Vermillion,05-VERMILLION 02,North Vermillion SB Highland Twp,,1,,Brian Lane Hughes,126,,86,40
+Vermillion,05-VERMILLION 02,South Vermillion SB Clinton Twp,,1,,No Candidate Filed,0,,0,0
+Vermillion,05-VERMILLION 02,Court of Appeals District 4-DeBoer,,1,,Yes,110,,67,46
+Vermillion,05-VERMILLION 02,Court of Appeals District 4-DeBoer,,1,,No,45,,32,13
+Vermillion,05-VERMILLION 02,Court of Appeals District 5-Felix,,1,,Yes,106,,64,82
+Vermillion,05-VERMILLION 02,Court of Appeals District 5-Felix,,1,,No,45,,31,14
+Vermillion,05-VERMILLION 02,in diana Tax Court-McAdam,,1,,Yes,110,,69,41
+Vermillion,05-VERMILLION 02,in diana Tax Court-McAdam,,1,,No,43,,29,14
+Vermillion,03-CAYUGA,Public Question-Right to Bail,,1,,Yes,212,,161,51
+Vermillion,03-CAYUGA,Public Question-Right to Bail,,1,,No,62,,47,15
+Vermillion,03-CAYUGA,Public Question-Judge Residence,,1,,Yes,206,,189,50
+Vermillion,03-CAYUGA,Public Question-Judge Residence,,1,,No,85,,63,22
+Vermillion,03-CAYUGA,Secretary of State,,1,REP,Max Engling,146,,117,29
+Vermillion,03-CAYUGA,Secretary of State,,1,DEM,Beau Bayh,135,,92,43
+Vermillion,03-CAYUGA,Secretary of State,,1,LBT,Lauri A. Shillings,17,,15,2
+Vermillion,03-CAYUGA,Secretary of State,,1,LIN,GREG BALLARD,7,,5,2
+Vermillion,03-CAYUGA,Secretary of State,,1,,Write-In,0,,0,0
+Vermillion,03-CAYUGA,State Comptroller Auditor Of State,,1,REP,Elise Nieshalla,170,,135,35
+Vermillion,03-CAYUGA,State Comptroller Auditor Of State,,1,DEM,Jessica Bailey,109,,75,34
+Vermillion,03-CAYUGA,State Comptroller Auditor Of State,,1,LBT,John Schick,11,,9,2
+Vermillion,03-CAYUGA,Treasurer of State,,1,REP,Daniel Elliott,188,,153,35
+Vermillion,03-CAYUGA,Treasurer of State,,1,DEM,Coumba Kebe,94,,60,34
+Vermillion,03-CAYUGA,U.S. House,8,1,REP,MARK MESSMER,155,,125,30
+Vermillion,03-CAYUGA,U.S. House,8,1,DEM,MARY ALLEN,138,,95,43
+Vermillion,03-CAYUGA,U.S. House,8,1,,Write-In,0,,0,0
+Vermillion,03-CAYUGA,State Senate,23,1,REP,Spencer R. Deery,156,,127,29
+Vermillion,03-CAYUGA,State Senate,23,1,DEM,David A Sanders,121,,77,44
+Vermillion,03-CAYUGA,State Senate,23,1,IND,Joshua Brant,20,,18,2
+Vermillion,03-CAYUGA,State House,42,1,REP,Tim R. Yocum,99,,80,19
+Vermillion,03-CAYUGA,State House,42,1,DEM,Brandi Vandivier,205,,148,57
+Vermillion,03-CAYUGA,Prosecuting Attorney 47th Circ,,1,REP,Jim Organ,73,,59,14
+Vermillion,03-CAYUGA,Prosecuting Attorney 47th Circ,,1,DEM,Bruce D. Aukerman,240,,177,63
+Vermillion,03-CAYUGA,County Recorder,,1,REP,Billie Bush,129,,104,25
+Vermillion,03-CAYUGA,County Recorder,,1,DEM,Amy L. Griffin,181,,130,51
+Vermillion,03-CAYUGA,County Sheriff,,1,,({R) No Candidate Filed,0,,0,0
+Vermillion,03-CAYUGA,County Sheriff,,1,DEM,Mike Holtkamp,258,,198,60
+Vermillion,03-CAYUGA,County Assessor,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,03-CAYUGA,County Assessor,,1,DEM,Paige Kilgore,250,,190,60
+Vermillion,03-CAYUGA,County Commissioner District 2,,1,REP,William Ray Peebles,104,,87,17
+Vermillion,03-CAYUGA,County Commissioner District 2,,1,DEM,Ron Shepard,199,,140,59
+Vermillion,03-CAYUGA,County Council District 1,,1,REP,Rick O. Weir,127,,107,20
+Vermillion,03-CAYUGA,County Council District 1,,1,DEM,David M. Aukerman,184,,127,60
+Vermillion,03-CAYUGA,Eugene Twp Trustee,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,03-CAYUGA,Eugene Twp Trustee,,1,DEM,Kim Wickens,258,,195,63
+Vermillion,03-CAYUGA,Eugene Twp Board,,3,REP,Daniel J. Ditman,135,,103,32
+Vermillion,03-CAYUGA,Eugene Twp Board,,3,REP,Tony Hout,95,,72,23
+Vermillion,03-CAYUGA,Eugene Twp Board,,3,DEM,Rhonda Arrasmith,194,,141,53
+Vermillion,03-CAYUGA,Eugene Twp Board,,3,DEM,Janda McLain Lee,150,,103,47
+Vermillion,03-CAYUGA,Cayuga Town Clerk-Treasurer,,1,REP,Briana (Bree) Noggle,172,,134,38
+Vermillion,03-CAYUGA,Cayuga Town Clerk-Treasurer,,1,DEM,Sierra Starkey,90,,59,31
+Vermillion,03-CAYUGA,Cayuga Town Cauncil At-Lg,,5,REP,Neal Smith,84,,64,20
+Vermillion,03-CAYUGA,Cayuga Town Cauncil At-Lg,,5,REP,Dennis (Scooter) Weaver’,174,,129,45
+Vermillion,03-CAYUGA,Cayuga Town Cauncil At-Lg,,5,DEM,Sally Craft,186,,139,47
+Vermillion,03-CAYUGA,Cayuga Town Cauncil At-Lg,,5,DEM,Byron S. Fultz,167,,125,42
+Vermillion,03-CAYUGA,Cayuga Town Cauncil At-Lg,,5,IND,(I) Roberta L. Kilpatrick,125,,92,33
+Vermillion,03-CAYUGA,Cayuga Town Cauncil At-Lg,,5,LBT,(l) Joseph Kinneer,172,,130,42
+Vermillion,03-CAYUGA,North Vermillion SB At-Lq,,1,,Joan Etta Hathaway,239,,185,54
+Vermillion,03-CAYUGA,North Vermillion SB Highland Twp,,1,,No Candidate Filed,0,,0,0
+Vermillion,03-CAYUGA,North Vermillion SB Highland Twp,,1,,Brian Lane Hughes,221,,172,49
+Vermillion,03-CAYUGA,County Sheriff,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,03-CAYUGA,Court of Appeals District 4-DeBoer,,1,,Yes,192,,151,41
+Vermillion,03-CAYUGA,Court of Appeals District 4-DeBoer,,1,,No,60,,45,18
+Vermillion,03-CAYUGA,Court of Appeals District 5-Felix,,1,,Yes,181,,141,40
+Vermillion,03-CAYUGA,Court of Appeals District 5-Felix,,1,,No,63,,48,15
+Vermillion,03-CAYUGA,in diana Tax Court-McAdam,,1,,Yes,189,,149,40
+Vermillion,03-CAYUGA,in diana Tax Court-McAdam,,1,,No,64,,46,18
+Vermillion,06-EAST HELT,Public Question-Right to Bail,,1,,Yes,190,,109,81
+Vermillion,06-EAST HELT,Public Question-Right to Bail,,1,,No,87,,52,35
+Vermillion,06-EAST HELT,Public Question-Judge Residence,,1,,Yes,184,,109,75
+Vermillion,06-EAST HELT,Public Question-Judge Residence,,1,,No,106,,61,45
+Vermillion,06-EAST HELT,Secretary of State,,1,REP,Max Engling,151,,97,54
+Vermillion,06-EAST HELT,Secretary of State,,1,DEM,Beau Bayh,140,,70,70
+Vermillion,06-EAST HELT,Secretary of State,,1,LBT,Lauri A. Shillings,6,,3,3
+Vermillion,06-EAST HELT,Secretary of State,,1,LIN,GREG BALLARD,6,,4,2
+Vermillion,06-EAST HELT,Secretary of State,,1,,Write-In,0,,0,0
+Vermillion,06-EAST HELT,State Comptroller Auditor Of State,,1,,Elise Nieshalla,177,,110,67
+Vermillion,06-EAST HELT,State Comptroller Auditor Of State,,1,DEM,Jessica Bailey,99,,50,49
+Vermillion,06-EAST HELT,State Comptroller Auditor Of State,,1,LBT,John Schick,11,,8,3
+Vermillion,06-EAST HELT,Treasurer of State,,1,REP,Daniel Elliott,193,,120,73
+Vermillion,06-EAST HELT,Treasurer of State,,1,DEM,Coumba Kebe,97,,49,48
+Vermillion,06-EAST HELT,U.S. House,8,1,REP,MARK MESSMER,174,,109,65
+Vermillion,06-EAST HELT,U.S. House,8,1,DEM,MARY ALLEN,127,,67,60
+Vermillion,06-EAST HELT,U.S. House,8,1,,Write-In,0,,0,0
+Vermillion,06-EAST HELT,State Senate,23,1,REP,Spencer R. Deery,189,,17,72
+Vermillion,06-EAST HELT,State Senate,23,1,DEM,David A Sanders,104,,51,53
+Vermillion,06-EAST HELT,State Senate,23,1,IND,Joshua Brant,6,,4,2
+Vermillion,06-EAST HELT,State House,42,1,REP,Tim R. Yocum,156,,98,58
+Vermillion,06-EAST HELT,State House,42,1,DEM,Brandi Vandivier,144,,7,67
+Vermillion,06-EAST HELT,Prosecuting Attorney 47th Circ,,1,REP,Jim Organ,127,,72,55
+Vermillion,06-EAST HELT,Prosecuting Attorney 47th Circ,,1,DEM,Bruce D. Aukerman,176,,104,72
+Vermillion,06-EAST HELT,County Recorder,,1,REP,Billie Bush,169,,104,68
+Vermillion,06-EAST HELT,County Recorder,,1,DEM,Amy L. Griffin,127,,69,58
+Vermillion,06-EAST HELT,County Sheriff,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,06-EAST HELT,County Sheriff,,1,DEM,Mike Holtkamp,214,,135,79
+Vermillion,06-EAST HELT,County Assessor,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,06-EAST HELT,County Assessor,,1,DEM,Paige Kilgore,199,,124,75
+Vermillion,06-EAST HELT,County Commissioner District 2,,1,REP,William Ray Peebles,152,,93,59
+Vermillion,06-EAST HELT,County Commissioner District 2,,1,DEM,Ron Shepard,148,,82,66
+Vermillion,06-EAST HELT,County Council District 2,,1,REP,Neil David Costello,234,,144,90
+Vermillion,06-EAST HELT,County Council District 2,,1,DEM,No Candidate Filed,0,,0,0
+Vermillion,06-EAST HELT,Helt Twp Trustee,,1,REP,Kevin L. Wickens,249,,153,96
+Vermillion,06-EAST HELT,Helt Twp Trustee,,1,DEM,No Candidate Filed,0,,0,0
+Vermillion,06-EAST HELT,Helt Twp Board,,3,REP,Erik T. Bohle,139,,82,57
+Vermillion,06-EAST HELT,Helt Twp Board,,3,REP,Brenda A. Harvey,159,,95,64
+Vermillion,06-EAST HELT,Helt Twp Board,,3,DEM,Jason N. Wright,153,,100,53
+Vermillion,06-EAST HELT,South Vermillion SB At-Lg,,1,,Jeffrey L. Sisson,211,,133,78
+Vermillion,06-EAST HELT,South Vermillion SB Clinton City,,1,,Meghan L. Bell,138,,85,53
+Vermillion,06-EAST HELT,South Vermillion SB Clinton City,,1,,Bryan Alan Lemmons,90,,59,31
+Vermillion,06-EAST HELT,South Vermillion SB Clinton Twp,,1,,Brandae Stateler,200,,128,72
+Vermillion,06-EAST HELT,South Vermillion SB Helt Twp,,1,,John Paul Roehm,224,,143,81
+Vermillion,06-EAST HELT,Court of Appeals District 4-DeBoer,,1,,Yes,162,,114,48
+Vermillion,06-EAST HELT,Court of Appeals District 4-DeBoer,,1,,No,86,,42,44
+Vermillion,06-EAST HELT,Court of Appeals District 5-Felix,,1,,Yes,157,,109,8
+Vermillion,06-EAST HELT,Court of Appeals District 5-Felix,,1,,No,89,,46,43
+Vermillion,06-EAST HELT,in diana Tax Court-McAdam,,1,,Yes,156,,108,48
+Vermillion,06-EAST HELT,in diana Tax Court-McAdam,,1,,No,87,,46,41
+Vermillion,07-DANA,Public Question-Right to Bail,,1,,Yes,131,,104,27
+Vermillion,07-DANA,Public Question-Right to Bail,,1,,No,56,,49,7
+Vermillion,07-DANA,Public Question-Judge Residence,,1,,Yes,139,,140,29
+Vermillion,07-DANA,Public Question-Judge Residence,,1,,No,63,,54,9
+Vermillion,07-DANA,Secretary of State,,1,REP,Max Engling,118,,96,22
+Vermillion,07-DANA,Secretary of State,,1,DEM,Beau Bayh,84,,67,17
+Vermillion,07-DANA,Secretary of State,,1,LBT,Lauri A. Shillings,4,,4,0
+Vermillion,07-DANA,Secretary of State,,1,LIN,GREG BALLARD,8,,7,1
+Vermillion,07-DANA,Secretary of State,,1,,Write-In,0,,0,0
+Vermillion,07-DANA,State Comptroller Auditor Of State,,1,REP,Elise Nieshalla,131,,108,25
+Vermillion,07-DANA,State Comptroller Auditor Of State,,1,DEM,Jessica Bailey,71,,57,4
+Vermillion,07-DANA,State Comptroller Auditor Of State,,1,LBT,John Schick,2,,2,0
+Vermillion,07-DANA,Treasurer of State,,1,REP,Daniel Elliott,152,,125,27
+Vermillion,07-DANA,Treasurer of State,,1,DEM,Coumba Kebe,52,,40,12
+Vermillion,07-DANA,U.S. House,8,1,REP,MARK MESSMER,127,,102,25
+Vermillion,07-DANA,U.S. House,8,1,DEM,MARY ALLEN,80,,65,5
+Vermillion,07-DANA,U.S. House,8,1,,Write-In,0,,0,0
+Vermillion,07-DANA,State Senate,23,1,REP,Spencer R. Deery,132,,107,25
+Vermillion,07-DANA,State Senate,23,1,DEM,David A Sanders,61,,48,13
+Vermillion,07-DANA,State Senate,23,1,IND,Joshua Brant,15,,13,2
+Vermillion,07-DANA,State House,42,1,REP,Tim R. Yocum,109,,83,26
+Vermillion,07-DANA,State House,42,1,DEM,Brandi Vandivier,97,,83,14
+Vermillion,07-DANA,Prosecuting Attorney 47th Circ,,1,REP,Jim Organ,102,,82,20
+Vermillion,07-DANA,Prosecuting Attorney 47th Circ,,1,DEM,Bruce D. Aukerman,112,,92,20
+Vermillion,07-DANA,County Recorder,,1,REP,Billie Bush,121,,98,26
+Vermillion,07-DANA,County Recorder,,1,DEM,Amy L. Griffin,89,,72,17
+Vermillion,07-DANA,County Sheriff,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,07-DANA,County Sheriff,,1,DEM,Mike Holtkamp,166,,139,27
+Vermillion,07-DANA,County Assessor,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,07-DANA,County Assessor,,1,DEM,Paige Kilgore,146,,124,22
+Vermillion,07-DANA,County Commissioner District 2,,1,REP,William Ray Peebles,104,,82,22
+Vermillion,07-DANA,County Commissioner District 2,,1,DEM,Ron Shepard,105,,88,17
+Vermillion,07-DANA,County Council District 2,,1,REP,Neil David Costello,166,,134,32
+Vermillion,07-DANA,County Council District 2,,1,DEM,No Candidate Filed,0,,0,0
+Vermillion,07-DANA,Helt Twp Trustee,,1,REP,Kevin L. Wickens,179,,144,35
+Vermillion,07-DANA,Helt Twp Trustee,,1,DEM,No Candidate Filed,0,,0,0
+Vermillion,07-DANA,Helt Twp Board,,3,REP,Erik T. Bohle,94,,78,16
+Vermillion,07-DANA,Helt Twp Board,,3,REP,Brenda A. Harvey,138,,108,30
+Vermillion,07-DANA,Helt Twp Board,,3,DEM,Jason N. Wright,118,,98,10
+Vermillion,07-DANA,Dana Town Clerk-Trezsurer,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,07-DANA,Dana Town Clerk-Trezsurer,,1,DEM,Michelle Doan,105,,86,19
+Vermillion,07-DANA,Dana Town Council At-Lg,,5,REP,Martha Kritzer,86,,67,19
+Vermillion,07-DANA,Dana Town Council At-Lg,,5,REP,Bob S. Richardson,79,,64,15
+Vermillion,07-DANA,Dana Town Council At-Lg,,5,REP,Leigh Ann Smith,79,,64,15
+Vermillion,07-DANA,Dana Town Council At-Lg,,5,DEM,Fred Craft,100,,78,22
+Vermillion,07-DANA,Dana Town Council At-Lg,,5,DEM,John M. Davem,79,,60,19
+Vermillion,07-DANA,South Vermillion SB At-Lg,,1,,Jeffrey L. Sisson,141,,115,26
+Vermillion,07-DANA,South Vermillion SB Clinton City,,1,,Meghan L. Bell,102,,82,20
+Vermillion,07-DANA,South Vermillion SB Clinton City,,1,,Bryan Alan Lemmons,48,,39,9
+Vermillion,07-DANA,South Vermillion SB Clinton Twp,,1,,Brandae Stateler,146,,120,26
+Vermillion,07-DANA,South Vermillion SB Helt Twp,,1,,John Paul Roehm,149,,120,29
+Vermillion,07-DANA,Court of Appeals District 4-DeBoer,,1,,Yes,123,,97,26
+Vermillion,07-DANA,Court of Appeals District 4-DeBoer,,1,,No,54,,47,7
+Vermillion,07-DANA,Court of Appeals District 5-Felix,,1,,Yes,117,,92,25
+Vermillion,07-DANA,Court of Appeals District 5-Felix,,1,,No,56,,48,8
+Vermillion,07-DANA,in diana Tax Court-McAdam,,1,,Yes,115,,91,27
+Vermillion,07-DANA,in diana Tax Court-McAdam,,1,,No,56,,47,9
+Vermillion,08-ST BERNICE,Public Question-Right to Bail,,1,,Yes,134,,81,53
+Vermillion,08-ST BERNICE,Public Question-Right to Bail,,1,,No,68,,46,22
+Vermillion,08-ST BERNICE,Public Question-Judge Residence,,1,,Yes,153,,101,52
+Vermillion,08-ST BERNICE,Public Question-Judge Residence,,1,,No,72,,41,31
+Vermillion,08-ST BERNICE,Secretary of State,,1,REP,Max Engling,116,,81,35
+Vermillion,08-ST BERNICE,Secretary of State,,1,DEM,Beau Bayh,109,,62,47
+Vermillion,08-ST BERNICE,Secretary of State,,1,LBT,Lauri A. Shillings,2,,2,0
+Vermillion,08-ST BERNICE,Secretary of State,,1,LIN,GREG BALLARD,6,,3,3
+Vermillion,08-ST BERNICE,Secretary of State,,1,,Write-In,0,,,
+Vermillion,08-ST BERNICE,State Comptroller Auditor Of State,,1,REP,Elise Nieshalla,131,,91,40
+Vermillion,08-ST BERNICE,State Comptroller Auditor Of State,,1,DEM,Jessica Bailey,88,,47,41
+Vermillion,08-ST BERNICE,State Comptroller Auditor Of State,,1,LBT,John Schick,6,,4,5
+Vermillion,08-ST BERNICE,Treasurer of State,,1,REP,Daniel Elliott,148,,103,45
+Vermillion,08-ST BERNICE,Treasurer of State,,1,DEM,Coumba Kebe,77,,39,38
+Vermillion,08-ST BERNICE,U.S. House,8,1,REP,MARK MESSMER,124,,85,39
+Vermillion,08-ST BERNICE,U.S. House,8,1,DEM,MARY ALLEN,107,,61,46
+Vermillion,08-ST BERNICE,U.S. House,8,1,,Write-In,0,,0,0
+Vermillion,08-ST BERNICE,State Senate,23,1,REP,Spencer R. Deery,131,,91,40
+Vermillion,08-ST BERNICE,State Senate,23,1,DEM,David A Sanders,88,,47,41
+Vermillion,08-ST BERNICE,State Senate,23,1,IND,Joshua Brant,10,,8,2
+Vermillion,08-ST BERNICE,State House,42,1,REP,Tim R. Yocum,111,,82,29
+Vermillion,08-ST BERNICE,State House,42,1,DEM,Brandi Vandivier,120,,65,55
+Vermillion,08-ST BERNICE,Prosecuting Attorney 47th Circ,,1,REP,Jim Organ,97,,71,26
+Vermillion,08-ST BERNICE,Prosecuting Attorney 47th Circ,,1,DEM,Bruce D. Aukerman,135,,7,58
+Vermillion,08-ST BERNICE,County Recorder,,1,REP,Billie Bush,118,,84,34
+Vermillion,08-ST BERNICE,County Recorder,,1,DEM,Amy L. Griffin,115,,64,51
+Vermillion,08-ST BERNICE,County Sheriff,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,08-ST BERNICE,County Sheriff,,1,DEM,Mike Holtkamp,170,,107,63
+Vermillion,08-ST BERNICE,County Assessor,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,08-ST BERNICE,County Assessor,,1,DEM,Paige Kilgore,158,,96,62
+Vermillion,08-ST BERNICE,County Commissioner District 2,,1,,William Ray Peebles,104,,71,33
+Vermillion,08-ST BERNICE,County Commissioner District 2,,1,DEM,Ron Shepard,126,,75,51
+Vermillion,08-ST BERNICE,County Council District 2,,1,REP,Neil David Costello,177,,121,56
+Vermillion,08-ST BERNICE,County Council District 2,,1,DEM,No Candidate Filed,0,,0,0
+Vermillion,08-ST BERNICE,Helt Twp Trustee,,1,REP,Kevin L. Wickens,182,,123,59
+Vermillion,08-ST BERNICE,Helt Twp Trustee,,1,DEM,No Candidate Filed,0,,0,0
+Vermillion,08-ST BERNICE,Helt Twp Board,,3,REP,Erik T. Bohle,106,,74,32
+Vermillion,08-ST BERNICE,Helt Twp Board,,3,REP,Brenda A. Harvey,111,,74,37
+Vermillion,08-ST BERNICE,Helt Twp Board,,3,DEM,Jason N. Wright,131,,78,53
+Vermillion,08-ST BERNICE,South Vermillion SB At-Lg,,1,,Jeffrey L. Sisson,159,,108,51
+Vermillion,08-ST BERNICE,South Vermillion SB Clinton City,,1,,Meghan L. Bell,99,,69,30
+Vermillion,08-ST BERNICE,South Vermillion SB Clinton City,,1,,Bryan Alan Lemmons,63,,39,24
+Vermillion,08-ST BERNICE,South Vermillion SB Clinton Twp,,1,,Brandae Stateler,134,,86,48
+Vermillion,08-ST BERNICE,South Vermillion SB Helt Twp,,1,,John Paul Roehm,151,,99,52
+Vermillion,08-ST BERNICE,Court of Appeals District 4-DeBoer,,1,,Yes,128,,82,46
+Vermillion,08-ST BERNICE,Court of Appeals District 4-DeBoer,,1,,No,52,,37,15
+Vermillion,08-ST BERNICE,Court of Appeals District 5-Felix,,1,,Yes,123,,80,43
+Vermillion,08-ST BERNICE,Court of Appeals District 5-Felix,,1,,No,55,,37,18
+Vermillion,08-ST BERNICE,in diana Tax Court-McAdam,,1,,Yes,124,,81,43
+Vermillion,08-ST BERNICE,in diana Tax Court-McAdam,,1,,No,52,,36,16
+Vermillion,09-CLINTON TWP 01,Public Question-Right to Bail,,1,,Yes,130,,84,46
+Vermillion,09-CLINTON TWP 01,Public Question-Right to Bail,,1,,No,68,,43,25
+Vermillion,09-CLINTON TWP 01,Public Question-Judge Residence,,1,,Yes,153,,88,65
+Vermillion,09-CLINTON TWP 01,Public Question-Judge Residence,,1,,No,60,,46,14
+Vermillion,09-CLINTON TWP 01,Secretary of State,,1,REP,Max Engling,104,,75,29
+Vermillion,09-CLINTON TWP 01,Secretary of State,,1,DEM,Beau Bayh,116,,66,50
+Vermillion,09-CLINTON TWP 01,Secretary of State,,1,LBT,Lauri A. Shillings,2,,1,1
+Vermillion,09-CLINTON TWP 01,Secretary of State,,1,LIN,GREG BALLARD,6,,3,3
+Vermillion,09-CLINTON TWP 01,Secretary of State,,1,,Write-In,0,,,
+Vermillion,09-CLINTON TWP 01,State Comptroller Auditor Of State,,1,REP,Elise Nieshalla,124,,89,35
+Vermillion,09-CLINTON TWP 01,State Comptroller Auditor Of State,,1,DEM,Jessica Bailey,91,,47,44
+Vermillion,09-CLINTON TWP 01,State Comptroller Auditor Of State,,1,LBT,John Schick,5,,4,1
+Vermillion,09-CLINTON TWP 01,Treasurer of State,,1,REP,Daniel Elliott,139,,99,40
+Vermillion,09-CLINTON TWP 01,Treasurer of State,,1,DEM,Coumba Kebe,76,,37,39
+Vermillion,09-CLINTON TWP 01,U.S. House,8,1,REP,MARK MESSMER,119,,85,34
+Vermillion,09-CLINTON TWP 01,U.S. House,8,1,DEM,MARY ALLEN,110,,59,51
+Vermillion,09-CLINTON TWP 01,U.S. House,8,1,,Write-In,0,,0,0
+Vermillion,09-CLINTON TWP 01,State Senate,23,1,REP,Spencer R. Deery,129,,93,36
+Vermillion,09-CLINTON TWP 01,State Senate,23,1,DEM,David A Sanders,86,,42,44
+Vermillion,09-CLINTON TWP 01,State Senate,23,1,IND,Joshua Brant,6,,5,1
+Vermillion,09-CLINTON TWP 01,State House,42,1,REP,Tim R. Yocum,119,,84,38
+Vermillion,09-CLINTON TWP 01,State House,42,1,DEM,Brandi Vandivier,108,,59,49
+Vermillion,09-CLINTON TWP 01,Prosecuting Attorney 47th Circ,,1,REP,Jim Organ,108,,69,39
+Vermillion,09-CLINTON TWP 01,Prosecuting Attorney 47th Circ,,1,DEM,Bruce D. Aukerman,122,,76,46
+Vermillion,09-CLINTON TWP 01,County Recorder,,1,REP,Billie Bush,121,,86,35
+Vermillion,09-CLINTON TWP 01,County Recorder,,1,DEM,Amy L. Griffin,100,,54,46
+Vermillion,09-CLINTON TWP 01,County Sheriff,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,09-CLINTON TWP 01,County Sheriff,,1,DEM,Mike Holtkamp,173,,109,64
+Vermillion,09-CLINTON TWP 01,County Assessor,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,09-CLINTON TWP 01,County Assessor,,1,DEM,Paige Kilgore,154,,96,58
+Vermillion,09-CLINTON TWP 01,County Commissioner District 2,,1,REP,William Ray Peebles,105,,72,33
+Vermillion,09-CLINTON TWP 01,County Commissioner District 2,,1,DEM,Ron Shepard,114,,69,45
+Vermillion,09-CLINTON TWP 01,County Council District 4,,1,REP,Jeff Bose,120,,86,34
+Vermillion,09-CLINTON TWP 01,County Council District 4,,1,DEM,Andrew Joseph Zamani,106,,58,48
+Vermillion,09-CLINTON TWP 01,Clinton Twp Trustee,,1,REP,No Candidate Filed,0,,4,0
+Vermillion,09-CLINTON TWP 01,Clinton Twp Trustee,,1,DEM,Victoria Ellis,157,,94,63
+Vermillion,09-CLINTON TWP 01,Clinton Twp Board,,3,REP,No Candidate Fited,0,,0,0
+Vermillion,09-CLINTON TWP 01,Clinton Twp Board,,3,DEM,Joe Carrera,116,,69,47
+Vermillion,09-CLINTON TWP 01,Clinton Twp Board,,3,DEM,Michael (Smiley) Ruffattola,109,,67,42
+Vermillion,09-CLINTON TWP 01,Clinton Twp Board,,3,DEM,Tom Wilson,132,,76,56
+Vermillion,09-CLINTON TWP 01,South Vermillion SB At-Lg,,1,,Jeffrey L. Sisson,162,,403,59
+Vermillion,09-CLINTON TWP 01,South Vermillion SB Clinton City,,1,,Meghan L. Bell,99,,58,41
+Vermillion,09-CLINTON TWP 01,South Vermillion SB Clinton City,,1,,Bryan Alan Lemmons,74,,51,23
+Vermillion,09-CLINTON TWP 01,South Vermillion SB Clinton Twp,,1,,Brandae Stateler,145,,93,52
+Vermillion,09-CLINTON TWP 01,South Vermillion SB Helt Twp,,1,,John Paul Roehm,160,,104,56
+Vermillion,09-CLINTON TWP 01,Court of Appeals District 4-DeBoer,,1,,Yes,124,,75,49
+Vermillion,09-CLINTON TWP 01,Court of Appeals District 4-DeBoer,,1,,No,57,,40,17
+Vermillion,09-CLINTON TWP 01,Court of Appeals District 5-Felix,,1,,Yes,119,,72,47
+Vermillion,09-CLINTON TWP 01,Court of Appeals District 5-Felix,,1,,No,59,,,
+Vermillion,09-CLINTON TWP 01,in diana Tax Court-McAdam,,1,,Yes,116,,73,43
+Vermillion,09-CLINTON TWP 01,in diana Tax Court-McAdam,,1,,No,64,,42,22
+Vermillion,10-CLINTON TWP 02,Public Question-Right to Bail,,1,,Yes,175,,115,60
+Vermillion,10-CLINTON TWP 02,Public Question-Right to Bail,,1,,No,79,,48,33
+Vermillion,10-CLINTON TWP 02,Public Question-Judge Residence,,1,,Yes,190,,415,75
+Vermillion,10-CLINTON TWP 02,Public Question-Judge Residence,,1,,No,80,,53,27
+Vermillion,10-CLINTON TWP 02,Secretary of State,,1,REP,Max Engling,122,,88,34
+Vermillion,10-CLINTON TWP 02,Secretary of State,,1,DEM,Beau Bayh,150,,79,71
+Vermillion,10-CLINTON TWP 02,Secretary of State,,1,LBT,Lauri A. Shillings,8,,5,3
+Vermillion,10-CLINTON TWP 02,Secretary of State,,1,LIN,GREG BALLARD,6,,5,1
+Vermillion,10-CLINTON TWP 02,Secretary of State,,1,,Write-In,0,,0,0
+Vermillion,10-CLINTON TWP 02,State Comptroller Auditor Of State,,1,REP,Elise Nieshalla,145,,98,47
+Vermillion,10-CLINTON TWP 02,State Comptroller Auditor Of State,,1,DEM,Jessica Bailey,127,,66,61
+Vermillion,10-CLINTON TWP 02,State Comptroller Auditor Of State,,1,LBT,John Schick,9,,6,3
+Vermillion,10-CLINTON TWP 02,Treasurer of State,,1,REP,Daniel Elliott,163,,111,52
+Vermillion,10-CLINTON TWP 02,Treasurer of State,,1,DEM,Coumba Kebe,113,,57,56
+Vermillion,10-CLINTON TWP 02,U.S. House,8,1,REP,MARK MESSMER,142,,98,44
+Vermillion,10-CLINTON TWP 02,U.S. House,8,1,DEM,MARY ALLEN,141,,7,64
+Vermillion,10-CLINTON TWP 02,U.S. House,8,1,,Write-In,0,,,
+Vermillion,10-CLINTON TWP 02,State Senate,23,1,REP,Spencer R. Deery,149,,400,49
+Vermillion,10-CLINTON TWP 02,State Senate,23,1,DEM,David A Sanders,119,,65,54
+Vermillion,10-CLINTON TWP 02,State Senate,23,1,IND,Joshua Brant,14,,8,6
+Vermillion,10-CLINTON TWP 02,State House,42,1,REP,Tim R. Yocum,121,,80,41
+Vermillion,10-CLINTON TWP 02,State House,42,1,DEM,Brandi Vandivier,160,,91,69
+Vermillion,10-CLINTON TWP 02,Prosecuting Attorney 47th Circ,,1,REP,Jim Organ,117,,84,33
+Vermillion,10-CLINTON TWP 02,Prosecuting Attorney 47th Circ,,1,DEM,Bruce D. Aukerman,169,,90,79
+Vermillion,10-CLINTON TWP 02,County Recorder,,1,REP,Billie Bush,140,,97,43
+Vermillion,10-CLINTON TWP 02,County Recorder,,1,DEM,Amy L. Griffin,141,,76,66
+Vermillion,10-CLINTON TWP 02,County Sheriff,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,10-CLINTON TWP 02,County Sheriff,,1,DEM,Mike Holtkamp,215,,127,88
+Vermillion,10-CLINTON TWP 02,County Assessor,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,10-CLINTON TWP 02,County Assessor,,1,DEM,Paige Kilgore,197,,119,78
+Vermillion,10-CLINTON TWP 02,County Commissioner District 2,,1,REP,William Ray Peebles,133,,88,45
+Vermillion,10-CLINTON TWP 02,County Commissioner District 2,,1,DEM,Ron Shepard,149,,82,67
+Vermillion,10-CLINTON TWP 02,County Council District 4,,1,REP,Jeff Bose,150,,106,44
+Vermillion,10-CLINTON TWP 02,County Council District 4,,1,DEM,Andrew Joseph Zamani,134,,68,66
+Vermillion,10-CLINTON TWP 02,Clinton Twp Trustee,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,10-CLINTON TWP 02,Clinton Twp Trustee,,1,DEM,Victoria Ellis,202,,120,82
+Vermillion,10-CLINTON TWP 02,Clinton Twp Board,,3,REP,No Candidate Filed,0,,0,0
+Vermillion,10-CLINTON TWP 02,Clinton Twp Board,,3,DEM,Joe Carrera,148,,86,62
+Vermillion,10-CLINTON TWP 02,Clinton Twp Board,,3,DEM,Michael (Smiley) Ruffattola,142,,78,64
+Vermillion,10-CLINTON TWP 02,Clinton Twp Board,,3,DEM,Tom Wilson,149,,86,63
+Vermillion,10-CLINTON TWP 02,South Vermillion SB At-Lg,,1,,Jeffrey L. Sisson,226,,141,85
+Vermillion,10-CLINTON TWP 02,South Vermillion SB Clinton City,,1,,Meghan L. Bell,138,,81,57
+Vermillion,10-CLINTON TWP 02,South Vermillion SB Clinton City,,1,,Bryan Alan Lemmons,85,,53,32
+Vermillion,10-CLINTON TWP 02,South Vermillion SB Clinton Twp,,1,,Brandae Stateler,181,,114,67
+Vermillion,10-CLINTON TWP 02,South Vermillion SB Helt Twp,,1,,John Paul Roehm,194,,121,73
+Vermillion,10-CLINTON TWP 02,Court of Appeals District 4-DeBoer,,1,,Yes,163,,103,60
+Vermillion,10-CLINTON TWP 02,Court of Appeals District 4-DeBoer,,1,,No,70,,44,26
+Vermillion,10-CLINTON TWP 02,Court of Appeals District 5-Felix,,1,,Yes,159,,97,62
+Vermillion,10-CLINTON TWP 02,Court of Appeals District 5-Felix,,1,,No,73,,46,27
+Vermillion,10-CLINTON TWP 02,in diana Tax Court-McAdam,,1,,Yes,159,,100,59
+Vermillion,10-CLINTON TWP 02,in diana Tax Court-McAdam,,1,,No,75,,47,28
+Vermillion,11-CLINTON TWP 03,Public Question-Right to Bail,,1,,Yes,183,,102,81
+Vermillion,11-CLINTON TWP 03,Public Question-Right to Bail,,1,,No,104,,57,47
+Vermillion,11-CLINTON TWP 03,Public Question-Judge Residence,,1,,Yes,199,,105,94
+Vermillion,11-CLINTON TWP 03,Public Question-Judge Residence,,1,,No,97,,56,41
+Vermillion,11-CLINTON TWP 03,Secretary of State,,1,REP,Max Engling,143,,84,59
+Vermillion,11-CLINTON TWP 03,Secretary of State,,1,DEM,Beau Bayh,164,,78,86
+Vermillion,11-CLINTON TWP 03,Secretary of State,,1,LBT,Lauri A. Shillings,5,,5,0
+Vermillion,11-CLINTON TWP 03,Secretary of State,,1,LIN,GREG BALLARD,8,,5,3
+Vermillion,11-CLINTON TWP 03,Secretary of State,,1,,Write-In,0,,0,0
+Vermillion,11-CLINTON TWP 03,State Comptroller Auditor Of State,,1,REP,Elise Nieshalta,167,,101,66
+Vermillion,11-CLINTON TWP 03,State Comptroller Auditor Of State,,1,DEM,Jessica Bailey,137,,58,79
+Vermillion,11-CLINTON TWP 03,State Comptroller Auditor Of State,,1,LBT,John Schick,8,,5,3
+Vermillion,11-CLINTON TWP 03,Treasurer of State,,1,REP,Daniel Elliott,185,,112,73
+Vermillion,11-CLINTON TWP 03,Treasurer of State,,1,DEM,Coumba Kebe,123,,48,75
+Vermillion,11-CLINTON TWP 03,U.S. House,8,1,REP,MARK MESSMER,164,,95,69
+Vermillion,11-CLINTON TWP 03,U.S. House,8,1,DEM,MARY ALLEN,150,,71,79
+Vermillion,11-CLINTON TWP 03,U.S. House,8,1,,Write-In,0,,,
+Vermillion,11-CLINTON TWP 03,State Senate,23,1,REP,Spencer R. Deery,178,,104,74
+Vermillion,11-CLINTON TWP 03,State Senate,23,1,DEM,David A Sanders,131,,56,75
+Vermillion,11-CLINTON TWP 03,State Senate,23,1,LBT,Joshua Brant,8,,6,2
+Vermillion,11-CLINTON TWP 03,State House,42,1,REP,Tim R. Yocum,162,,98,64
+Vermillion,11-CLINTON TWP 03,State House,42,1,DEM,Brandi Vandivier,157,,71,800
+Vermillion,11-CLINTON TWP 03,Prosecuting Attorney 47th Circ,,1,REP,Jim Organ,158,,95,63
+Vermillion,11-CLINTON TWP 03,Prosecuting Attorney 47th Circ,,1,DEM,Bruce D. Aukerman,160,,74,86
+Vermillion,11-CLINTON TWP 03,County Recorder,,1,REP,Billie Bush,168,,97,71
+Vermillion,11-CLINTON TWP 03,County Recorder,,1,DEM,Amy L. Griffin,145,,67,78
+Vermillion,11-CLINTON TWP 03,County Sheriff,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,11-CLINTON TWP 03,County Sheriff,,1,DEM,Mike Holtkamp,223,,17,106
+Vermillion,11-CLINTON TWP 03,County Assessor,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,11-CLINTON TWP 03,County Assessor,,1,DEM,Paige Kilgore,206,,106,100
+Vermillion,11-CLINTON TWP 03,County Commissioner District 2,,1,REP,William Ray Peebles,169,,99,70
+Vermillion,11-CLINTON TWP 03,County Commissioner District 2,,1,DEM,Ron Shepard,145,,69,76
+Vermillion,11-CLINTON TWP 03,County Council District 4,,1,REP,Jeff Bose,178,,106,72
+Vermillion,11-CLINTON TWP 03,County Council District 4,,1,DEM,Andrew Joseph Zamani,135,,59,76
+Vermillion,11-CLINTON TWP 03,Clinton Twp Trustee,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,11-CLINTON TWP 03,Clinton Twp Trustee,,1,DEM,Victoria Ellis,203,,103,100
+Vermillion,11-CLINTON TWP 03,Clinton Twp Board,,3,REP,No Candidate Filed,0,,0,0
+Vermillion,11-CLINTON TWP 03,Clinton Twp Board,,3,DEM,Joe Carrera,151,,76,75
+Vermillion,11-CLINTON TWP 03,Clinton Twp Board,,3,DEM,Michael (Smiley) Ruffattola,143,,75,68
+Vermillion,11-CLINTON TWP 03,Clinton Twp Board,,3,DEM,Tom Wilson,159,,80,79
+Vermillion,11-CLINTON TWP 03,Universal Town Council At-Lq,,1,REP,No Candidate Filed,0,,0,9
+Vermillion,11-CLINTON TWP 03,Universal Town Council At-Lq,,1,DEM,Doug Martin,48,,16,32
+Vermillion,11-CLINTON TWP 03,South Vermillion SB At-Lg,,1,,Jeffrey L. Sisson,208,,113,95
+Vermillion,11-CLINTON TWP 03,South Vermillion SB Clinton City,,1,,Meghan L. Bell,135,,76,59
+Vermillion,11-CLINTON TWP 03,South Vermillion SB Clinton City,,1,,Bryan Alan Lemmons,75,,41,34
+Vermillion,11-CLINTON TWP 03,South Vermillion SB Clinton Twp,,1,,Brandae Stateler,196,,111,85
+Vermillion,11-CLINTON TWP 03,South Vermillion SB Helt Twp,,1,,John Paul Roehm,201,,112,89
+Vermillion,11-CLINTON TWP 03,Court of Appeals District 4-DeBoer,,1,,Yes,155,,81,74
+Vermillion,11-CLINTON TWP 03,Court of Appeals District 4-DeBoer,,1,,No,85,,52,33
+Vermillion,11-CLINTON TWP 03,Court of Appeals District 5-Felix,,1,,Yes,152,,80,72
+Vermillion,11-CLINTON TWP 03,Court of Appeals District 5-Felix,,1,,No,85,,52,33
+Vermillion,11-CLINTON TWP 03,in diana Tax Court-McAdam,,1,,Yes,158,,83,75
+Vermillion,11-CLINTON TWP 03,in diana Tax Court-McAdam,,1,,No,82,,51,31
+Vermillion,12-FAIRVIEW 01,Public Question-Right to Bail,,1,,Yes,113,,80,33
+Vermillion,12-FAIRVIEW 01,Public Question-Right to Bail,,1,,No,60,,35,25
+Vermillion,12-FAIRVIEW 01,Public Question-Judge Residence,,1,,Yes,120,,7,43
+Vermillion,12-FAIRVIEW 01,Public Question-Judge Residence,,1,,No,69,,46,23
+Vermillion,12-FAIRVIEW 01,Secretary of State,,1,REP,Max Engling,91,,67,24
+Vermillion,12-FAIRVIEW 01,Secretary of State,,1,DEM,Beau Bayh,102,,55,47
+Vermillion,12-FAIRVIEW 01,Secretary of State,,1,LBT,Lauri A. Shillings,5,,4,1
+Vermillion,12-FAIRVIEW 01,Secretary of State,,1,LIN,GREG BALLARD,3,,1,2
+Vermillion,12-FAIRVIEW 01,Secretary of State,,1,,Write-In,0,,0,0
+Vermillion,12-FAIRVIEW 01,State Comptroller Auditor Of State,,1,REP,Elise Nieshalla,102,,73,29
+Vermillion,12-FAIRVIEW 01,State Comptroller Auditor Of State,,1,DEM,Jessica Bailey,83,,42,41
+Vermillion,12-FAIRVIEW 01,State Comptroller Auditor Of State,,1,LBT,John Schick,5,,4,1
+Vermillion,12-FAIRVIEW 01,Treasurer of State,,1,REP,Daniel Elliott,115,,83,32
+Vermillion,12-FAIRVIEW 01,Treasurer of State,,1,DEM,Coumba Kebe,75,,35,40
+Vermillion,12-FAIRVIEW 01,U.S. House,8,1,REP,MARK MESSMER,103,,72,31
+Vermillion,12-FAIRVIEW 01,U.S. House,8,1,DEM,MARY ALLEN,95,,52,43
+Vermillion,12-FAIRVIEW 01,U.S. House,8,1,,Write-In,1,,1,0
+Vermillion,12-FAIRVIEW 01,State Senate,23,1,REP,Spencer R. Deery,113,,79,34
+Vermillion,12-FAIRVIEW 01,State Senate,23,1,DEM,David A Sanders,77,,40,37
+Vermillion,12-FAIRVIEW 01,State Senate,23,1,IND,Joshua Brant,5,,4,4
+Vermillion,12-FAIRVIEW 01,State House,42,1,REP,Tim R. Yocum,107,,73,34
+Vermillion,12-FAIRVIEW 01,State House,42,1,DEM,Brandi Vandivier,94,,54,40
+Vermillion,12-FAIRVIEW 01,Prosecuting Attorney 47th Circ,,1,REP,Jim Organ,93,,62,31
+Vermillion,12-FAIRVIEW 01,Prosecuting Attorney 47th Circ,,1,DEM,Bruce D. Aukerman,105,,63,42
+Vermillion,12-FAIRVIEW 01,County Recorder,,1,REP,Billie Bush,109,,72,37
+Vermillion,12-FAIRVIEW 01,County Recorder,,1,DEM,Amy L. Griffin,87,,50,37
+Vermillion,12-FAIRVIEW 01,County Sheriff,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,12-FAIRVIEW 01,County Sheriff,,1,DEM,Mike Holtkamp,149,,95,54
+Vermillion,12-FAIRVIEW 01,County Assessor,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,12-FAIRVIEW 01,County Assessor,,1,DEM,Paige Kilgore,131,,73,52
+Vermillion,12-FAIRVIEW 01,County Commissioner District 2,,1,REP,William Ray Peebles,89,,58,31
+Vermillion,12-FAIRVIEW 01,County Commissioner District 2,,1,DEM,Ron Shepard,107,,66,41
+Vermillion,12-FAIRVIEW 01,County Council District 2,,1,REP,Neil David Costello,147,,104,43
+Vermillion,12-FAIRVIEW 01,County Council District 2,,1,DEM,No Candidate Filed,0,,0,0
+Vermillion,12-FAIRVIEW 01,Clinton Twp Trustee,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,12-FAIRVIEW 01,Clinton Twp Trustee,,1,DEM,Victoria Ellis,133,,82,51
+Vermillion,12-FAIRVIEW 01,Clinton Twp Board,,3,REP,No Candidate Filed,0,,0,0
+Vermillion,12-FAIRVIEW 01,Clinton Twp Board,,3,DEM,Joe Carrera,98,,62,36
+Vermillion,12-FAIRVIEW 01,Clinton Twp Board,,3,DEM,Michael (Smiley) Ruffattola,87,,53,34
+Vermillion,12-FAIRVIEW 01,Clinton Twp Board,,3,DEM,Tom Wilson,96,,59,37
+Vermillion,12-FAIRVIEW 01,Fairview Town Clerk-Treasurer,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,12-FAIRVIEW 01,Fairview Town Clerk-Treasurer,,1,DEM,Joe Aimone,137,,81,56
+Vermillion,12-FAIRVIEW 01,Fairview Town Council At-Lq,,5,REP,No Candidate Filed,0,,0,0
+Vermillion,12-FAIRVIEW 01,Fairview Town Council At-Lq,,5,DEM,Milisa D. Carty,111,,72,39
+Vermillion,12-FAIRVIEW 01,Fairview Town Council At-Lq,,5,DEM,Tonya L. Cox,99,,61,38
+Vermillion,12-FAIRVIEW 01,Fairview Town Council At-Lq,,5,DEM,James F. Moore,87,,55,32
+Vermillion,12-FAIRVIEW 01,Fairview Town Council At-Lq,,5,DEM,Larry Natalie,100,,60,40
+Vermillion,12-FAIRVIEW 01,Fairview Town Council At-Lq,,5,DEM,Larry J. Wilson,90,,57,33
+Vermillion,12-FAIRVIEW 01,South Vermillion SB At-Lg,,1,,Jeffrey L. Sisson,122,,84,38
+Vermillion,12-FAIRVIEW 01,South Vermillion SB Clinton City,,1,,Meghan L. Bell,85,,52,33
+Vermillion,12-FAIRVIEW 01,South Vermillion SB Clinton City,,1,,Bryan Alan Lemmons,56,,37,19
+Vermillion,12-FAIRVIEW 01,South Vermillion SB Clinton Twp,,1,,Brandae Stateler,117,,7,42
+Vermillion,12-FAIRVIEW 01,South Vermillion SB Helt Twp,,1,,John Paul Roehm,133,,85,48
+Vermillion,12-FAIRVIEW 01,Court of Appeals District 4-DeBoer,,1,,Yes,98,,64,34
+Vermillion,12-FAIRVIEW 01,Court of Appeals District 4-DeBoer,,1,,No,53,,36,17
+Vermillion,12-FAIRVIEW 01,Court of Appeals District 5-Felix,,1,,Yes,91,,62,29
+Vermillion,12-FAIRVIEW 01,Court of Appeals District 5-Felix,,1,,No,57,,37,20
+Vermillion,12-FAIRVIEW 01,in diana Tax Court-McAdam,,1,,Yes,96,,64,32
+Vermillion,12-FAIRVIEW 01,in diana Tax Court-McAdam,,1,,No,55,,38,17
+Vermillion,13-FAIRVIEW 02,Public Question-Right to Bail,,1,,Yes,186,,130,56
+Vermillion,13-FAIRVIEW 02,Public Question-Right to Bail,,1,,No,91,,47,44
+Vermillion,13-FAIRVIEW 02,Public Question-Judge Residence,,1,,Yes,199,,129,70
+Vermillion,13-FAIRVIEW 02,Public Question-Judge Residence,,1,,No,90,,47,43
+Vermillion,13-FAIRVIEW 02,Secretary of State,,1,REP,Max Engling,136,,108,28
+Vermillion,13-FAIRVIEW 02,Secretary of State,,1,DEM,Beau Bayh,165,,79,86
+Vermillion,13-FAIRVIEW 02,Secretary of State,,1,LBT,Lauri A. Shillings,3,,2,1
+Vermillion,13-FAIRVIEW 02,Secretary of State,,1,LIN,GREG BALLARD,6,,5,1
+Vermillion,13-FAIRVIEW 02,Secretary of State,,1,,Write-In,0,,0,0
+Vermillion,13-FAIRVIEW 02,State Comptroller Auditor Of State,,1,REP,Elise Nieshalla,155,,117,38
+Vermillion,13-FAIRVIEW 02,State Comptroller Auditor Of State,,1,DEM,Jessica Bailey,138,,62,76
+Vermillion,13-FAIRVIEW 02,State Comptroller Auditor Of State,,1,LBT,John Schick,4,,4,0
+Vermillion,13-FAIRVIEW 02,Treasurer of State,,1,REP,Daniel Elliott,168,,126,40
+Vermillion,13-FAIRVIEW 02,Treasurer of State,,1,DEM,Coumba Kebe,126,,53,73
+Vermillion,13-FAIRVIEW 02,U.S. House,8,1,REP,MARK MESSMER,158,,123,35
+Vermillion,13-FAIRVIEW 02,U.S. House,8,1,DEM,MARY ALLEN,147,,67,80
+Vermillion,13-FAIRVIEW 02,U.S. House,8,1,,Write-In,0,,0,0
+Vermillion,13-FAIRVIEW 02,State Senate,23,1,REP,Spencer R. Deery,173,,129,44
+Vermillion,13-FAIRVIEW 02,State Senate,23,1,DEM,David A Sanders,131,,60,71
+Vermillion,13-FAIRVIEW 02,State Senate,23,1,IND,Joshua Brant,2,,2,0
+Vermillion,13-FAIRVIEW 02,State House,42,1,REP,Tim R. Yocum,140,,106,34
+Vermillion,13-FAIRVIEW 02,State House,42,1,DEM,Brandi Vandivier,164,,82,82
+Vermillion,13-FAIRVIEW 02,Prosecuting Attorney 47th Circ,,1,REP,Jim Organ,147,,111,36
+Vermillion,13-FAIRVIEW 02,Prosecuting Attorney 47th Circ,,1,DEM,Bruce D. Aukerman,162,,82,80
+Vermillion,13-FAIRVIEW 02,County Recorder,,1,REP,Billie Bush,146,,112,34
+Vermillion,13-FAIRVIEW 02,County Recorder,,1,DEM,Amy L. Griffin,159,,78,81
+Vermillion,13-FAIRVIEW 02,County Sheriff,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,13-FAIRVIEW 02,County Sheriff,,1,DEM,Mike Holtkamp,215,,129,86
+Vermillion,13-FAIRVIEW 02,County Assessor,,1,,No Candidate Filed,0,,0,0
+Vermillion,13-FAIRVIEW 02,County Assessor,,1,DEM,Paige Kilgore,200,,116,84
+Vermillion,13-FAIRVIEW 02,County Commissioner District 2,,1,REP,William Ray Peebles,136,,101,35
+Vermillion,13-FAIRVIEW 02,County Commissioner District 2,,1,DEM,Ron Shepard,171,,91,81
+Vermillion,13-FAIRVIEW 02,County Council District 2,,1,REP,Neil David Costello,205,,181,54
+Vermillion,13-FAIRVIEW 02,County Council District 2,,1,DEM,No Candidate Filed,0,,0,0
+Vermillion,13-FAIRVIEW 02,Clinton Twp Trustee,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,13-FAIRVIEW 02,Clinton Twp Trustee,,1,DEM,Victoria Ellis,197,,114,83
+Vermillion,13-FAIRVIEW 02,Clinton Twp Board,,3,REP,No Candidate Filed,0,,0,0
+Vermillion,13-FAIRVIEW 02,Clinton Twp Board,,3,DEM,Joe Carrera,130,,71,59
+Vermillion,13-FAIRVIEW 02,Clinton Twp Board,,3,DEM,Michael (Smiley) Ruffattola,123,,64,59
+Vermillion,13-FAIRVIEW 02,Clinton Twp Board,,3,DEM,Tom Wilson,160,,92,68
+Vermillion,13-FAIRVIEW 02,Fairview Town Clerk-Treasurer,,1,REP,No Candidate Filed,0,,0,
+Vermillion,13-FAIRVIEW 02,Fairview Town Clerk-Treasurer,,1,DEM,Joe Aimone,197,,113,84
+Vermillion,13-FAIRVIEW 02,Fairview Town Council At-Lq,,5,REP,No Candidate Filed,0,,0,0
+Vermillion,13-FAIRVIEW 02,Fairview Town Council At-Lq,,5,DEM,Milisa D. Carty,137,,75,62
+Vermillion,13-FAIRVIEW 02,Fairview Town Council At-Lq,,5,DEM,Tonya L. Cox,133,,75,58
+Vermillion,13-FAIRVIEW 02,Fairview Town Council At-Lq,,5,DEM,James F. Moore,131,,76,55
+Vermillion,13-FAIRVIEW 02,Fairview Town Council At-Lq,,5,DEM,Larry Natalie,153,,89,64
+Vermillion,13-FAIRVIEW 02,Fairview Town Council At-Lq,,5,DEM,Larry J. Wilson,120,,67,53
+Vermillion,13-FAIRVIEW 02,South Vermillion SB At-Lg,,1,,Jeffrey L. Sisson,191,,119,72
+Vermillion,13-FAIRVIEW 02,South Vermillion SB Clinton City,,1,,Meghan L. Bell,129,,73,56
+Vermillion,13-FAIRVIEW 02,South Vermillion SB Clinton City,,1,,Bryan Alan Lemmons,83,,57,26
+Vermillion,13-FAIRVIEW 02,South Vermillion SB Clinton Twp,,1,,Brandae Stateler,184,,116,68
+Vermillion,13-FAIRVIEW 02,South Vermillion SB Helt Twp,,1,,John Paul Roehm,200,,124,76
+Vermillion,13-FAIRVIEW 02,Court of Appeals District 4-DeBoer,,1,,Yes,148,,100,48
+Vermillion,13-FAIRVIEW 02,Court of Appeals District 4-DeBoer,,1,,No,72,,36,36
+Vermillion,13-FAIRVIEW 02,Court of Appeals District 5-Felix,,1,,Yes,140,,99,41
+Vermillion,13-FAIRVIEW 02,Court of Appeals District 5-Felix,,1,,No,77,,34,43
+Vermillion,13-FAIRVIEW 02,in diana Tax Court-McAdam,,1,,Yes,144,,101,43
+Vermillion,13-FAIRVIEW 02,in diana Tax Court-McAdam,,1,,No,74,,4,40
+Vermillion,14-CLINTON CITY 01,Public Question-Right to Bail,,1,,Yes,197,,98,99
+Vermillion,14-CLINTON CITY 01,Public Question-Right to Bail,,1,,No,84,,47,37
+Vermillion,14-CLINTON CITY 01,Public Question-Judge Residence,,1,,Yes,189,,103,86
+Vermillion,14-CLINTON CITY 01,Public Question-Judge Residence,,1,,No,100,,45,55
+Vermillion,14-CLINTON CITY 01,Secretary of State,,1,REP,Max Engling,129,,69,60
+Vermillion,14-CLINTON CITY 01,Secretary of State,,1,DEM,Beau Bayh,169,,85,84
+Vermillion,14-CLINTON CITY 01,Secretary of State,,1,LBT,Lauri A. Shillings,7,,3,4
+Vermillion,14-CLINTON CITY 01,Secretary of State,,1,LIN,GREG BALLARD,6,,2,4
+Vermillion,14-CLINTON CITY 01,Secretary of State,,1,,Write-In,0,,0,
+Vermillion,14-CLINTON CITY 01,State Comptroller Auditor Of State,,1,REP,Elise Nieshalla,142,,71,71
+Vermillion,14-CLINTON CITY 01,State Comptroller Auditor Of State,,1,DEM,Jessica Bailey,154,,84,70
+Vermillion,14-CLINTON CITY 01,State Comptroller Auditor Of State,,1,LBT,John Schick,5,,1,4
+Vermillion,14-CLINTON CITY 01,Treasurer of State,,1,REP,Daniel Elliott,155,,76,79
+Vermillion,14-CLINTON CITY 01,Treasurer of State,,1,DEM,Coumba Kebe,141,,77,64
+Vermillion,14-CLINTON CITY 01,U.S. House,8,1,REP,MARK MESSMER,151,,72,79
+Vermillion,14-CLINTON CITY 01,U.S. House,8,1,DEM,MARY ALLEN,157,,82,75
+Vermillion,14-CLINTON CITY 01,U.S. House,8,1,,Write-In,0,,0,0
+Vermillion,14-CLINTON CITY 01,State Senate,23,1,REP,Spencer R. Deery,149,,74,75
+Vermillion,14-CLINTON CITY 01,State Senate,23,1,DEM,David A Sanders,143,,75,68
+Vermillion,14-CLINTON CITY 01,State Senate,23,1,IND,Joshua Brant,13,,5,8
+Vermillion,14-CLINTON CITY 01,State House,42,1,REP,Tim R. Yocum,131,,67,64
+Vermillion,14-CLINTON CITY 01,State House,42,1,DEM,Brandi Vandivier,175,,89,86
+Vermillion,14-CLINTON CITY 01,Prosecuting Attorney 47th Circ,,1,REP,Jim Organ,136,,69,67
+Vermillion,14-CLINTON CITY 01,Prosecuting Attorney 47th Circ,,1,DEM,Bruce D. Aukerman,177,,89,88
+Vermillion,14-CLINTON CITY 01,County Recorder,,1,REP,Billie Bush,144,,73,71
+Vermillion,14-CLINTON CITY 01,County Recorder,,1,DEM,Amy L. Griffin,162,,84,78
+Vermillion,14-CLINTON CITY 01,County Sheriff,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,14-CLINTON CITY 01,County Sheriff,,1,DEM,Mike Holtkamp,222,,114,108
+Vermillion,14-CLINTON CITY 01,County Assessor,,1,REP,No Candidate Filed,0,,0,
+Vermillion,14-CLINTON CITY 01,County Assessor,,1,DEM,Paige Kilgore,212,,411,101
+Vermillion,14-CLINTON CITY 01,County Commissioner District 2,,1,REP,William Ray Peebles,127,,65,62
+Vermillion,14-CLINTON CITY 01,County Commissioner District 2,,1,DEM,Ron Shepard,180,,91,89
+Vermillion,14-CLINTON CITY 01,County Council District 3,,1,REP,Jeff McMullen,169,,86,83
+Vermillion,14-CLINTON CITY 01,County Council District 3,,1,DEM,Tom Burkett,141,,71,70
+Vermillion,14-CLINTON CITY 01,Clinton Twp Trustee,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,14-CLINTON CITY 01,Clinton Twp Trustee,,1,DEM,Victoria Ellis,201,,112,89
+Vermillion,14-CLINTON CITY 01,Clinton Twp Board,,3,REP,No Candidate Fited,0,,0,0
+Vermillion,14-CLINTON CITY 01,Clinton Twp Board,,3,DEM,Joe Carrera,135,,66,69
+Vermillion,14-CLINTON CITY 01,Clinton Twp Board,,3,DEM,Michael (Smiley) Ruffattola,144,,75,69
+Vermillion,14-CLINTON CITY 01,Clinton Twp Board,,3,DEM,Tom Wilson,159,,76,83
+Vermillion,14-CLINTON CITY 01,South Vermillion SB At-Lg,,1,,Jeffrey L. Sisson,224,,15,109
+Vermillion,14-CLINTON CITY 01,South Vermillion SB Clinton City,,1,,Meghan L. Bell,159,,85,74
+Vermillion,14-CLINTON CITY 01,South Vermillion SB Clinton City,,1,,Bryan Alan Lemmons,83,,43,40
+Vermillion,14-CLINTON CITY 01,South Vermillion SB Clinton Twp,,1,,Brandae Stateler,211,,115,96
+Vermillion,14-CLINTON CITY 01,South Vermillion SB Helt Twp,,1,,John Paul Roehm,214,,114,100
+Vermillion,14-CLINTON CITY 01,Court of Appeals District 4-DeBoer,,1,,Yes,161,,88,73
+Vermillion,14-CLINTON CITY 01,Court of Appeals District 4-DeBoer,,1,,No,89,,42,47
+Vermillion,14-CLINTON CITY 01,Court of Appeals District 5-Felix,,1,,Yes,152,,81,71
+Vermillion,14-CLINTON CITY 01,Court of Appeals District 5-Felix,,1,,No,101,,50,51
+Vermillion,14-CLINTON CITY 01,in diana Tax Court-McAdam,,1,,Yes,152,,83,69
+Vermillion,14-CLINTON CITY 01,in diana Tax Court-McAdam,,1,,No,99,,48,51
+Vermillion,15-CLINTON CITY 02,Public Question-Right to Bail,,1,,Yes,133,,69,64
+Vermillion,15-CLINTON CITY 02,Public Question-Right to Bail,,1,,No,57,,32,25
+Vermillion,15-CLINTON CITY 02,Public Question-Judge Residence,,1,,Yes,128,,70,58
+Vermillion,15-CLINTON CITY 02,Public Question-Judge Residence,,1,,No,62,,30,32
+Vermillion,15-CLINTON CITY 02,Secretary of State,,1,REP,Max Engling,78,,42,36
+Vermillion,15-CLINTON CITY 02,Secretary of State,,1,DEM,Beau Bayh,108,,53,55
+Vermillion,15-CLINTON CITY 02,Secretary of State,,1,LBT,Lauri A. Shillings,3,,2,1
+Vermillion,15-CLINTON CITY 02,Secretary of State,,1,LIN,GREG BALLARD,7,,4,3
+Vermillion,15-CLINTON CITY 02,Secretary of State,,1,,Write-In,0,,0,0
+Vermillion,15-CLINTON CITY 02,State Comptroller Auditor Of State,,1,REP,Elise Nieshalla,88,,48,40
+Vermillion,15-CLINTON CITY 02,State Comptroller Auditor Of State,,1,DEM,Jessica Bailey,99,,46,53
+Vermillion,15-CLINTON CITY 02,State Comptroller Auditor Of State,,1,LBT,John Schick,7,,6,1
+Vermillion,15-CLINTON CITY 02,Treasurer of State,,1,REP,Daniel Elliott,108,,61,47
+Vermillion,15-CLINTON CITY 02,Treasurer of State,,1,DEM,Coumba Kebe,85,,39,46
+Vermillion,15-CLINTON CITY 02,U.S. House,8,1,REP,MARK MESSMER,100,,54,46
+Vermillion,15-CLINTON CITY 02,U.S. House,8,1,DEM,MARY ALLEN,97,,48,49
+Vermillion,15-CLINTON CITY 02,U.S. House,8,1,,Write-In,1,,1,0
+Vermillion,15-CLINTON CITY 02,State Senate,23,1,REP,Spencer R. Deery,101,,55,49
+Vermillion,15-CLINTON CITY 02,State Senate,23,1,,David A Sanders,83,,38,45
+Vermillion,15-CLINTON CITY 02,State Senate,23,1,IND,Joshua Brant,12,,9,3
+Vermillion,15-CLINTON CITY 02,State House,42,1,REP,Tim R. Yocum,96,,53,43
+Vermillion,15-CLINTON CITY 02,State House,42,1,DEM,Brandi Vandivier,99,,48,51
+Vermillion,15-CLINTON CITY 02,Prosecuting Attorney 47th Circ,,1,REP,Jim Organ,95,,48,47
+Vermillion,15-CLINTON CITY 02,Prosecuting Attorney 47th Circ,,1,DEM,Bruce D. Aukerman,98,,51,47
+Vermillion,15-CLINTON CITY 02,County Recorder,,1,REP,Billie Bush,98,,53,45
+Vermillion,15-CLINTON CITY 02,County Recorder,,1,DEM,Amy L. Griffin,99,,49,50
+Vermillion,15-CLINTON CITY 02,County Sheriff,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,15-CLINTON CITY 02,County Sheriff,,1,DEM,Mike Holtkamp,138,,74,64
+Vermillion,15-CLINTON CITY 02,County Assessor,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,15-CLINTON CITY 02,County Assessor,,1,DEM,Paige Kilgore,133,,73,60
+Vermillion,15-CLINTON CITY 02,County Commissioner District 2,,1,REP,William Ray Peebles,91,,48,43
+Vermillion,15-CLINTON CITY 02,County Commissioner District 2,,1,DEM,Ron Shepard,106,,55,51
+Vermillion,15-CLINTON CITY 02,County Council District 3,,1,REP,Jeff McMullen,99,,53,46
+Vermillion,15-CLINTON CITY 02,County Council District 3,,1,DEM,Tom Burkett,97,,50,47
+Vermillion,15-CLINTON CITY 02,Clinton Twp Trustee,,1,REP,No Candidate Filed,0,,,
+Vermillion,15-CLINTON CITY 02,Clinton Twp Trustee,,1,DEM,Victoria Ellis,130,,70,60
+Vermillion,15-CLINTON CITY 02,Clinton Twp Board,,3,REP,No Candidate Filed,0,,0,0
+Vermillion,15-CLINTON CITY 02,Clinton Twp Board,,3,DEM,Joe Carrera,86,,47,39
+Vermillion,15-CLINTON CITY 02,Clinton Twp Board,,3,DEM,Michael (Smiley) Ruffattola,86,,45,41
+Vermillion,15-CLINTON CITY 02,Clinton Twp Board,,3,DEM,Tom Wilson,101,,60,51
+Vermillion,15-CLINTON CITY 02,South Vermillion SB At-Lg,,1,,Jeffrey L. Sisson,139,,76,63
+Vermillion,15-CLINTON CITY 02,South Vermillion SB Clinton City,,1,,Meghan L. Bell,98,,57,41
+Vermillion,15-CLINTON CITY 02,South Vermillion SB Clinton City,,1,,Bryan Alan Lemmons,53,,30,23
+Vermillion,15-CLINTON CITY 02,South Vermillion SB Clinton Twp,,1,,Brandae Stateler,129,,74,55
+Vermillion,15-CLINTON CITY 02,South Vermillion SB Helt Twp,,1,,John Paul Roehm,135,,78,57
+Vermillion,15-CLINTON CITY 02,Court of Appeals District 4-DeBoer,,1,,Yes,110,,64,46
+Vermillion,15-CLINTON CITY 02,Court of Appeals District 4-DeBoer,,1,,No,60,,29,31
+Vermillion,15-CLINTON CITY 02,Court of Appeals District 5-Felix,,1,,Yes,106,,59,47
+Vermillion,15-CLINTON CITY 02,Court of Appeals District 5-Felix,,1,,No,64,,32,32
+Vermillion,15-CLINTON CITY 02,in diana Tax Court-McAdam,,1,,Yes,106,,60,46
+Vermillion,15-CLINTON CITY 02,in diana Tax Court-McAdam,,1,,No,64,,32,32
+Vermillion,16-CLINTON CITY 03,Public Question-Right to Bail,,1,,Yes,156,,79,77
+Vermillion,16-CLINTON CITY 03,Public Question-Right to Bail,,1,,No,75,,35,40
+Vermillion,16-CLINTON CITY 03,Public Question-Judge Residence,,1,,Yes,162,,83,79
+Vermillion,16-CLINTON CITY 03,Public Question-Judge Residence,,1,,No,76,,34,42
+Vermillion,16-CLINTON CITY 03,Secretary of State,,1,REP,Max Engling,93,,44,49
+Vermillion,16-CLINTON CITY 03,Secretary of State,,1,DEM,Beau Bayh,140,,68,72
+Vermillion,16-CLINTON CITY 03,Secretary of State,,1,LBT,Lauri A. Shillings,5,,2,3
+Vermillion,16-CLINTON CITY 03,Secretary of State,,1,LIN,GREG BALLARD,10,,4,6
+Vermillion,16-CLINTON CITY 03,Secretary of State,,1,,Write-In,0,,0,0
+Vermillion,16-CLINTON CITY 03,State Comptroller Auditor Of State,,1,REP,Elise Nieshalla,114,,58,56
+Vermillion,16-CLINTON CITY 03,State Comptroller Auditor Of State,,1,DEM,Jessica Bailey,118,,53,65
+Vermillion,16-CLINTON CITY 03,State Comptroller Auditor Of State,,1,LBT,John Schick,10,,6,4
+Vermillion,16-CLINTON CITY 03,Treasurer of State,,1,REP,Daniel Elliott,131,,69,62
+Vermillion,16-CLINTON CITY 03,Treasurer of State,,1,DEM,Coumba Kebe,114,,49,65
+Vermillion,16-CLINTON CITY 03,U.S. House,8,1,REP,MARK MESSMER,114,,56,58
+Vermillion,16-CLINTON CITY 03,U.S. House,8,1,DEM,MARY ALLEN,128,,57,71
+Vermillion,16-CLINTON CITY 03,U.S. House,8,1,,Write-In,0,,0,0
+Vermillion,16-CLINTON CITY 03,State Senate,23,1,REP,Spencer R. Deery,124,,63,61
+Vermillion,16-CLINTON CITY 03,State Senate,23,1,DEM,David A Sanders,115,,50,65
+Vermillion,16-CLINTON CITY 03,State Senate,23,1,IND,Joshua Brant,9,,5,4
+Vermillion,16-CLINTON CITY 03,State House,42,1,REP,Tim R. Yocum,126,,64,62
+Vermillion,16-CLINTON CITY 03,State House,42,1,DEM,Brandi Vandivier,120,,53,67
+Vermillion,16-CLINTON CITY 03,Prosecuting Attorney 47th Circ,,1,REP,Jim Organ,109,,54,55
+Vermillion,16-CLINTON CITY 03,Prosecuting Attorney 47th Circ,,1,DEM,Bruce D. Aukerman,141,,66,75
+Vermillion,16-CLINTON CITY 03,County Recorder,,1,REP,Billie Bush,116,,60,59
+Vermillion,16-CLINTON CITY 03,County Recorder,,1,DEM,Amy L. Griffin,129,,56,73
+Vermillion,16-CLINTON CITY 03,County Sheriff,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,16-CLINTON CITY 03,County Sheriff,,1,DEM,Mike Holtkamp,178,,83,95
+Vermillion,16-CLINTON CITY 03,County Assessor,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,16-CLINTON CITY 03,County Assessor,,1,DEM,Paige Kilgore,168,,78,90
+Vermillion,16-CLINTON CITY 03,County Commissioner District 2,,1,REP,William Ray Peebles,110,,53,57
+Vermillion,16-CLINTON CITY 03,County Commissioner District 2,,1,DEM,Ron Shepard,136,,65,71
+Vermillion,16-CLINTON CITY 03,County Council District 3,,1,REP,Jeff McMullen,141,,79,65
+Vermillion,16-CLINTON CITY 03,County Council District 3,,1,DEM,Tom Burkett,108,,40,68
+Vermillion,16-CLINTON CITY 03,Clinton Twp Trustee,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,16-CLINTON CITY 03,Clinton Twp Trustee,,1,DEM,Victoria Ellis,160,,74,86
+Vermillion,16-CLINTON CITY 03,Clinton Twp Board,,3,REP,No Candidate Filed,0,,0,0
+Vermillion,16-CLINTON CITY 03,Clinton Twp Board,,3,DEM,Joe Carrera,106,,49,57
+Vermillion,16-CLINTON CITY 03,Clinton Twp Board,,3,DEM,Michael (Smiley) Ruffattola,99,,43,56
+Vermillion,16-CLINTON CITY 03,Clinton Twp Board,,3,DEM,Tom Wilson,116,,53,63
+Vermillion,16-CLINTON CITY 03,South Vermillion SB At-Lg,,1,,Jeffrey L. Sisson,173,,91,82
+Vermillion,16-CLINTON CITY 03,South Vermillion SB Clinton City,,1,,Meghan L. Bell,124,,63,61
+Vermillion,16-CLINTON CITY 03,South Vermillion SB Clinton City,,1,,Bryan Alan Lemmons,62,,37,25
+Vermillion,16-CLINTON CITY 03,South Vermillion SB Clinton Twp,,1,,Brandae Stateler,173,,89,84
+Vermillion,16-CLINTON CITY 03,South Vermillion SB Helt Twp,,1,,John Paul Roehm,180,,94,86
+Vermillion,16-CLINTON CITY 03,Court of Appeals District 4-DeBoer,,1,,Yes,129,,64,65
+Vermillion,16-CLINTON CITY 03,Court of Appeals District 4-DeBoer,,1,,No,77,,40,40
+Vermillion,16-CLINTON CITY 03,Court of Appeals District 5-Felix,,1,,Yes,122,,61,61
+Vermillion,16-CLINTON CITY 03,Court of Appeals District 5-Felix,,1,,No,80,,41,39
+Vermillion,16-CLINTON CITY 03,in diana Tax Court-McAdam,,1,,Yes,124,,61,63
+Vermillion,16-CLINTON CITY 03,in diana Tax Court-McAdam,,1,,No,83,,44,39
+Vermillion,17-CLINTON CITY 04,Public Question-Right to Bail,,1,,Yes,162,,90,72
+Vermillion,17-CLINTON CITY 04,Public Question-Right to Bail,,1,,No,95,,53,42
+Vermillion,17-CLINTON CITY 04,Public Question-Judge Residence,,1,,Yes,180,,96,84
+Vermillion,17-CLINTON CITY 04,Public Question-Judge Residence,,1,,No,92,,51,41
+Vermillion,17-CLINTON CITY 04,Secretary of State,,1,REP,Max Engling,112,,65,47
+Vermillion,17-CLINTON CITY 04,Secretary of State,,1,DEM,Beau Bayh,149,,70,79
+Vermillion,17-CLINTON CITY 04,Secretary of State,,1,LBT,Lauri A. Shillings,8,,6,2
+Vermillion,17-CLINTON CITY 04,Secretary of State,,1,LIN,GREG BALLARD,9,,4,5
+Vermillion,17-CLINTON CITY 04,Secretary of State,,1,,Write-In,0,,0,0
+Vermillion,17-CLINTON CITY 04,State Comptroller Auditor Of State,,1,REP,Elise Nieshalla,121,,70,51
+Vermillion,17-CLINTON CITY 04,State Comptroller Auditor Of State,,1,DEM,Jessica Bailey,139,,61,78
+Vermillion,17-CLINTON CITY 04,State Comptroller Auditor Of State,,1,LBT,John Schick,13,,9,4
+Vermillion,17-CLINTON CITY 04,Treasurer of State,,1,REP,Daniel Elliott,142,,84,58
+Vermillion,17-CLINTON CITY 04,Treasurer of State,,1,DEM,Coumba Kebe,130,,55,75
+Vermillion,17-CLINTON CITY 04,U.S. House,8,1,REP,MARK MESSMER,125,,70,55
+Vermillion,17-CLINTON CITY 04,U.S. House,8,1,DEM,MARY ALLEN,151,,72,79
+Vermillion,17-CLINTON CITY 04,U.S. House,8,1,,Write-In,0,,0,0
+Vermillion,17-CLINTON CITY 04,State Senate,23,1,REP,Spencer R. Deery,129,,69,60
+Vermillion,17-CLINTON CITY 04,State Senate,23,1,DEM,David A Sanders,122,,55,67
+Vermillion,17-CLINTON CITY 04,State Senate,23,1,IND,Joshua Brant,23,,17,6
+Vermillion,17-CLINTON CITY 04,State House,42,1,REP,Tim R. Yocum,117,,66,51
+Vermillion,17-CLINTON CITY 04,State House,42,1,DEM,Brandi Vandivier,161,,79,82
+Vermillion,17-CLINTON CITY 04,Prosecuting Attorney 47th Circ,,1,REP,Jim Organ,123,,63,60
+Vermillion,17-CLINTON CITY 04,Prosecuting Attorney 47th Circ,,1,DEM,Bruce D. Aukerman,158,,81,77
+Vermillion,17-CLINTON CITY 04,County Recorder,,1,REP,Billie Bush,132,,75,57
+Vermillion,17-CLINTON CITY 04,County Recorder,,1,DEM,Amy L. Griffin,146,,68,78
+Vermillion,17-CLINTON CITY 04,County Sheriff,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,17-CLINTON CITY 04,County Sheriff,,1,DEM,Mike Holtkamp,211,,110,101
+Vermillion,17-CLINTON CITY 04,County Assessor,,1,REP,No Candidate Filed,0,,0,0
+Vermillion,17-CLINTON CITY 04,County Assessor,,1,DEM,Paige Kilgore,191,,96,95
+Vermillion,17-CLINTON CITY 04,County Commissioner District 2,,1,REP,William Ray Peebles,115,,63,52
+Vermillion,17-CLINTON CITY 04,County Commissioner District 2,,1,DEM,Ron Shepard,163,,80,83
+Vermillion,17-CLINTON CITY 04,County Council District 4,,1,REP,Jeff Bose,138,,76,62
+Vermillion,17-CLINTON CITY 04,County Council District 4,,1,DEM,Andrew Joseph Zamani,142,,67,75
+Vermillion,17-CLINTON CITY 04,Clinton Twp Trustee,,1,,No Candidate Filed,0,,0,0
+Vermillion,17-CLINTON CITY 04,Clinton Twp Trustee,,1,DEM,Victoria Ellis,196,,101,95
+Vermillion,17-CLINTON CITY 04,Clinton Twp Board,,3,REP,No Candidate Fited,0,,0,0
+Vermillion,17-CLINTON CITY 04,Clinton Twp Board,,3,DEM,Joe Carrera,122,,62,60
+Vermillion,17-CLINTON CITY 04,Clinton Twp Board,,3,DEM,Michael (Smiley) Ruffattola,125,,60,65
+Vermillion,17-CLINTON CITY 04,Clinton Twp Board,,3,DEM,Tom Wilson,154,,81,73
+Vermillion,17-CLINTON CITY 04,South Vermillion SB At-Lg,,1,,Jeffrey L. Sisson,186,,100,86
+Vermillion,17-CLINTON CITY 04,South Vermillion SB Clinton City,,1,,Meghan L. Bell,129,,66,63
+Vermillion,17-CLINTON CITY 04,South Vermillion SB Clinton City,,1,,Bryan Alan Lemmons,82,,50,32
+Vermillion,17-CLINTON CITY 04,South Vermillion SB Clinton Twp,,1,,Brandae Stateler,189,,105,84
+Vermillion,17-CLINTON CITY 04,South Vermillion SB Helt Twp,,1,,John Paul Roehm,191,,105,86
+Vermillion,17-CLINTON CITY 04,Court of Appeals District 4-DeBoer,,1,,Yes,154,,81,73
+Vermillion,17-CLINTON CITY 04,Court of Appeals District 4-DeBoer,,1,,No,75,,44,31
+Vermillion,17-CLINTON CITY 04,Court of Appeals District 5-Felix,,1,,Yes,145,,77,68
+Vermillion,17-CLINTON CITY 04,Court of Appeals District 5-Felix,,1,,No,82,,47,35
+Vermillion,17-CLINTON CITY 04,in diana Tax Court-McAdam,,1,,Yes,153,,82,71
+Vermillion,17-CLINTON CITY 04,in diana Tax Court-McAdam,,1,,No,77,,45,32

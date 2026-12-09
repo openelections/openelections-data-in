@@ -1,0 +1,513 @@
+county,precinct,office,district,seats,party,candidate,votes,early_voting,election_day,absentee
+Ohio,FEDERAL,Straight Party,,1,REP,Republican Party,0,0,0,0
+Ohio,FEDERAL,Straight Party,,1,DEM,Democratic Party,0,0,0,0
+Ohio,FEDERAL,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Ohio,FEDERAL,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Ohio,FEDERAL,U.S. House,9,1,REP,Erin Houchin,0,0,0,0
+Ohio,FEDERAL,U.S. House,9,1,DEM,Brad A. Meyer,0,0,0,0
+Ohio,FEDERAL,U.S. House,9,1,LBT,Tonya L. Hudson,0,0,0,0
+Ohio,FEDERAL,Ballots Cast,,,,,0,,,
+Ohio,RAN1,Public Question #1,,1,,Yes,56,0,26,30
+Ohio,RAN1,Public Question #1,,1,,No,51,0,28,23
+Ohio,RAN1,Public Question #2,,1,,Yes,85,0,41,44
+Ohio,RAN1,Public Question #2,,1,,No,31,0,15,16
+Ohio,RAN1,Straight Party,,1,REP,Republican Party,51,0,26,25
+Ohio,RAN1,Straight Party,,1,DEM,Democratic Party,29,0,8,21
+Ohio,RAN1,Straight Party,,1,LBT,Libertarian Party,1,0,1,0
+Ohio,RAN1,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Ohio,RAN1,Secretary of State,,1,REP,Max Engling,79,0,44,35
+Ohio,RAN1,Secretary of State,,1,DEM,Beau Bayh,64,0,28,36
+Ohio,RAN1,Secretary of State,,1,LBT,Lauri A. Shillings,3,0,3,0
+Ohio,RAN1,Secretary of State,,1,LIN,Greg Ballard,2,0,1,1
+Ohio,RAN1,Auditor of State,,1,REP,Elise Nieshalla,76,0,40,36
+Ohio,RAN1,Auditor of State,,1,DEM,Jessica Bailey,63,0,28,35
+Ohio,RAN1,Auditor of State,,1,LBT,John Schick,4,0,4,0
+Ohio,RAN1,Treasurer of State,,1,REP,Daniel Elliott,82,0,43,39
+Ohio,RAN1,Treasurer of State,,1,DEM,Coumba Kebe,59,0,26,33
+Ohio,RAN1,U.S. House,9,1,REP,Erin Houchin,78,0,41,37
+Ohio,RAN1,U.S. House,9,1,DEM,Brad A. Meyer,65,0,31,34
+Ohio,RAN1,U.S. House,9,1,LBT,Tonya L. Hudson,5,0,4,1
+Ohio,RAN1,State Senate,43,1,REP,Randall D. Maxwell,80,0,42,38
+Ohio,RAN1,State Senate,43,1,DEM,Byron E. Holland,63,0,29,34
+Ohio,RAN1,State House,68,1,REP,Garrett R. Bascom,85,0,45,40
+Ohio,RAN1,State House,68,1,DEM,Hunter B Collins,58,0,26,32
+Ohio,RAN1,Prosecuting Attorney 7th Judicial Circuit,,1,REP,Lynn Deddens,94,0,47,47
+Ohio,RAN1,County Auditor,,1,REP,Kelli S. Vest,95,0,48,47
+Ohio,RAN1,County Recorder,,1,REP,Robin Walton Cleary,95,0,48,47
+Ohio,RAN1,County Sheriff,,1,REP,Thomas H Baxter,99,0,51,48
+Ohio,RAN1,County Coroner,,1,REP,Kasie Short,97,0,51,46
+Ohio,RAN1,County Surveyor,,1,REP,Wayne Stahl,95,0,48,47
+Ohio,RAN1,County Assessor,,1,REP,Menee Banschbach,94,0,48,46
+Ohio,RAN1,County Commissioner,1,1,REP,Michael William (Billy) Hoffman,93,0,47,46
+Ohio,RAN1,County Council Member,1,1,REP,Deborah Kay Thomason,92,0,47,45
+Ohio,RAN1,"Township Trustee, Randolph",,1,REP,Ethel (Sissy) Potter-Works,95,0,48,47
+Ohio,RAN1,"Township Board Member, Randolph",,3,REP,Ginger Bailey,56,0,31,25
+Ohio,RAN1,"Township Board Member, Randolph",,3,REP,Amber Dawn Hannan,48,0,26,22
+Ohio,RAN1,"Township Board Member, Randolph",,3,REP,Sonja Keith,51,0,29,22
+Ohio,RAN1,"Ohio County Community School Board, District 4",,2,,Connie Lou (Williams) Smith,74,0,39,35
+Ohio,RAN1,"Ohio County Community School Board, District 4",,2,,Gary E. Kinnett,66,0,33,33
+Ohio,RAN1,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,72,0,36,36
+Ohio,RAN1,Court Of Appeals Judicial Retention - Fourth District,,1,,No,21,0,15,6
+Ohio,RAN1,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,67,0,34,33
+Ohio,RAN1,Court Of Appeals Judicial Retention - Fifth District,,1,,No,25,0,17,8
+Ohio,RAN1,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,68,0,34,34
+Ohio,RAN1,Retention Of Judge Of The Indiana Tax Court,,1,,No,24,0,17,7
+Ohio,RAN1,Ballots Cast,,,,,150,,,
+Ohio,RAN2,Public Question #1,,1,,Yes,46,0,26,20
+Ohio,RAN2,Public Question #1,,1,,No,35,0,20,15
+Ohio,RAN2,Public Question #2,,1,,Yes,62,0,37,25
+Ohio,RAN2,Public Question #2,,1,,No,24,0,14,10
+Ohio,RAN2,Straight Party,,1,REP,Republican Party,33,0,21,12
+Ohio,RAN2,Straight Party,,1,DEM,Democratic Party,20,0,11,9
+Ohio,RAN2,Straight Party,,1,LBT,Libertarian Party,1,0,1,0
+Ohio,RAN2,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Ohio,RAN2,Secretary of State,,1,REP,Max Engling,56,0,33,23
+Ohio,RAN2,Secretary of State,,1,DEM,Beau Bayh,40,0,23,17
+Ohio,RAN2,Secretary of State,,1,LBT,Lauri A. Shillings,1,0,1,0
+Ohio,RAN2,Secretary of State,,1,LIN,Greg Ballard,2,0,1,1
+Ohio,RAN2,Auditor of State,,1,REP,Elise Nieshalla,63,0,35,28
+Ohio,RAN2,Auditor of State,,1,DEM,Jessica Bailey,34,0,20,14
+Ohio,RAN2,Auditor of State,,1,LBT,John Schick,3,0,3,0
+Ohio,RAN2,Treasurer of State,,1,REP,Daniel Elliott,65,0,38,27
+Ohio,RAN2,Treasurer of State,,1,DEM,Coumba Kebe,33,0,19,14
+Ohio,RAN2,U.S. House,9,1,REP,Erin Houchin,62,0,35,27
+Ohio,RAN2,U.S. House,9,1,DEM,Brad A. Meyer,37,0,22,15
+Ohio,RAN2,U.S. House,9,1,LBT,Tonya L. Hudson,2,0,2,0
+Ohio,RAN2,State Senate,43,1,REP,Randall D. Maxwell,63,0,36,27
+Ohio,RAN2,State Senate,43,1,DEM,Byron E. Holland,36,0,21,15
+Ohio,RAN2,State House,68,1,REP,Garrett R. Bascom,62,0,36,26
+Ohio,RAN2,State House,68,1,DEM,Hunter B Collins,37,0,21,16
+Ohio,RAN2,Prosecuting Attorney 7th Judicial Circuit,,1,REP,Lynn Deddens,69,0,41,28
+Ohio,RAN2,County Auditor,,1,REP,Kelli S. Vest,69,0,40,29
+Ohio,RAN2,County Recorder,,1,REP,Robin Walton Cleary,74,0,44,30
+Ohio,RAN2,County Sheriff,,1,REP,Thomas H Baxter,77,0,46,31
+Ohio,RAN2,County Coroner,,1,REP,Kasie Short,77,0,45,32
+Ohio,RAN2,County Surveyor,,1,REP,Wayne Stahl,76,0,45,31
+Ohio,RAN2,County Assessor,,1,REP,Menee Banschbach,72,0,41,31
+Ohio,RAN2,County Commissioner,1,1,REP,Michael William (Billy) Hoffman,72,0,43,29
+Ohio,RAN2,County Council Member,2,1,REP,Chris Flood,75,0,43,32
+Ohio,RAN2,"Township Trustee, Randolph",,1,REP,Ethel (Sissy) Potter-Works,74,0,43,31
+Ohio,RAN2,"Township Board Member, Randolph",,3,REP,Ginger Bailey,38,0,15,23
+Ohio,RAN2,"Township Board Member, Randolph",,3,REP,Amber Dawn Hannan,40,0,21,19
+Ohio,RAN2,"Township Board Member, Randolph",,3,REP,Sonja Keith,41,0,19,22
+Ohio,RAN2,"Ohio County Community School Board, District 4",,2,,Connie Lou (Williams) Smith,57,0,32,25
+Ohio,RAN2,"Ohio County Community School Board, District 4",,2,,Gary E. Kinnett,45,0,26,19
+Ohio,RAN2,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,51,0,30,21
+Ohio,RAN2,Court Of Appeals Judicial Retention - Fourth District,,1,,No,16,0,10,6
+Ohio,RAN2,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,50,0,29,21
+Ohio,RAN2,Court Of Appeals Judicial Retention - Fifth District,,1,,No,17,0,11,6
+Ohio,RAN2,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,50,0,30,20
+Ohio,RAN2,Retention Of Judge Of The Indiana Tax Court,,1,,No,16,0,10,6
+Ohio,RAN2,Ballots Cast,,,,,103,,,
+Ohio,RAN3,Public Question #1,,1,,Yes,73,0,42,31
+Ohio,RAN3,Public Question #1,,1,,No,53,0,35,18
+Ohio,RAN3,Public Question #2,,1,,Yes,85,0,47,38
+Ohio,RAN3,Public Question #2,,1,,No,44,0,31,13
+Ohio,RAN3,Straight Party,,1,REP,Republican Party,53,0,29,24
+Ohio,RAN3,Straight Party,,1,DEM,Democratic Party,30,0,14,16
+Ohio,RAN3,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Ohio,RAN3,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Ohio,RAN3,Secretary of State,,1,REP,Max Engling,88,0,53,35
+Ohio,RAN3,Secretary of State,,1,DEM,Beau Bayh,63,0,32,31
+Ohio,RAN3,Secretary of State,,1,LBT,Lauri A. Shillings,3,0,1,2
+Ohio,RAN3,Secretary of State,,1,LIN,Greg Ballard,2,0,2,0
+Ohio,RAN3,Auditor of State,,1,REP,Elise Nieshalla,93,0,53,40
+Ohio,RAN3,Auditor of State,,1,DEM,Jessica Bailey,58,0,31,27
+Ohio,RAN3,Auditor of State,,1,LBT,John Schick,4,0,3,1
+Ohio,RAN3,Treasurer of State,,1,REP,Daniel Elliott,98,0,58,40
+Ohio,RAN3,Treasurer of State,,1,DEM,Coumba Kebe,54,0,27,27
+Ohio,RAN3,U.S. House,9,1,REP,Erin Houchin,94,0,56,38
+Ohio,RAN3,U.S. House,9,1,DEM,Brad A. Meyer,62,0,31,31
+Ohio,RAN3,U.S. House,9,1,LBT,Tonya L. Hudson,2,0,2,0
+Ohio,RAN3,State Senate,43,1,REP,Randall D. Maxwell,97,0,58,39
+Ohio,RAN3,State Senate,43,1,DEM,Byron E. Holland,58,0,29,29
+Ohio,RAN3,State House,68,1,REP,Garrett R. Bascom,96,0,56,40
+Ohio,RAN3,State House,68,1,DEM,Hunter B Collins,58,0,31,27
+Ohio,RAN3,Prosecuting Attorney 7th Judicial Circuit,,1,REP,Lynn Deddens,113,0,67,46
+Ohio,RAN3,County Auditor,,1,REP,Kelli S. Vest,122,0,70,52
+Ohio,RAN3,County Recorder,,1,REP,Robin Walton Cleary,118,0,68,50
+Ohio,RAN3,County Sheriff,,1,REP,Thomas H Baxter,117,0,68,49
+Ohio,RAN3,County Coroner,,1,REP,Kasie Short,115,0,65,50
+Ohio,RAN3,County Surveyor,,1,REP,Wayne Stahl,117,0,65,52
+Ohio,RAN3,County Assessor,,1,REP,Menee Banschbach,116,0,66,50
+Ohio,RAN3,County Commissioner,1,1,REP,Michael William (Billy) Hoffman,111,0,66,45
+Ohio,RAN3,County Council Member,2,1,REP,Chris Flood,115,0,67,48
+Ohio,RAN3,"Township Trustee, Randolph",,1,REP,Ethel (Sissy) Potter-Works,117,0,67,50
+Ohio,RAN3,"Township Board Member, Randolph",,3,REP,Ginger Bailey,71,0,42,29
+Ohio,RAN3,"Township Board Member, Randolph",,3,REP,Amber Dawn Hannan,64,0,39,25
+Ohio,RAN3,"Township Board Member, Randolph",,3,REP,Sonja Keith,69,0,39,30
+Ohio,RAN3,"Ohio County Community School Board, District 4",,2,,Connie Lou (Williams) Smith,103,0,56,47
+Ohio,RAN3,"Ohio County Community School Board, District 4",,2,,Gary E. Kinnett,89,0,53,36
+Ohio,RAN3,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,79,0,44,35
+Ohio,RAN3,Court Of Appeals Judicial Retention - Fourth District,,1,,No,34,0,19,15
+Ohio,RAN3,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,77,0,46,31
+Ohio,RAN3,Court Of Appeals Judicial Retention - Fifth District,,1,,No,36,0,17,19
+Ohio,RAN3,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,76,0,45,31
+Ohio,RAN3,Retention Of Judge Of The Indiana Tax Court,,1,,No,37,0,18,19
+Ohio,RAN3,Ballots Cast,,,,,159,,,
+Ohio,RAN4,Public Question #1,,1,,Yes,82,0,43,39
+Ohio,RAN4,Public Question #1,,1,,No,50,0,28,22
+Ohio,RAN4,Public Question #2,,1,,Yes,94,0,49,45
+Ohio,RAN4,Public Question #2,,1,,No,42,0,27,15
+Ohio,RAN4,Straight Party,,1,REP,Republican Party,43,0,25,18
+Ohio,RAN4,Straight Party,,1,DEM,Democratic Party,35,0,19,16
+Ohio,RAN4,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Ohio,RAN4,Straight Party,,1,LIN,Lincoln Party,1,0,1,0
+Ohio,RAN4,Secretary of State,,1,REP,Max Engling,82,0,44,38
+Ohio,RAN4,Secretary of State,,1,DEM,Beau Bayh,69,0,36,33
+Ohio,RAN4,Secretary of State,,1,LBT,Lauri A. Shillings,4,0,4,0
+Ohio,RAN4,Secretary of State,,1,LIN,Greg Ballard,1,0,1,0
+Ohio,RAN4,Auditor of State,,1,REP,Elise Nieshalla,82,0,43,39
+Ohio,RAN4,Auditor of State,,1,DEM,Jessica Bailey,68,0,37,31
+Ohio,RAN4,Auditor of State,,1,LBT,John Schick,6,0,5,1
+Ohio,RAN4,Treasurer of State,,1,REP,Daniel Elliott,88,0,48,40
+Ohio,RAN4,Treasurer of State,,1,DEM,Coumba Kebe,65,0,35,30
+Ohio,RAN4,U.S. House,9,1,REP,Erin Houchin,86,0,46,40
+Ohio,RAN4,U.S. House,9,1,DEM,Brad A. Meyer,69,0,38,31
+Ohio,RAN4,U.S. House,9,1,LBT,Tonya L. Hudson,2,0,1,1
+Ohio,RAN4,State Senate,43,1,REP,Randall D. Maxwell,86,0,46,40
+Ohio,RAN4,State Senate,43,1,DEM,Byron E. Holland,71,0,39,32
+Ohio,RAN4,State House,68,1,REP,Garrett R. Bascom,92,0,52,40
+Ohio,RAN4,State House,68,1,DEM,Hunter B Collins,63,0,32,31
+Ohio,RAN4,Prosecuting Attorney 7th Judicial Circuit,,1,REP,Lynn Deddens,102,0,55,47
+Ohio,RAN4,County Auditor,,1,REP,Kelli S. Vest,104,0,56,48
+Ohio,RAN4,County Recorder,,1,REP,Robin Walton Cleary,106,0,56,50
+Ohio,RAN4,County Sheriff,,1,REP,Thomas H Baxter,104,0,54,50
+Ohio,RAN4,County Coroner,,1,REP,Kasie Short,107,0,59,48
+Ohio,RAN4,County Surveyor,,1,REP,Wayne Stahl,109,0,60,49
+Ohio,RAN4,County Assessor,,1,REP,Menee Banschbach,103,0,55,48
+Ohio,RAN4,County Commissioner,1,1,REP,Michael William (Billy) Hoffman,103,0,57,46
+Ohio,RAN4,County Council Member,1,1,REP,Deborah Kay Thomason,108,0,60,48
+Ohio,RAN4,"Township Trustee, Randolph",,1,REP,Ethel (Sissy) Potter-Works,108,0,59,49
+Ohio,RAN4,"Township Board Member, Randolph",,3,REP,Ginger Bailey,76,0,44,32
+Ohio,RAN4,"Township Board Member, Randolph",,3,REP,Amber Dawn Hannan,70,0,45,25
+Ohio,RAN4,"Township Board Member, Randolph",,3,REP,Sonja Keith,73,0,39,34
+Ohio,RAN4,"Ohio County Community School Board, District 4",,2,,Connie Lou (Williams) Smith,94,0,49,45
+Ohio,RAN4,"Ohio County Community School Board, District 4",,2,,Gary E. Kinnett,90,0,53,37
+Ohio,RAN4,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,81,0,44,37
+Ohio,RAN4,Court Of Appeals Judicial Retention - Fourth District,,1,,No,27,0,19,8
+Ohio,RAN4,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,75,0,40,35
+Ohio,RAN4,Court Of Appeals Judicial Retention - Fifth District,,1,,No,33,0,23,10
+Ohio,RAN4,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,81,0,43,38
+Ohio,RAN4,Retention Of Judge Of The Indiana Tax Court,,1,,No,26,0,19,7
+Ohio,RAN4,Ballots Cast,,,,,157,,,
+Ohio,RAN5,Public Question #1,,1,,Yes,181,0,109,72
+Ohio,RAN5,Public Question #1,,1,,No,165,0,102,63
+Ohio,RAN5,Public Question #2,,1,,Yes,232,0,143,89
+Ohio,RAN5,Public Question #2,,1,,No,123,0,79,44
+Ohio,RAN5,Straight Party,,1,REP,Republican Party,175,0,112,63
+Ohio,RAN5,Straight Party,,1,DEM,Democratic Party,56,0,30,26
+Ohio,RAN5,Straight Party,,1,LBT,Libertarian Party,3,0,2,1
+Ohio,RAN5,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Ohio,RAN5,Secretary of State,,1,REP,Max Engling,285,0,173,112
+Ohio,RAN5,Secretary of State,,1,DEM,Beau Bayh,108,0,59,49
+Ohio,RAN5,Secretary of State,,1,LBT,Lauri A. Shillings,8,0,7,1
+Ohio,RAN5,Secretary of State,,1,LIN,Greg Ballard,8,0,7,1
+Ohio,RAN5,Auditor of State,,1,REP,Elise Nieshalla,290,0,179,111
+Ohio,RAN5,Auditor of State,,1,DEM,Jessica Bailey,107,0,57,50
+Ohio,RAN5,Auditor of State,,1,LBT,John Schick,12,0,10,2
+Ohio,RAN5,Treasurer of State,,1,REP,Daniel Elliott,307,0,194,113
+Ohio,RAN5,Treasurer of State,,1,DEM,Coumba Kebe,94,0,48,46
+Ohio,RAN5,U.S. House,9,1,REP,Erin Houchin,293,0,181,112
+Ohio,RAN5,U.S. House,9,1,DEM,Brad A. Meyer,107,0,56,51
+Ohio,RAN5,U.S. House,9,1,LBT,Tonya L. Hudson,10,0,9,1
+Ohio,RAN5,State Senate,43,1,REP,Randall D. Maxwell,300,0,184,116
+Ohio,RAN5,State Senate,43,1,DEM,Byron E. Holland,105,0,58,47
+Ohio,RAN5,State House,68,1,REP,Garrett R. Bascom,306,0,191,115
+Ohio,RAN5,State House,68,1,DEM,Hunter B Collins,99,0,52,47
+Ohio,RAN5,Prosecuting Attorney 7th Judicial Circuit,,1,REP,Lynn Deddens,318,0,198,120
+Ohio,RAN5,County Auditor,,1,REP,Kelli S. Vest,317,0,200,117
+Ohio,RAN5,County Recorder,,1,REP,Robin Walton Cleary,321,0,203,118
+Ohio,RAN5,County Sheriff,,1,REP,Thomas H Baxter,322,0,201,121
+Ohio,RAN5,County Coroner,,1,REP,Kasie Short,323,0,206,117
+Ohio,RAN5,County Surveyor,,1,REP,Wayne Stahl,328,0,206,122
+Ohio,RAN5,County Assessor,,1,REP,Menee Banschbach,315,0,198,117
+Ohio,RAN5,County Commissioner,1,1,REP,Michael William (Billy) Hoffman,313,0,197,116
+Ohio,RAN5,County Council Member,3,1,REP,Don Lynn Grace,317,0,199,118
+Ohio,RAN5,"Township Trustee, Randolph",,1,REP,Ethel (Sissy) Potter-Works,323,0,203,120
+Ohio,RAN5,"Township Board Member, Randolph",,3,REP,Ginger Bailey,192,0,126,66
+Ohio,RAN5,"Township Board Member, Randolph",,3,REP,Amber Dawn Hannan,173,0,113,60
+Ohio,RAN5,"Township Board Member, Randolph",,3,REP,Sonja Keith,166,0,104,62
+Ohio,RAN5,"Ohio County Community School Board, District 4",,2,,Connie Lou (Williams) Smith,244,0,152,92
+Ohio,RAN5,"Ohio County Community School Board, District 4",,2,,Gary E. Kinnett,193,0,115,78
+Ohio,RAN5,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,198,0,126,72
+Ohio,RAN5,Court Of Appeals Judicial Retention - Fourth District,,1,,No,76,0,41,35
+Ohio,RAN5,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,200,0,128,72
+Ohio,RAN5,Court Of Appeals Judicial Retention - Fifth District,,1,,No,76,0,40,36
+Ohio,RAN5,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,203,0,130,73
+Ohio,RAN5,Retention Of Judge Of The Indiana Tax Court,,1,,No,72,0,38,34
+Ohio,RAN5,Ballots Cast,,,,,411,,,
+Ohio,RAN6,Public Question #1,,1,,Yes,90,0,48,42
+Ohio,RAN6,Public Question #1,,1,,No,54,0,36,18
+Ohio,RAN6,Public Question #2,,1,,Yes,113,0,66,47
+Ohio,RAN6,Public Question #2,,1,,No,36,0,22,14
+Ohio,RAN6,Straight Party,,1,REP,Republican Party,70,0,44,26
+Ohio,RAN6,Straight Party,,1,DEM,Democratic Party,16,0,6,10
+Ohio,RAN6,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Ohio,RAN6,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Ohio,RAN6,Secretary of State,,1,REP,Max Engling,127,0,78,49
+Ohio,RAN6,Secretary of State,,1,DEM,Beau Bayh,38,0,23,15
+Ohio,RAN6,Secretary of State,,1,LBT,Lauri A. Shillings,3,0,3,0
+Ohio,RAN6,Secretary of State,,1,LIN,Greg Ballard,3,0,0,3
+Ohio,RAN6,Auditor of State,,1,REP,Elise Nieshalla,128,0,76,52
+Ohio,RAN6,Auditor of State,,1,DEM,Jessica Bailey,37,0,24,13
+Ohio,RAN6,Auditor of State,,1,LBT,John Schick,4,0,3,1
+Ohio,RAN6,Treasurer of State,,1,REP,Daniel Elliott,136,0,82,54
+Ohio,RAN6,Treasurer of State,,1,DEM,Coumba Kebe,34,0,21,13
+Ohio,RAN6,U.S. House,9,1,REP,Erin Houchin,135,0,82,53
+Ohio,RAN6,U.S. House,9,1,DEM,Brad A. Meyer,36,0,21,15
+Ohio,RAN6,U.S. House,9,1,LBT,Tonya L. Hudson,2,0,2,0
+Ohio,RAN6,State Senate,43,1,REP,Randall D. Maxwell,135,0,83,52
+Ohio,RAN6,State Senate,43,1,DEM,Byron E. Holland,37,0,23,14
+Ohio,RAN6,State House,68,1,REP,Garrett R. Bascom,133,0,82,51
+Ohio,RAN6,State House,68,1,DEM,Hunter B Collins,40,0,24,16
+Ohio,RAN6,Prosecuting Attorney 7th Judicial Circuit,,1,REP,Lynn Deddens,137,0,85,52
+Ohio,RAN6,County Auditor,,1,REP,Kelli S. Vest,140,0,88,52
+Ohio,RAN6,County Recorder,,1,REP,Robin Walton Cleary,141,0,89,52
+Ohio,RAN6,County Sheriff,,1,REP,Thomas H Baxter,141,0,90,51
+Ohio,RAN6,County Coroner,,1,REP,Kasie Short,143,0,89,54
+Ohio,RAN6,County Surveyor,,1,REP,Wayne Stahl,142,0,90,52
+Ohio,RAN6,County Assessor,,1,REP,Menee Banschbach,140,0,88,52
+Ohio,RAN6,County Commissioner,1,1,REP,Michael William (Billy) Hoffman,141,0,89,52
+Ohio,RAN6,County Council Member,3,1,REP,Don Lynn Grace,137,0,85,52
+Ohio,RAN6,"Township Trustee, Randolph",,1,REP,Ethel (Sissy) Potter-Works,139,0,88,51
+Ohio,RAN6,"Township Board Member, Randolph",,3,REP,Ginger Bailey,82,0,49,33
+Ohio,RAN6,"Township Board Member, Randolph",,3,REP,Amber Dawn Hannan,81,0,51,30
+Ohio,RAN6,"Township Board Member, Randolph",,3,REP,Sonja Keith,82,0,51,31
+Ohio,RAN6,"Ohio County Community School Board, District 4",,2,,Connie Lou (Williams) Smith,113,0,67,46
+Ohio,RAN6,"Ohio County Community School Board, District 4",,2,,Gary E. Kinnett,101,0,63,38
+Ohio,RAN6,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,95,0,58,37
+Ohio,RAN6,Court Of Appeals Judicial Retention - Fourth District,,1,,No,25,0,14,11
+Ohio,RAN6,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,95,0,59,36
+Ohio,RAN6,Court Of Appeals Judicial Retention - Fifth District,,1,,No,27,0,14,13
+Ohio,RAN6,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,94,0,57,37
+Ohio,RAN6,Retention Of Judge Of The Indiana Tax Court,,1,,No,27,0,16,11
+Ohio,RAN6,Ballots Cast,,,,,174,,,
+Ohio,CASS7,Public Question #1,,1,,Yes,123,0,82,41
+Ohio,CASS7,Public Question #1,,1,,No,77,0,47,30
+Ohio,CASS7,Public Question #2,,1,,Yes,149,0,93,56
+Ohio,CASS7,Public Question #2,,1,,No,64,0,43,21
+Ohio,CASS7,Straight Party,,1,REP,Republican Party,104,0,64,40
+Ohio,CASS7,Straight Party,,1,DEM,Democratic Party,24,0,12,12
+Ohio,CASS7,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Ohio,CASS7,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Ohio,CASS7,Secretary of State,,1,REP,Max Engling,174,0,113,61
+Ohio,CASS7,Secretary of State,,1,DEM,Beau Bayh,60,0,33,27
+Ohio,CASS7,Secretary of State,,1,LBT,Lauri A. Shillings,2,0,2,0
+Ohio,CASS7,Secretary of State,,1,LIN,Greg Ballard,6,0,5,1
+Ohio,CASS7,Auditor of State,,1,REP,Elise Nieshalla,179,0,117,62
+Ohio,CASS7,Auditor of State,,1,DEM,Jessica Bailey,54,0,30,24
+Ohio,CASS7,Auditor of State,,1,LBT,John Schick,6,0,4,2
+Ohio,CASS7,Treasurer of State,,1,REP,Daniel Elliott,184,0,121,63
+Ohio,CASS7,Treasurer of State,,1,DEM,Coumba Kebe,53,0,29,24
+Ohio,CASS7,U.S. House,9,1,REP,Erin Houchin,182,0,119,63
+Ohio,CASS7,U.S. House,9,1,DEM,Brad A. Meyer,55,0,30,25
+Ohio,CASS7,U.S. House,9,1,LBT,Tonya L. Hudson,2,0,2,0
+Ohio,CASS7,State Senate,43,1,REP,Randall D. Maxwell,182,0,120,62
+Ohio,CASS7,State Senate,43,1,DEM,Byron E. Holland,54,0,30,24
+Ohio,CASS7,State House,68,1,REP,Garrett R. Bascom,187,0,123,64
+Ohio,CASS7,State House,68,1,DEM,Hunter B Collins,51,0,27,24
+Ohio,CASS7,Prosecuting Attorney 7th Judicial Circuit,,1,REP,Lynn Deddens,194,0,126,68
+Ohio,CASS7,County Auditor,,1,REP,Kelli S. Vest,196,0,129,67
+Ohio,CASS7,County Recorder,,1,REP,Robin Walton Cleary,198,0,128,70
+Ohio,CASS7,County Sheriff,,1,REP,Thomas H Baxter,200,0,130,70
+Ohio,CASS7,County Coroner,,1,REP,Kasie Short,200,0,131,69
+Ohio,CASS7,County Surveyor,,1,REP,Wayne Stahl,200,0,129,71
+Ohio,CASS7,County Assessor,,1,REP,Menee Banschbach,203,0,132,71
+Ohio,CASS7,County Commissioner,1,1,REP,Michael William (Billy) Hoffman,196,0,127,69
+Ohio,CASS7,County Council Member,4,1,REP,Myron Dennis,201,0,130,71
+Ohio,CASS7,"Township Trustee, Cass",,1,REP,Bridgett Boling,200,0,128,72
+Ohio,CASS7,"Township Board Member, Cass",,3,REP,James Sonny Henry,128,0,86,42
+Ohio,CASS7,"Township Board Member, Cass",,3,REP,Shannon Henry,124,0,87,37
+Ohio,CASS7,"Township Board Member, Cass",,3,REP,Raymond Kirkpatrick,145,0,102,43
+Ohio,CASS7,"Ohio County Community School Board, District 4",,2,,Connie Lou (Williams) Smith,150,0,100,50
+Ohio,CASS7,"Ohio County Community School Board, District 4",,2,,Gary E. Kinnett,124,0,84,40
+Ohio,CASS7,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,135,0,94,41
+Ohio,CASS7,Court Of Appeals Judicial Retention - Fourth District,,1,,No,44,0,28,16
+Ohio,CASS7,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,128,0,86,42
+Ohio,CASS7,Court Of Appeals Judicial Retention - Fifth District,,1,,No,49,0,33,16
+Ohio,CASS7,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,131,0,89,42
+Ohio,CASS7,Retention Of Judge Of The Indiana Tax Court,,1,,No,45,0,31,14
+Ohio,CASS7,Ballots Cast,,,,,247,,,
+Ohio,PIKE8,Public Question #1,,1,,Yes,54,0,40,14
+Ohio,PIKE8,Public Question #1,,1,,No,41,0,26,15
+Ohio,PIKE8,Public Question #2,,1,,Yes,64,0,50,14
+Ohio,PIKE8,Public Question #2,,1,,No,37,0,22,15
+Ohio,PIKE8,Straight Party,,1,REP,Republican Party,52,0,40,12
+Ohio,PIKE8,Straight Party,,1,DEM,Democratic Party,14,0,3,11
+Ohio,PIKE8,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Ohio,PIKE8,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Ohio,PIKE8,Secretary of State,,1,REP,Max Engling,77,0,57,20
+Ohio,PIKE8,Secretary of State,,1,DEM,Beau Bayh,30,0,17,13
+Ohio,PIKE8,Secretary of State,,1,LBT,Lauri A. Shillings,1,0,0,1
+Ohio,PIKE8,Secretary of State,,1,LIN,Greg Ballard,2,0,2,0
+Ohio,PIKE8,Auditor of State,,1,REP,Elise Nieshalla,80,0,59,21
+Ohio,PIKE8,Auditor of State,,1,DEM,Jessica Bailey,27,0,13,14
+Ohio,PIKE8,Auditor of State,,1,LBT,John Schick,1,0,1,0
+Ohio,PIKE8,Treasurer of State,,1,REP,Daniel Elliott,82,0,61,21
+Ohio,PIKE8,Treasurer of State,,1,DEM,Coumba Kebe,28,0,14,14
+Ohio,PIKE8,U.S. House,9,1,REP,Erin Houchin,78,0,59,19
+Ohio,PIKE8,U.S. House,9,1,DEM,Brad A. Meyer,31,0,17,14
+Ohio,PIKE8,U.S. House,9,1,LBT,Tonya L. Hudson,1,0,0,1
+Ohio,PIKE8,State Senate,43,1,REP,Randall D. Maxwell,80,0,60,20
+Ohio,PIKE8,State Senate,43,1,DEM,Byron E. Holland,30,0,16,14
+Ohio,PIKE8,State House,68,1,REP,Garrett R. Bascom,81,0,61,20
+Ohio,PIKE8,State House,68,1,DEM,Hunter B Collins,29,0,15,14
+Ohio,PIKE8,Prosecuting Attorney 7th Judicial Circuit,,1,REP,Lynn Deddens,86,0,66,20
+Ohio,PIKE8,County Auditor,,1,REP,Kelli S. Vest,87,0,67,20
+Ohio,PIKE8,County Recorder,,1,REP,Robin Walton Cleary,87,0,67,20
+Ohio,PIKE8,County Sheriff,,1,REP,Thomas H Baxter,86,0,65,21
+Ohio,PIKE8,County Coroner,,1,REP,Kasie Short,89,0,68,21
+Ohio,PIKE8,County Surveyor,,1,REP,Wayne Stahl,90,0,69,21
+Ohio,PIKE8,County Assessor,,1,REP,Menee Banschbach,87,0,68,19
+Ohio,PIKE8,County Commissioner,1,1,REP,Michael William (Billy) Hoffman,87,0,68,19
+Ohio,PIKE8,County Council Member,4,1,REP,Myron Dennis,89,0,69,20
+Ohio,PIKE8,"Township Trustee, Pike",,1,REP,Hannah Burke,91,0,72,19
+Ohio,PIKE8,"Township Board Member, Pike",,3,REP,Larry Hinz,60,0,49,11
+Ohio,PIKE8,"Township Board Member, Pike",,3,REP,Bob Sommer,66,0,50,16
+Ohio,PIKE8,"Ohio County Community School Board, District 4",,2,,Connie Lou (Williams) Smith,60,0,44,16
+Ohio,PIKE8,"Ohio County Community School Board, District 4",,2,,Gary E. Kinnett,65,0,48,17
+Ohio,PIKE8,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,61,0,44,17
+Ohio,PIKE8,Court Of Appeals Judicial Retention - Fourth District,,1,,No,19,0,13,6
+Ohio,PIKE8,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,62,0,44,18
+Ohio,PIKE8,Court Of Appeals Judicial Retention - Fifth District,,1,,No,18,0,13,5
+Ohio,PIKE8,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,65,0,46,19
+Ohio,PIKE8,Retention Of Judge Of The Indiana Tax Court,,1,,No,17,0,12,5
+Ohio,PIKE8,Ballots Cast,,,,,111,,,
+Ohio,UNION9,Public Question #1,,1,,Yes,66,0,53,13
+Ohio,UNION9,Public Question #1,,1,,No,55,0,42,13
+Ohio,UNION9,Public Question #2,,1,,Yes,79,0,62,17
+Ohio,UNION9,Public Question #2,,1,,No,47,0,38,9
+Ohio,UNION9,Straight Party,,1,REP,Republican Party,66,0,55,11
+Ohio,UNION9,Straight Party,,1,DEM,Democratic Party,18,0,12,6
+Ohio,UNION9,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Ohio,UNION9,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Ohio,UNION9,Secretary of State,,1,REP,Max Engling,102,0,83,19
+Ohio,UNION9,Secretary of State,,1,DEM,Beau Bayh,36,0,23,13
+Ohio,UNION9,Secretary of State,,1,LBT,Lauri A. Shillings,1,0,1,0
+Ohio,UNION9,Secretary of State,,1,LIN,Greg Ballard,0,0,0,0
+Ohio,UNION9,Auditor of State,,1,REP,Elise Nieshalla,101,0,81,20
+Ohio,UNION9,Auditor of State,,1,DEM,Jessica Bailey,36,0,24,12
+Ohio,UNION9,Auditor of State,,1,LBT,John Schick,2,0,2,0
+Ohio,UNION9,Treasurer of State,,1,REP,Daniel Elliott,103,0,83,20
+Ohio,UNION9,Treasurer of State,,1,DEM,Coumba Kebe,35,0,23,12
+Ohio,UNION9,U.S. House,9,1,REP,Erin Houchin,105,0,85,20
+Ohio,UNION9,U.S. House,9,1,DEM,Brad A. Meyer,35,0,23,12
+Ohio,UNION9,U.S. House,9,1,LBT,Tonya L. Hudson,1,0,1,0
+Ohio,UNION9,State Senate,43,1,REP,Randall D. Maxwell,102,0,82,20
+Ohio,UNION9,State Senate,43,1,DEM,Byron E. Holland,38,0,26,12
+Ohio,UNION9,State House,68,1,REP,Garrett R. Bascom,103,0,84,19
+Ohio,UNION9,State House,68,1,DEM,Hunter B Collins,38,0,25,13
+Ohio,UNION9,Prosecuting Attorney 7th Judicial Circuit,,1,REP,Lynn Deddens,114,0,93,21
+Ohio,UNION9,County Auditor,,1,REP,Kelli S. Vest,114,0,92,22
+Ohio,UNION9,County Recorder,,1,REP,Robin Walton Cleary,115,0,93,22
+Ohio,UNION9,County Sheriff,,1,REP,Thomas H Baxter,114,0,95,19
+Ohio,UNION9,County Coroner,,1,REP,Kasie Short,116,0,94,22
+Ohio,UNION9,County Surveyor,,1,REP,Wayne Stahl,116,0,95,21
+Ohio,UNION9,County Assessor,,1,REP,Menee Banschbach,115,0,93,22
+Ohio,UNION9,County Commissioner,1,1,REP,Michael William (Billy) Hoffman,115,0,94,21
+Ohio,UNION9,County Council Member,4,1,REP,Myron Dennis,114,0,93,21
+Ohio,UNION9,"Township Trustee, Union",,1,REP,Kristen Earls,113,0,92,21
+Ohio,UNION9,"Township Board Member, Union",,3,REP,Deirdre (Dee Dee) Helton,63,0,50,13
+Ohio,UNION9,"Township Board Member, Union",,3,REP,Stephanie Walker Scott,56,0,42,14
+Ohio,UNION9,"Ohio County Community School Board, District 4",,2,,Connie Lou (Williams) Smith,86,0,66,20
+Ohio,UNION9,"Ohio County Community School Board, District 4",,2,,Gary E. Kinnett,77,0,59,18
+Ohio,UNION9,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,74,0,61,13
+Ohio,UNION9,Court Of Appeals Judicial Retention - Fourth District,,1,,No,27,0,22,5
+Ohio,UNION9,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,71,0,58,13
+Ohio,UNION9,Court Of Appeals Judicial Retention - Fifth District,,1,,No,27,0,22,5
+Ohio,UNION9,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,78,0,65,13
+Ohio,UNION9,Retention Of Judge Of The Indiana Tax Court,,1,,No,24,0,19,5
+Ohio,UNION9,Ballots Cast,,,,,142,,,
+Ohio,RAN10,Public Question #1,,1,,Yes,33,0,17,16
+Ohio,RAN10,Public Question #1,,1,,No,17,0,8,9
+Ohio,RAN10,Public Question #2,,1,,Yes,32,0,21,11
+Ohio,RAN10,Public Question #2,,1,,No,21,0,6,15
+Ohio,RAN10,Straight Party,,1,REP,Republican Party,22,0,12,10
+Ohio,RAN10,Straight Party,,1,DEM,Democratic Party,9,0,3,6
+Ohio,RAN10,Straight Party,,1,LBT,Libertarian Party,2,0,2,0
+Ohio,RAN10,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Ohio,RAN10,Secretary of State,,1,REP,Max Engling,37,0,24,13
+Ohio,RAN10,Secretary of State,,1,DEM,Beau Bayh,23,0,7,16
+Ohio,RAN10,Secretary of State,,1,LBT,Lauri A. Shillings,1,0,1,0
+Ohio,RAN10,Secretary of State,,1,LIN,Greg Ballard,1,0,1,0
+Ohio,RAN10,Auditor of State,,1,REP,Elise Nieshalla,40,0,25,15
+Ohio,RAN10,Auditor of State,,1,DEM,Jessica Bailey,19,0,5,14
+Ohio,RAN10,Auditor of State,,1,LBT,John Schick,2,0,2,0
+Ohio,RAN10,Treasurer of State,,1,REP,Daniel Elliott,43,0,28,15
+Ohio,RAN10,Treasurer of State,,1,DEM,Coumba Kebe,18,0,4,14
+Ohio,RAN10,U.S. House,9,1,REP,Erin Houchin,43,0,27,16
+Ohio,RAN10,U.S. House,9,1,DEM,Brad A. Meyer,17,0,3,14
+Ohio,RAN10,U.S. House,9,1,LBT,Tonya L. Hudson,2,0,2,0
+Ohio,RAN10,State Senate,43,1,REP,Randall D. Maxwell,44,0,28,16
+Ohio,RAN10,State Senate,43,1,DEM,Byron E. Holland,18,0,4,14
+Ohio,RAN10,State House,68,1,REP,Garrett R. Bascom,45,0,29,16
+Ohio,RAN10,State House,68,1,DEM,Hunter B Collins,17,0,3,14
+Ohio,RAN10,Prosecuting Attorney 7th Judicial Circuit,,1,REP,Lynn Deddens,43,0,27,16
+Ohio,RAN10,County Auditor,,1,REP,Kelli S. Vest,47,0,30,17
+Ohio,RAN10,County Recorder,,1,REP,Robin Walton Cleary,48,0,31,17
+Ohio,RAN10,County Sheriff,,1,REP,Thomas H Baxter,47,0,31,16
+Ohio,RAN10,County Coroner,,1,REP,Kasie Short,47,0,29,18
+Ohio,RAN10,County Surveyor,,1,REP,Wayne Stahl,46,0,29,17
+Ohio,RAN10,County Assessor,,1,REP,Menee Banschbach,43,0,27,16
+Ohio,RAN10,County Commissioner,1,1,REP,Michael William (Billy) Hoffman,44,0,28,16
+Ohio,RAN10,County Council Member,2,1,REP,Chris Flood,46,0,29,17
+Ohio,RAN10,"Township Trustee, Randolph",,1,REP,Ethel (Sissy) Potter-Works,45,0,28,17
+Ohio,RAN10,"Township Board Member, Randolph",,3,REP,Ginger Bailey,23,0,17,6
+Ohio,RAN10,"Township Board Member, Randolph",,3,REP,Amber Dawn Hannan,21,0,16,5
+Ohio,RAN10,"Township Board Member, Randolph",,3,REP,Sonja Keith,21,0,15,6
+Ohio,RAN10,"Ohio County Community School Board, District 4",,2,,Connie Lou (Williams) Smith,42,0,24,18
+Ohio,RAN10,"Ohio County Community School Board, District 4",,2,,Gary E. Kinnett,32,0,19,13
+Ohio,RAN10,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,29,0,13,16
+Ohio,RAN10,Court Of Appeals Judicial Retention - Fourth District,,1,,No,13,0,7,6
+Ohio,RAN10,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,30,0,15,15
+Ohio,RAN10,Court Of Appeals Judicial Retention - Fifth District,,1,,No,13,0,6,7
+Ohio,RAN10,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,31,0,16,15
+Ohio,RAN10,Retention Of Judge Of The Indiana Tax Court,,1,,No,11,0,4,7
+Ohio,RAN10,Ballots Cast,,,,,63,,,
+Ohio,RAN11,Public Question #1,,1,,Yes,16,0,7,9
+Ohio,RAN11,Public Question #1,,1,,No,9,0,4,5
+Ohio,RAN11,Public Question #2,,1,,Yes,24,0,10,14
+Ohio,RAN11,Public Question #2,,1,,No,4,0,3,1
+Ohio,RAN11,Straight Party,,1,REP,Republican Party,20,0,12,8
+Ohio,RAN11,Straight Party,,1,DEM,Democratic Party,3,0,0,3
+Ohio,RAN11,Straight Party,,1,LBT,Libertarian Party,0,0,0,0
+Ohio,RAN11,Straight Party,,1,LIN,Lincoln Party,0,0,0,0
+Ohio,RAN11,Secretary of State,,1,REP,Max Engling,28,0,17,11
+Ohio,RAN11,Secretary of State,,1,DEM,Beau Bayh,7,0,2,5
+Ohio,RAN11,Secretary of State,,1,LBT,Lauri A. Shillings,0,0,0,0
+Ohio,RAN11,Secretary of State,,1,LIN,Greg Ballard,0,0,0,0
+Ohio,RAN11,Auditor of State,,1,REP,Elise Nieshalla,28,0,17,11
+Ohio,RAN11,Auditor of State,,1,DEM,Jessica Bailey,7,0,2,5
+Ohio,RAN11,Auditor of State,,1,LBT,John Schick,0,0,0,0
+Ohio,RAN11,Treasurer of State,,1,REP,Daniel Elliott,31,0,19,12
+Ohio,RAN11,Treasurer of State,,1,DEM,Coumba Kebe,4,0,0,4
+Ohio,RAN11,U.S. House,9,1,REP,Erin Houchin,28,0,18,10
+Ohio,RAN11,U.S. House,9,1,DEM,Brad A. Meyer,7,0,1,6
+Ohio,RAN11,U.S. House,9,1,LBT,Tonya L. Hudson,0,0,0,0
+Ohio,RAN11,State Senate,43,1,REP,Randall D. Maxwell,29,0,18,11
+Ohio,RAN11,State Senate,43,1,DEM,Byron E. Holland,6,0,1,5
+Ohio,RAN11,State House,68,1,REP,Garrett R. Bascom,29,0,18,11
+Ohio,RAN11,State House,68,1,DEM,Hunter B Collins,6,0,1,5
+Ohio,RAN11,Prosecuting Attorney 7th Judicial Circuit,,1,REP,Lynn Deddens,31,0,18,13
+Ohio,RAN11,County Auditor,,1,REP,Kelli S. Vest,32,0,17,15
+Ohio,RAN11,County Recorder,,1,REP,Robin Walton Cleary,31,0,18,13
+Ohio,RAN11,County Sheriff,,1,REP,Thomas H Baxter,31,0,18,13
+Ohio,RAN11,County Coroner,,1,REP,Kasie Short,31,0,17,14
+Ohio,RAN11,County Surveyor,,1,REP,Wayne Stahl,33,0,17,16
+Ohio,RAN11,County Assessor,,1,REP,Menee Banschbach,31,0,17,14
+Ohio,RAN11,County Commissioner,1,1,REP,Michael William (Billy) Hoffman,33,0,17,16
+Ohio,RAN11,County Council Member,1,1,REP,Deborah Kay Thomason,31,0,17,14
+Ohio,RAN11,"Township Trustee, Randolph",,1,REP,Ethel (Sissy) Potter-Works,31,0,17,14
+Ohio,RAN11,"Township Board Member, Randolph",,3,REP,Ginger Bailey,14,0,7,7
+Ohio,RAN11,"Township Board Member, Randolph",,3,REP,Amber Dawn Hannan,13,0,8,5
+Ohio,RAN11,"Township Board Member, Randolph",,3,REP,Sonja Keith,13,0,8,5
+Ohio,RAN11,"Ohio County Community School Board, District 4",,2,,Connie Lou (Williams) Smith,17,0,9,8
+Ohio,RAN11,"Ohio County Community School Board, District 4",,2,,Gary E. Kinnett,18,0,10,8
+Ohio,RAN11,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,15,0,9,6
+Ohio,RAN11,Court Of Appeals Judicial Retention - Fourth District,,1,,No,3,0,1,2
+Ohio,RAN11,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,13,0,9,4
+Ohio,RAN11,Court Of Appeals Judicial Retention - Fifth District,,1,,No,4,0,1,3
+Ohio,RAN11,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,15,0,8,7
+Ohio,RAN11,Retention Of Judge Of The Indiana Tax Court,,1,,No,4,0,2,2
+Ohio,RAN11,Ballots Cast,,,,,35,,,

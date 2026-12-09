@@ -1,0 +1,113 @@
+county,office,district,seats,party,candidate,votes,early_voting,election_day,absentee
+Fulton,Public Question #1,,1,,Yes,3300,,1805,1495
+Fulton,Public Question #1,,1,,No,1725,,938,787
+Fulton,Public Question #2,,1,,Yes,3238,,1801,1437
+Fulton,Public Question #2,,1,,No,1751,,931,820
+Fulton,Public Question #3,,1,,Yes,147,,40,107
+Fulton,Public Question #3,,1,,No,112,,46,66
+Fulton,Straight Party,,1,REP,Republican Party,2127,,1250,877
+Fulton,Straight Party,,1,DEM,Democratic Party,818,,335,483
+Fulton,Straight Party,,1,LBT,Libertarian Party,21,,13,8
+Fulton,Straight Party,,1,LIN,Lincoln Party,4,,4,0
+Fulton,Secretary of State,,1,REP,Max Engling,3148,,1884,1264
+Fulton,Secretary of State,,1,DEM,Beau Bayh,1859,,806,1053
+Fulton,Secretary of State,,1,LBT,Lauri A. Shillings,119,,82,37
+Fulton,Secretary of State,,1,LIN,Greg Ballard,164,,106,58
+Fulton,Secretary of State,,1,,Write-In,0,,0,0
+Fulton,Auditor of State,,1,REP,Elise Nieshalla,3397,,2007,1390
+Fulton,Auditor of State,,1,DEM,Jessica Bailey,1687,,720,967
+Fulton,Auditor of State,,1,LBT,John Schick,190,,137,53
+Fulton,Treasurer of State,,1,REP,Daniel Elliott,3673,,2179,1494
+Fulton,Treasurer of State,,1,DEM,Coumba Kebe,1595,,680,915
+Fulton,U.S. House,2,1,REP,Rudy Yakym,3451,,2032,1419
+Fulton,U.S. House,2,1,DEM,Jamee Decio,1665,,702,963
+Fulton,U.S. House,2,1,LBT,William Eric Henry,185,,141,44
+Fulton,State House,17,1,REP,Jack Jordan,3586,,2140,1446
+Fulton,State House,17,1,DEM,Mary E. Gibson,1678,,720,958
+Fulton,Judge Of The Fulton County Circuit Court 41st Judicial Circuit,,1,DEM,A. Christopher Lee,3317,,1716,1601
+Fulton,Prosecuting Attorney 41st Judicial Circuit,,1,REP,Michael Thomas Marrs,4137,,2385,1752
+Fulton,County Circuit Court Clerk,,1,REP,Dawn Ziemek,4144,,2404,1740
+Fulton,County Recorder,,1,REP,Debra Bock,4128,,2392,1736
+Fulton,County Sheriff,,1,REP,Travis Heishman,4228,,2435,1793
+Fulton,County Surveyor,,1,REP,Seth White,4124,,2387,1737
+Fulton,County Assessor,,1,REP,Kasey A Lee,4134,,2393,1741
+Fulton,County Commissioner District 2,,1,REP,Bryan W Lewis,4038,,2323,1715
+Fulton,County Council Member District 1,,1,REP,Matthew Finke,1045,,653,392
+Fulton,County Council Member District 1,,1,DEM,Chuck Smith,427,,171,256
+Fulton,County Council Member District 2,,1,REP,Ron Dittman,808,,560,248
+Fulton,County Council Member District 2,,1,AMS,Chad Corbett,153,,104,49
+Fulton,County Council Member District 3,,1,REP,Chayse A Thompson,770,,434,336
+Fulton,County Council Member District 4,,1,REP,Randy J Gundrum,989,,504,485
+Fulton,County Council Member District 4,,1,DEM,Josh Zehner,638,,258,380
+Fulton,"Township Trustee, Aubbeenaubbee",,1,REP,Bonnie Pyle,196,,78,118
+Fulton,"Township Trustee, Henry",,1,REP,Lisa Paxton,496,,374,122
+Fulton,Township Trustee Liberty,,1,REP,Barb Kieninger,407,,301,106
+Fulton,"Township Trustee, Newcastle",,1,REP,Megihann K Leininger,224,,138,86
+Fulton,"Township Trustee, Richland",,1,REP,Melinda L Clinger,219,,160,59
+Fulton,"Township Trustee, Richland",,1,DEM,Sandra J Rose,76,,26,50
+Fulton,"Township Trustee, Rochester",,1,DEM,Jayne A Tyler,1453,,687,766
+Fulton,"Township Trustee, Union",,1,REP,Gail Karas,313,,206,107
+Fulton,"Township Trustee, Wayne",,1,DEM,Peggy Dague,143,,33,110
+Fulton,Akron Town Clerk-Treasurer,,1,REP,Rebecca Hartzler,167,,132,35
+Fulton,Fulton Town Clerk-Treasurer,,1,REP,Valerie Gray,71,,56,15
+Fulton,Kewanna Town Clerk-Treasurer,,1,REP,Tammy E Sanchez,108,,70,38
+Fulton,"Township Board Member, Aubbeenaubbe",,3,REP,Nancy L Reinholt,147,,60,87
+Fulton,"Township Board Member, Aubbeenaubbe",,3,REP,Nicole Wentzel,129,,37,92
+Fulton,"Township Board Member, Aubbeenaubbe",,3,DEM,Sandy Dunfee,143,,30,113
+Fulton,"Township Board Member, Henry",,3,REP,Aaron Bolinger,361,,259,102
+Fulton,"Township Board Member, Henry",,3,REP,Greg L Groninger,357,,265,92
+Fulton,"Township Board Member, Henry",,3,REP,Nyle Miller,302,,211,91
+Fulton,"Township Board Member, Henry",,3,DEM,Barbara Lutterbein,192,,134,58
+Fulton,Township Board Member Liberty,,3,REP,Phillip M Frye,320,,236,84
+Fulton,Township Board Member Liberty,,3,REP,Donna Oberg,257,,190,67
+Fulton,Township Board Member Liberty,,3,REP,Linda Spangler Wade,317,,240,77
+Fulton,"Township Board Member, Newcastle",,3,REP,Meredith Adams,159,,95,64
+Fulton,"Township Board Member, Newcastle",,3,REP,Elisabeth E Thompson,125,,72,53
+Fulton,"Township Board Member, Newcastle",,3,REP,Denise Williams,138,,76,62
+Fulton,"Township Board Member, Richland",,3,REP,David R Burkett,171,,125,46
+Fulton,"Township Board Member, Richland",,3,REP,Steven P Hines,131,,86,45
+Fulton,"Township Board Member, Richland",,3,REP,Dale Overmyer,170,,122,48
+Fulton,"Township Board Member, Rochester",,3,DEM,Stephen R Coleman,1023,,476,547
+Fulton,"Township Board Member, Rochester",,3,DEM,Dixie L Good,1076,,494,582
+Fulton,"Township Board Member, Rochester",,3,DEM,Maria Kelsay,978,,440,538
+Fulton,"Township Board Member, Union",,3,REP,Desirae Field,209,,148,61
+Fulton,"Township Board Member, Union",,3,REP,Renell Finke,211,,135,76
+Fulton,"Township Board Member, Union",,3,REP,Deana R Thomas,197,,128,69
+Fulton,"Township Board Member, Wayne",,3,REP,Dale R Herrold,146,,40,106
+Fulton,"Township Board Member, Wayne",,3,REP,Jay Powlen,112,,36,76
+Fulton,"Township Board Member, Wayne",,3,DEM,Melanie J Berry Hoover,105,,23,82
+Fulton,Akron Town Council Member,,3,REP,Antonio (TONY) Rameriz,139,,106,33
+Fulton,Akron Town Council Member,,3,REP,James R Saner,125,,93,32
+Fulton,Akron Town Council Member,,3,REP,Richard Solano,102,,76,26
+Fulton,Fulton Town Council Member,,3,REP,David Johnson,57,,46,11
+Fulton,Fulton Town Council Member,,3,REP,Nona Miller,50,,36,14
+Fulton,Fulton Town Council Member,,3,REP,Timothy A (TIM) Strasser,56,,44,12
+Fulton,Kewanna Town Council Member,,3,REP,Doran Collins,67,,45,22
+Fulton,Kewanna Town Council Member,,3,REP,Jeffrey A Finke,68,,44,24
+Fulton,Kewanna Town Council Member,,3,REP,Philip S Fritz,76,,55,21
+Fulton,"Caston School Board, District 5 At Large",,1,,Beth Howard,602,,378,224
+Fulton,"Caston School Board District 1, Wayne Township",,1,,Blain A Hizer,573,,366,207
+Fulton,"Culver Community School Board, At Large",,1,,Amy M. Pugh,179,,54,125
+Fulton,"Culver Community School Board, District 3",,1,,Kevin Falk,167,,48,119
+Fulton,"Culver Community School Board, District 4",,1,REP,Megan Carter,192,,68,124
+Fulton,"Eastern Pulaski School Board, Franklin Township",,1,REP,Tim Rausch,67,,45,22
+Fulton,"Eastern Pulaski School Board, Harrison Township",,1,REP,Joe A Cunningham,71,,48,23
+Fulton,"Eastern Pulaski School Board, Indian Creek Township",,1,,Aaron Campbell,50,,32,18
+Fulton,Fulton Rochester School Board District 1,,1,,Kalyn Ranstead,1843,,996,847
+Fulton,Fulton Rochester School Board District 2,,3,REP,Michael A Doran,1699,,906,793
+Fulton,Fulton Rochester School Board District 2,,3,,Tim Durkes,1488,,769,719
+Fulton,Fulton Rochester School Board District 2,,3,,Jennifer Roberts Smith,943,,418,525
+Fulton,Fulton Rochester School Board District 2,,3,,Ethan L Trottier,899,,447,452
+Fulton,Kosciusko Tippecanoe Valley School Board District 3,,1,,Shelly E. Engle,464,,343,121
+Fulton,Kosciusko Tippecanoe Valley School Board District 3,,1,,Jamie Murphy,149,,92,57
+Fulton,Kosciusko Tippecanoe Valley School Board District 3,,1,,Joe Leon Secrist,140,,91,49
+Fulton,Kosciusko Tippecanoe Valley School Board District 4,,1,REP,Tom Bauters,672,,474,198
+Fulton,Kosciusko Tippecanoe Valley School Board District 5,,1,,Write-In,10,,9,1
+Fulton,Court Of Appeals Judicial Retention - Fourth District,,1,,Yes,2778,,1516,1262
+Fulton,Court Of Appeals Judicial Retention - Fourth District,,1,,No,1387,,779,608
+Fulton,Court Of Appeals Judicial Retention - Fifth District,,1,,Yes,2662,,1483,1179
+Fulton,Court Of Appeals Judicial Retention - Fifth District,,1,,No,1398,,764,634
+Fulton,Retention Of Judge Of The Indiana Tax Court,,1,,Yes,2688,,1485,1203
+Fulton,Retention Of Judge Of The Indiana Tax Court,,1,,No,1355,,756,599
+Fulton,Registered Voters,,,,,13334,,,
+Fulton,Ballots Cast,,,,,5350,,,
